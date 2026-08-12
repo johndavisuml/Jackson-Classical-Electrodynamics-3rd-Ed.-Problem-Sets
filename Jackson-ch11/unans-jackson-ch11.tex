@@ -1,0 +1,641 @@
+% ============================================================
+%  J. D. Jackson – Classical Electrodynamics (3rd Ed.)
+%  Chapter 11: Special Theory of Relativity – Problem Set
+% ============================================================
+
+\documentclass[12pt]{article}
+
+% — Packages —
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{physics}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{mdframed}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{bm}
+\usepackage{mathrsfs}
+\pgfplotsset{compat=1.15}
+
+% — Page style —
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Special Theory of Relativity}
+\lhead{Jackson}
+\cfoot{\thepage}
+
+% — Colors —
+\definecolor{probcolor}{RGB}{0, 70, 127}
+
+% — Problem environment —
+\newcounter{problem}
+\newenvironment{problem}[1][]{%
+\refstepcounter{problem}%
+\begin{mdframed}[linecolor=probcolor, linewidth=0.8pt,
+innerleftmargin=8pt, innerrightmargin=8pt,
+innertopmargin=6pt, innerbottommargin=6pt]%
+\noindent\textbf{\color{probcolor}Problem \theproblem\ifx&#1&\else\ \ (#1)\fi}\quad
+}{%
+\end{mdframed}%
+\vspace{6pt}
+}
+
+% — Solution environment —
+\newenvironment{solution}{%
+\par\noindent\textbf{Solution.}\quad
+}{%
+\hfill$\blacksquare$\par\vspace{12pt}
+}
+
+% — Section formatting —
+\titleformat{\section}{\large\bfseries\color{probcolor}}{}{0em}{}[\titlerule]
+
+% ============================================================
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Special Theory of Relativity}}\par
+\vspace{6pt}
+{\large J. D. Jackson, \textit{Classical Electrodynamics} (3rd Ed.)}\par
+\vspace{4pt}
+{\normalsize Problem Set: Chapter 11}\par
+\vspace{2pt}
+{\small Started: \today}\par
+\end{center}
+
+\vspace{8pt}
+\hrule
+\vspace{16pt}
+
+% ============================================================
+
+\begin{problem}
+% Problem statement here
+Two equivalent inertial reference frames $K$ and $K'$ are such that $K'$ moves in the positive $x$ direction with speed $v$ as seen from $K$. The spatial coordinate axes in $K'$ are parallel to those in $K$ and the two origins are coincident at time $t=t'=0$.
+\begin{enumerate}
+	\item[(a)] Show that the isotropy and homogeneity of space-time and equivalence of different inertial frames (first postulate of relativity) require that the most general transformation between the space-time coordinates $(x,y,z,t)$ and $(x',y',z',t')$ is the linear transformation
+	\[
+	x' = f(v^2)x - vf(v^2)t; \quad t' = g(v^2)t - vh(v^2)x; \quad y' = y; \quad z' = z
+	\]
+	and the inverse,
+		\[
+	x = f(v^2)x' + vf(v^2)t'; \quad t = g(v^2)t' + vh(v^2)x'; \quad y = y'; \quad z = z'
+	\]
+	where $f$, $g$, and $h$ are functions of $v^2$, the structures of the $x'$ and $x$ equations are determined by the definition of the inertial frames in relative motion, and the signs in the inverse equation are a reflection of the reversal of roles of the two frames.
+	\item[(b)] Show that consistency of the initial transformation and its inverse require
+	\[
+	f = g \quad \text{and} \quad f^2 - v^2fh = 1
+	\]
+	\item[(c)] If a physical entity has speed $u'$ parallel to the $x'$ axis in $K'$, show that its speed $u$ parallel to the $x$-axis in $K$ is
+	\[
+	u = \frac{u' + v}{1 + vu'(h/f)}
+	\]
+	Using the second postulate 2' (universal limiting speed $C$), show that $h=f/C^2$ is required and that the Lorentz transformation of the coordinates results. The universal limiting speed $C$ is to be determined from experiment.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider three inertial frames and coordinates $K(x,t)$, $K'(x',t')$, and $K''(x'',t'')$. Frame $K'$ moves in the $x$ direction with speed $v_1$ relative to $K$; frame $K''$ moves with speed $v_2$ relative to $K'$, and speed $v_3$ relative to $K$. By considering the group property of the transformations of Problem 11.1 (including the results of parts (a) and (b)), $(x'',t'')\to(x',t')\to(x,t)$ and $(x'',t'')\to(x,t)$ directly, show that $|h(v^2)/f(v^2)|$ is a universal constant with the dimensions of an inverse speed squared.
+
+This approach obtains the Lorentz transformation without reference to electromagnetism or the second postulate, but requires experiment to show that $h/f>0$.
+
+\textit{Reference:} Y. P. Terletskii, \textit{Paradoxes in the Theory of Relativity,} Plenum Press, New York (1968), pp. 17-25.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Show explicitly that two successive Lorentz transformations in the same direction are equivalent to a single Lorentz transformation with a velocity
+\[
+v = \frac{v_1 + v_2}{1 + (v_1v_2/c^2)}
+\]
+This is an alternative way to derive the parallel-velocity addition law.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A possible clock is shown in the figure. It consists of a flashtube $F$ and a photocell $P$ shielded so that each views only the mirror $M$, located a distance $d$ away, and mounted rigidly with respect to the flashtube-photocell assembly. The electronic innards of the box are such that when the photocell responds to a light flash from the mirror, the flashtube is triggered with a negligible delay and emits a short flash toward the mirror. The clock thus "ticks" once every $(2d/c)$ seconds when at rest.
+\begin{center}
+	\includegraphics[width=3cm]{images/4.jpeg}
+\end{center}
+\begin{enumerate}
+	\item[(a)] Suppose that the clock moves with a uniform velocity $v$, perpendicular to the line from $PF$ to $M$, relative to an observer. Using the second postulate of relativity, show by explicit geometrical or algebraic construction that the observer sees the relativistic time dilatation as the clock moves by.
+	\item[(b)] Suppose that the clock moves with a velocity $v$ parallel to the line from $PF$ to $M$. Verify that here, too, the clock is observed to tick more slowly, by the same time dilatation factor.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A coordinate system $K'$ moves with a velocity $\vb{v}$ relative to another system $K$. In $K'$ a particle has a velocity $\vb{u}'$ and an acceleration $\vb{a}'$. Find the Lorentz transformation law for accelerations, and show that in the system $K$ the components of acceleration parallel and perpendicular to $\vb{v}$ are
+\begin{align*}
+	\vb{a}_\parallel &= \frac{\displaystyle \left( 1-\frac{v^2}{c^2} \right)^{3/2}}{\displaystyle \left( 1+\frac{\vb{v}\cdot\vb{u}'}{c^2} \right)^3}\vb{a}'_\parallel \\
+	\vb{a}_\perp &= \frac{\displaystyle \left( 1-\frac{v^2}{c^2} \right)^{3/2}}{\displaystyle \left( 1+\frac{\vb{v}\cdot\vb{u}'}{c^2} \right)^3}\left( \vb{a}'_\perp + \frac{\vb{v}}{c^2}\times(\vb{a}'\times\vb{u}') \right)
+\end{align*}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Assume that a rocket ship leaves the earth in the year 2100. One of a set of twins born in 2080 remains on earth; the other rides in the rocket. The rocket ship is so constructed that it has an acceleration $g$ in its own rest frame (this makes the occupants feel at home). It accelerates in a straight-line path for 5 years (by its own clocks), decelerates at the same rate for 5 more years, turns around, accelerates for 5 years, decelerates for 5 years, and lands on earth. The twin in the rocket is 40 years old.
+\begin{enumerate}
+	\item[(a)] What year is it on earth?
+	\item[(b)] How far away from earth did the rocket ship travel?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+In the reference frame $K$ two very evenly matched sprinters are lined up a distance $d$ apart on the $y$-axis for a race parallel to the $x$-axis. Two starters, one beside each man, will fire their starting pistols at slightly different times, giving a handicap to the better of the two runners. The time difference in $K$ is $T$.
+\begin{enumerate}
+	\item[(a)] For what range of time differences will there be a reference frame $K'$ in which there is no handicap, and for what range of time differences is there a frame $K'$ in which there is a true (not apparent) handicap?
+	\item[(b)] Determine explicitly the Lorentz transformation to the frame $K'$ appropriate for each pf the two possibilities in part (a), finding the velocity of $K'$ relative to $K$ and the space-time positions of each sprinter in $K'$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Use the relativistic velocity addition law and the invariance of phase to discuss the Fizeau experiments on the velocity of propagation of light in moving liquids. Show that for liquid flow at a speed $v$ parallel or antiparallel to the path of light the speed of light, as observed in the laboratory, is given to first order in $v$ by
+	\[
+	u = \frac{c}{n(\omega)} \pm v\left( 1 - \frac{1}{n^2} + \frac{\omega}{n^2}\frac{dn(\omega)}{d\omega} \right)
+	\]
+	where $\omega$ is the frequency of the light in the laboratory (in the liquid and outside it) and $n(\omega)$ is the index of refraction of the liquid. Because of the extinction theorem, it is assumed that the light travels with speed $u'=c/n(\omega')$ relative to the moving liquid.
+	\item[(b)] Consult the paper of W. M. Macek, J. R. Schneider, and R. M. Salamon [\textit{J. Appl. Phys.} \textbf{35}, 2556 (1964)] and discuss the status of the Fizeau experiments.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An infinitesimal Lorentz transformation and its inverse can be written as
+\begin{align*}
+	x'^\alpha &= (g^{\alpha\beta} + \epsilon^{\alpha\beta})x_\beta \\
+	x^\alpha &= (g^{\alpha\beta} + \epsilon'^{\alpha\beta})x'_\beta
+\end{align*}
+where $\epsilon^{\alpha\beta}$ and $\epsilon'^{\alpha\beta}$ are infinitesimal.
+\begin{enumerate}
+	\item[(a)] Show from the definition of the inverse that $\epsilon'^{\alpha\beta}=-\epsilon^{\alpha\beta}$
+	\item[(b)] Show from the preservation of the norm that $\epsilon^{\alpha\beta}=-\epsilon^{\beta\alpha}$
+	\item[(c)] By writing the transformation in terms of contravariant components on both sides of the equation, show that $\epsilon^{\alpha\beta}$ is equivalent to the matrix $L$ (11.93).
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] For the Lorentz boost and rotation matrices $\vb{K}$ and $\vb{S}$ show that
+	\begin{align*}
+		(\bm{\epsilon}\cdot\vb{S})^3 &= -\bm{\epsilon}\cdot\vb{S} \\
+		(\bm{\epsilon}'\cdot\vb{K})^3 &= \bm{\epsilon}'\cdot\vb{K}
+	\end{align*}
+	where $\bm{\epsilon}$ and $\bm{\epsilon}'$ are any real 3-vectors.
+	\item[(b)] Use the results of part (a) to show that
+	\[
+	\exp(-\zeta\hat{\bm{\beta}}\cdot\vb{K}) = I - \hat{\bm{\beta}}\cdot\vb{K}\sinh\zeta + (\hat{\bm{\beta}}\cdot\vb{K})^2[\cosh\zeta-1]
+	\]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Two Lorentz transformations differ by an infinitesimal amount. In the notation of Section 11.7 they are represented by $A_1=e^L,A_2=e^{L+\delta L}$. Without using explicit matrix representations show that \textit{to first order in} $\delta L$ the Lorentz transformation $A=A_2A_1^{-1}$ can be written as
+\[
+A = I + \delta L + \frac{1}{2!}[L,[L,\delta L]] + \frac{1}{4!}[L,[L,[L,\delta L]]] + \cdots
+\]
+\textit{Hint:} The early terms can be found by brute force, but alternatively consider the Taylor series expansion in $\lambda$ of the operator $A(\lambda)=e^{\lambda(L+\delta L)}e^{-\lambda L}$ and then put $\lambda=1$.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Apply the result of Problem 11.11 to a purely algebraic deviation of (11.116) on Thomas precession.
+\begin{enumerate}
+	\item[(a)] With
+	\begin{align*}
+		L &= -\frac{\bm{\beta}\cdot\vb{K}(\tanh^{-1}\beta)}{\beta} \\
+		L + \delta L &= -\frac{(\bm{\beta}+\delta\bm{\beta}_\parallel+\delta\bm{\beta}_\perp)\cdot\vb{K}(\tanh^{-1}\beta')}{\beta'}
+	\end{align*}
+	where $\beta'=\sqrt{(\bm{\beta}+\delta\bm{\beta}_\parallel)^2 + (\delta\bm{\beta}_\perp)^2}$, show that
+	\[
+	\delta L = -\gamma^2\delta\bm{\beta}_\parallel\cdot\vb{K} - \frac{\delta\bm{\beta}_\perp\cdot\vb{K}(\tanh^{-1}\beta)}{\beta}
+	\]
+	\item[(b)] Using commutation relations for $\vb{K}$ and $\vb{S}$, show that
+	\begin{align*}
+		C_1 &= [L,\delta L] = -\left( \frac{\tanh^{-1}\beta}{\beta} \right)^2(\bm{\beta}\times\delta\bm{\beta}_\perp)\cdot\vb{S} \\
+		C_2 &= [L,C_1] = (\tanh^{-1}\beta)^2\delta L_\perp \\
+		C_3 &= [L,C_2] = (\tanh^{-1}\beta)^2C_1 \\
+		C_4 &= [L,C_3] = (\tanh^{-1}\beta)^4\delta L_\perp
+	\end{align*}
+	where $\delta L_\perp$ is the term in $\delta L$ involving $\delta\bm{\beta}_\perp$.
+	\item[(c)] Sum the series of terms for $A_T=A_2A_1^{-1}$ to obtain
+	\[
+	A_T = I - (\gamma^2\delta\bm{\beta}_\parallel + \gamma\delta\bm{\beta})\cdot\vb{K} - \frac{\gamma^2}{\gamma+1}(\bm{\beta}\times\delta\bm{\beta})\cdot\vb{S}
+	\]
+	correct to first order in $\delta\bm{beta}$. [See D. Shelupsky, \textit{Am. J. Phys.} \textbf{35}, 650 (1967).]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An infinitely long straight wire of negligible cross-sectional area is at rest and has a uniform linear charge density $q_0$ in the inertial frame $K'$. The frame $K'$ (and the wire) move with a velocity $\vb{v}$ parallel to the direction of the wire with respect to the laboratory frame $K$.
+\begin{enumerate}
+	\item[(a)] Write down the electric and magnetic fields in cylindrical coordinates in the rest frame of the wire. Using the Lorentz transformation properties of the fields, find the components of the electric and magnetic fields in the laboratory.
+	\item[(b)] What are the charges and current densities associated with the wire in its rest frame? In the laboratory?
+	\item[(c)] From the laboratory charge and current densities, calculate directly the electric and magnetic fields in the laboratory. Compare with the results of part (a).
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Express the Lorentz scalars $F^{\alpha\beta}F_{\alpha\beta}$, $\mathscr{F}^{\alpha\beta}F_{\alpha\beta}$, and $\mathscr{F}^{\alpha\beta}\mathscr{F}_{\alpha\beta}$ in terms of $\vb{E}$ and $\vb{B}$. Are there any other invariants quadratic in the field strengths $\vb{E}$ and $\vb{B}$?
+	\item[(b)] Is it possible to have an electromagnetic field that appears as a purely electric field in one inertial frame and as a purely magnetic field in some other inertial frame? What are the criteria imposed on $\vb{E}$ and $\vb{B}$ such that there is an inertial frame in which there is no electric field?
+	\item[(c)] For macroscopic media, $\vb{E},\vb{B}$ for the field tensor $F^{\alpha\beta}$ and $\vb{D},\vb{H}$ the tensor $G^{\alpha\beta}$. What further invariants can be formed? What are their explicit expressions in terms of the 3-vector fields?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+in a certain reference frame a static, uniform, electric field $E_0$ is parallel to the $x$-axis, and a static, uniform, magnetic induction $B_0=2E_0$ lies in the $xy$-plane, making an angle $\theta$ with the axis. Determine the relative velocity of a reference frame in which the electric and magnetic fields are parallel. What are the fields in that frame for $\theta\ll1$ and $\theta\to(\pi/2)$?
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+In the rest frame of a conducting medium the current density satisfies Ohm's law, $\vb{J}'=\sigma\vb{E}'$, where $\sigma$ is the conductivity and primes denote quantities in the rest frame.
+\begin{enumerate}
+	\item[(a)] Taking into account the possibility of convection current as well as conduction current, show that the covariant generalization of Ohm's law is
+	\[
+	\vb{J} = \gamma\sigma[\vb{E} + \bm{\beta}\times\vb{B} - \bm{\beta}(\bm{\beta}\cdot\vb{E})] + \rho\vb{v}
+	\]
+	where $\rho$ is the charge density observed in that frame.
+	\item[(c)] If the medium is uncharged in its rest frame $(\rho'=0)$, what is the charge density and the expression for $\vb{J}$ in the rest frame of part (b)? This is the relativistic generalization of the equations $\vb{J}=\sigma(\vb{E}+\vb{v}\times\vb{B})$ (see p. 320).
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The electric and magnetic fields (11.152) of a charge in uniform motion can be obtained from Coulomb's law in the charge's rest frame and the fact that the field strength $F^{\alpha\beta}$ is an antisymmetric tensor of rank 2 without considering \textit{explicitly} the Lorentz transformation. The idea is the following. For a charge in uniform motion the only relevant variables are the charge's 4-velocity $U^\alpha$ and the relative coordinate $X^\alpha=x_p^\alpha-x_q^\alpha$, where $x_p^\alpha$ and $x_q^\alpha$ are the 4-vector coordinates of the observation point and the charge, respectively. The only antisymmetric tensor that can be formed is $(X^\alpha U^\beta - X^\beta U^\alpha)$. Thus the electromagnetic field $F^{\alpha\beta}$ must be this tensor multiplied by some scalar function of the possible scalar products, $X_\alpha X^\alpha$, $X_\alpha U^\alpha$, $U_\alpha U^\alpha$.
+\begin{enumerate}
+	\item[(a)] For the geometry of Fig 11.8 the coordinates of $P$ and $q$ at common time in $K$ can be written $x_p^\alpha=(ct,\vb{b})$, $x_q^\alpha(ct,\vb{v}t)$, with $\vb{b}\cdot\vb{v}=0$. By considering the general form of $F^{\alpha\beta}$ in the rest frame of the charge, show that
+	\[
+	F^{\alpha\beta} = \frac{q}{c}\frac{(X^\alpha U^\beta - X^\beta U^\alpha)}{\displaystyle \left[\frac{1}{c^2}(U_\alpha X^\alpha)^2 - X_\alpha X^\alpha\right]^{3/2}}
+	\]
+	Verify that this yields the expressions (11.152) in the inertial frame $K$.
+	\item[(b)] Repeat the calculation, using as the starting point the common-time coordinates in the rest frame, $x_p'^\alpha=(ct',\vb{b}-\vb{v}t)$ and $x_q'^\alpha=(ct',0)$. Show that
+	\[
+	F^{\alpha\beta} = \frac{q}{c}\frac{(Y^\alpha U^\beta - Y^\beta U\alpha)}{(-Y_\alpha Y^\alpha)^{3/2}}
+	\]
+	where $Y'^\alpha=x_p'\alpha-x_q'\alpha$. Verify that the fields are the same as in part (a). Note that to obtain the results of (11.152) it is necessary to use the time $t$ of the observation point $P$ in $K$ as the time parameter.
+	\item[(c)] Finally, consider the coordinate $x_p^\alpha=(ct,\vb{b})$ and the "retarded-time" coordinate $x_q^\alpha=[ct-R,\bm{\beta}(ct-R)]$ where $R$ is the distance between $P$ and $q$ at the retarded time. Define the difference as $Z^\alpha=[R,\vb{b}-\bm{\beta}(ct-R)]$. Show that in terms of $Z^{\alpha}$ and $U^{\alpha}$ the field is
+	\[
+	F^{\alpha\beta} = \frac{q}{c}\frac{(Z^\alpha U^\beta - Z^\beta U^\alpha)}{\displaystyle \left( \frac{1}{c}U_\alpha Z^\alpha \right)^3}
+	\]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The electric and magnetic fields of a particle of charge $q$ moving in a straight line with speed $v=\beta c$, given by (11.152), become more and more concentrated as $\beta\to1$, as is indicated in Fig. 11.9. Choose axes so that the charge moves along the $z$-axis in the positive direction, passing the origin at $t=0$. Let the spatial coordinates of the observation point be $(x,y,z)$ and define the transverse vector $\vb{r}_\perp$, with components $x$ and $y$. Consider the fields and the source in the limit of $\beta=1$.
+\begin{enumerate}
+	\item[(a)] Show that the fields can be written as
+	\[
+	\vb{E} = 2q\frac{\vb{r}_\perp}{r_\perp^2}\delta(ct-z); \quad \vb{B} = 2q\frac{\hat{\vb{v}}\times\vb{r}_\perp}{r_\perp^2}\delta(ct-z)
+	\]
+	where $\hat{\vb{v}}$ is a unit vector in the direction of the particle's velocity.
+	\item[(b)] Show by substitution into the Maxwell equations that these fields are consistent with a 4-vector source density,
+	\[
+	J^\alpha = qcv^\alpha\delta^{(2)}(\vb{r}_\perp)\delta(ct-z)
+	\]
+	where the 4-vector $v^\alpha=(1,\hat{\vb{v}})$
+	\item[(c)] Show that the fields of part (a) are derivable from either of the following 4-vector potentials,
+	\[
+	A^0 = A^z = -2q\delta(ct-z)\ln(\lambda r_\perp); \quad \vb{A}_\perp = 0
+	\]
+	or
+	\[
+	A^0 = 0 = A^z; \quad \vb{A}_\perp = -2q\Theta(ct-z)\nabla_\perp\ln(\lambda r_\perp)
+	\]
+	where $\lambda$ is an irrelevant parameter setting the scale of the logarithm.
+	
+	Show that the two potentials differ by a gauge transformation and find the gauge function, $\chi$.
+\end{enumerate}
+Reference: R. Jackiw, D. Kabat, and M. Ortiz, \textit{Phys. Lett. B} \textbf{277}, 148 (1992).
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A particle of mass $M$ and 4-momentum $P$ decays into two particles of masses $m_1$ and $m_2$.
+\begin{enumerate}
+	\item[(a)] Use the conservation of energy and momentum in the form, $p_2=P-p_1$, and the invariance of scalar products of 4-vectors to show that the total energy of the first particle in the rest frame of the decaying particle is
+	\[
+	E_1 = \frac{M^2 + m_1^2 - m_2^2}{2M}
+	\]
+	and that $E_2$ is obtained by interchanging $m_1$ and $m_2$.
+	\item[(b)] Show that the \textit{kinetic energy} $T_i$ of the $i$th particle in the same frame is
+	\[
+	T_i = \Delta M\left( 1 - \frac{m_i}{M} - \frac{\Delta M}{2M} \right)
+	\]
+	where $\Delta M=M-m_1-m_2$ is the mass excess or $Q$ value of the process.
+	\item[(c)] The charged pi-meson ($M=139.6$ MeV) decays into a mu-meson ($m_1=105.7$ MeV) and a neutrino $(m_2=0)$. Calculate the kinetic energies of the mu-meson and the neutrino in the pi-meson's rest frame. The unique kinetic energy of the muon is the signature of a two-body decay. It entered importantly in the discovery of the pi-meson in photographic emulsions by Powell and coworkers in 1947.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The lambda particle $(\Lambda)$ is a neutral baryon of mass $M=1115$ MeV that decays with a lifetime of $\tau=2.9\times10^{-10}$ s into a nucleon of mass $m_1\simeq939$ MeV and a pi-meson of mass $m_2\simeq140$ MeV. It was first observed in flight by its charged decay mode $\Lambda\to p+\pi^-$ in cloud chambers. The charged tracks originate from a single point and have the appearance of an inverted vee or lambda. The particles' identities and momenta can be inferred from their ranges and curvature in the magnetic field of the chamber.
+\begin{enumerate}
+	\item[(a)] Using conservation of momentum and energy and the invariance of scalar products of 4-vectors show that, if the opening angle $\theta$ between the two tracks is measured, the mass of the decaying particle can be found from the formula
+	\[
+	M^2 = m_1^2 + m_2^2 + 2E_1E_2 - 2p_1p_2\cos\theta
+	\]
+	where here $p_1$ and $p_2$ are the magnitudes of the 3-momenta.
+	\item[(b)] A lambda particle is created with a total energy of 10 GeV in a collision in the top plate of a cloud chamber. How far on the average will it travel in the chamber before decaying? What range of opening angles will occur for a 10 GeV lambda if the decay is more or less isotropic in the lambda's rest frame?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+If a system of mass $M$ decays or transforms at rest into a number of particles, the sum of whose masses is less than $M$ by an amount $\Delta M$,
+\begin{enumerate}
+	\item[(a)] show that the maximum kinetic energy of the $i$th particle (mass $m_i$) is
+	\[
+	(T_i)_\text{max} = \Delta M\left( 1 - \frac{m_i}{M} - \frac{\Delta M}{2M} \right)
+	\]
+	\item[(b)] determine the maximum kinetic energies in MeV and also the ratios to $\Delta M$ for each of the particles in the following decays or transformations of particles at rest:
+	\begin{align*}
+		\mu &\to e + \nu + \bar{\nu} \\
+		K^+ &\to \pi^+ + \pi^- + \pi^+ \\
+		K^\pm &\to e^\pm + \pi^0 + \nu \\
+		K^\pm &\to \mu^\pm + \pi^0 + \nu \\
+		p + \bar{p} &\to 2\pi^+ + 2\pi^- + \pi^0 \\
+		p + \bar{p} &\to K^+ + K^- + 3\pi^0
+	\end{align*}
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The presence in the universe of an apparently uniform "sea" of blackbody radiation at a temperature of roughly 3K gives one mechanism for an upper limit on the energies of photons that have traveled an appreciable distance since their creation. Photon-photon collisions can result in the creation of a charged particle and its antiparticle ("pair creation") if there is sufficient energy in the center of "mass" of the two photons. The lowest threshold and also the largest cross section occurs for an electron-positron pair.
+\begin{enumerate}
+	\item[(a)] Taking the energy of a typical 3K photon to be $E=2.5\times10^{-1}$ eV, calculate the energy for an incident photon such that there is energy just sufficient to make an electron-positron pair. For photons with energies larger than this threshold value, the cross section increases to a maximum of the order of $(e^2/mc^2)^2$ and then decreases slowly at higher energies. This interaction is one mechanism for the disappearance of such photons as they travel cosmological distances.
+	\item[(b)] There is some evidence for a diffuse x-ray background with photons having energies of several hundred electron volts or more. Beyond 1 keV the spectrum falls as $E^{-n}$ with $n\simeq1.5$. Repeat the calculation of the threshold incident energy, assuming that the energy of the photon in the "sea" is 500 eV.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+In a collision process a particle of mass $m_2$, at rest in the laboratory, is struck by a particle of mass $m_1$, momentum $\vb{p}_\text{LAB}$ and total energy $E_\text{LAB}$. In the collision the two initial particles are transformed into two others of mass $m_3$ and $m_4$. The configurations of the momentum vectors in the center of momentum (cm) frame (traditionally called the center-of-mass frame) and the laboratory frame are shown in the figure.
+\begin{center}
+	\includegraphics[width=12cm]{images/23.jpeg}
+\end{center}
+\begin{enumerate}
+	\item[(a)] Use invariant scalar products to show that the total energy $W$ in the cm frame has its square given by
+	\[
+	W^2 = m_1^2 + m_2^2 + 2m_2E_\text{LAB}
+	\]
+	and that the cms 3-momentum $\vb{p}'$ is
+	\[
+	\vb{p}' = \frac{m_2\vb{p}_\text{LAB}}{W}
+	\]
+	\item[(b)] Show that the Lorentz transformation parameters $\bm{\beta}_\text{cm}$ and $\gamma_\text{cm}$ describing the velocity of the cm frame in the laboratory are
+	\[
+	\bm{\beta}_\text{cm} = \frac{\vb{p}_\text{LAB}}{m_2 + E_\text{LAB}}, \quad \gamma_\text{cm} = \frac{m_2 + E_\text{LAB}}{W}
+	\]
+	\item[(c)] Show that the results of parts (a) and (b) reduces in the nonrelativistic limit to the familiar expressions,
+	\[
+	W \simeq m_1 + m_2 + \left( \frac{m_2}{m_1 + m_2} \right)\frac{p_\text{LAB}^2}{2m_1}
+	\]
+	\[
+	\vb{p}' \simeq \left( \frac{m_2}{m_1 + m_2} \right)\vb{p}_\text{LAB}, \quad \bm{\beta}_\text{cm} \simeq \frac{\vb{p}_\text{LAB}}{m_1 + m_2}
+	\]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The threshold kinetic energy $T_\text{th}$ in the laboratory for a given reaction is the kinetic energy of the incident particle on a stationary target just sufficient to make the center of mass energy $W$ equal to the sum of the rest energies of the particles in the final state. Calculate the threshold kinetic energies for the following processes. Express your answers in MeV or GeV and also in units of the rest energy of the incident particle (unless it is a massless particle).
+\begin{enumerate}
+	\item[(a)]  Pi-meson photoproduction, $\gamma p\to\pi^0p$
+	\[
+	(m_p = 938.5 \ \text{MeV}, \quad m_{\pi^0} = 135.0 \ \text{MeV})
+	\]
+	\item[(b)] Nucleon-antinucleon pair production in nucleon-nucleon collisions, for example, $pp\to ppp\bar{p}$.
+	\item[(c)] Nucleon-antinucleon pair production in electron-electron collisions, $e^-e^-\to e^-e^-p\bar{p}$ and $e^+e^-\to p\bar{p}$ ($m_e=0.511$ MeV).
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+In colliding beam machines such as the Tevatron at Fermilab of the numerous $e^+e^-$ storage rings, counterrotating relativistic beams of particles are stored and made to collide more or less head-on in one or more interaction regions. Let the particles in the two beams have masses $m_1$ and $m_2$ and momenta $p_1$ and $p_2$, respectively, and let them intersect with an angle $\theta$ between the two beams.
+\begin{enumerate}
+	\item[(a)] Show that, to order $(m/p)^2$ inclusive, the square of the total energy in the cm frame is
+	\[
+	W^2 = 4p_1p_2\cos^2\frac{\theta}{2} + (p_1+p_2)\left( \frac{m_1^2}{p_1} + \frac{m_2^2}{p_2} \right)
+	\]
+	\item[(b)] Show that the cm inertial frame has a velocity in the laboratory given by
+	\[
+	\beta_\text{cm} = \frac{(p_1+p_2)\sin\theta/2}{(E_1+E_2)\sin\alpha}
+	\]
+	where
+	\[
+	\tan\alpha = \left( \frac{p_1+p_2}{p_1-p_2} \right)\tan\frac{\theta}{2}
+	\]
+	The angle $\alpha$ is defined in the figure.
+	\item[(c)] Check that the results of part (b) agree with those of Problem 1.23b.
+	\item[(d)] If the crossing angle is $\theta=20^\circ$ and the colliding protons have $p_1=p_2=100$ GeV/$c$, is the laboratory frame a reasonable approximation to the cm frame? Consider, for example, a proton-proton inelastic collision involving pion production and examine the collinearity of two pions produced with equal and opposite momenta of 10 GeV/$c$ in the cm frame.
+\end{enumerate}
+\begin{center}
+	\includegraphics[width=7cm]{images/25.jpeg}
+\end{center}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+In an elastic scattering process the incident particle imparts energy to the stationary target. The energy $\Delta E$ lost by the incident particle appears as recoil kinetic energy of the target. In the notation of Problem 11.23, $m_3=m_1$ and $m_4=m_2$, while $\Delta E=T_4=E_4-m_4$.
+\begin{enumerate}
+	\item[(a)] Show that $\Delta E$ can be expressed in the following different ways,
+	\begin{align*}
+		\Delta E &= \frac{m_2}{W^2}p_\text{LAB}^2(1-\cos\theta') \\
+		\Delta E &= \frac{2m_2p_\text{LAB}^2\cos^2\theta_4}{W^2 + p_\text{LAB}^2\sin^2\theta_4} \\
+		\Delta E &= \frac{Q^2}{2m_2}
+	\end{align*}
+	where $Q^2=-(p_1-p_3)^2=(\vb{p}_1-\vb{p}_3)^2-(E_1-E_3)^2$ is the Lorentz invariant momentum transfer (squared).
+	\item[(b)] Show that for charged particles other than electrons incident on stationary electrons $(m_1\gg m_2)$ the maximum energy loss is approximately
+	\[
+	\Delta E_\text{max} \simeq 2\gamma^2\beta^2m_e
+	\]
+	where $\gamma$ and $\beta$ are characteristic of the incident particle and $\gamma\ll(m_1/m_e)$. Give this result a simple interpretation by considering the relevant collision in the rest frame of the incident particle and then transforming back to the laboratory.
+	\item[(c)] For electron-electron collisions, show that the maximum energy transfer is
+	\[
+	\Delta E_\text{max}^{(e)} = (\gamma-1)m_e
+	\]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] A charge density $\rho'$ of zero total charge, but with a dipole moment $\vb{p}$, exists in reference frame $K'$. There is no current density in $K'$. The frame $K'$ moves with a velocity $\vb{v}=\bm{\beta}c$ in the frame $K$. Find the charge and current densities $\rho$ and $\vb{J}$ in the frame $K$ and show that there is a magnetic dipole moment, $\vb{m}=(\vb{p}\times\bm{\beta})/2$, correct to first order in $\beta$. What is the electric dipole moment in $K$ to the same order in $\beta$?
+	\item[(b)] Instead of the charge density, but no current density, in $K'$, consider no charge density, but a current density $\vb{J}'$ that had a magnetic dipole moment $\vb{m}$. Find the charge and current densities in $K$ and show that to first order in $\beta$ there is an electric dipole moment $\vb{p}=\bm{\beta}\times\vb{m}$ in addition to the magnetic dipole moment.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Revisit Problems 6.21 and 6.22 from the viewpoint of Lorentz transformations. An electric dipole instantaneously at rest at the origin in the frame $K'$ has potentials, $\Phi'=\vb{p}\cdot\vb{r}'/r'^3$, and $\vb{A}'=0$ (and this only an electric field). The frame $K'$ moves with uniform velocity $\vb{v}=\bm{\beta}c$ in the frame $K$.
+\begin{enumerate}
+	\item[(a)] Show that in frame $K$ to first order in $\beta$ the potentials are
+	\[
+	\Phi = \frac{\vb{p}\cdot\vb{R}}{R^3}, \quad \vb{A} = \bm{\beta}\frac{(\vb{p}\cdot\vb{R})}{R^3}
+	\]
+	where $\vb{R}=\vb{x}-\vb{x}_0(t)$, with $\vb{v}=d\vb{x}_0/dt$ at time $t$.
+	\item[(b)] Show explicitly that the potentials in $K$ satisfy the Lorentz condition.
+	\item[(c)] Show that to first order in $\beta$ the electric field $\vb{E}$ in $K$ is just the electric dipole field (centered at $\vb{x}_0$), or a dipole field plus time-dependent higher multipoles, if viewed from a fixed origin, and the magnetic field is $\vb{B}=\bm{\beta}\times\vb{E}$. Where is the effective magnetic dipole moment of Problem 6.21 or 11.27a?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Instead of the electric dipole potential of Problem 11.28, consider a point magnetic moment $\vb{m}$ in the moving frame $K'$, with its potentials, $\Phi'=0$, $\vb{A}'=\vb{m}\times\vb{r}'/r'^3$ (and so only a magnetic field).
+\begin{enumerate}
+	\item[(a)] Show that to first order in $\beta$ the potentials in $K$ are
+	\[
+	\bm{\Phi} = \frac{(\bm{\beta}\times\vb{m})\cdot\vb{R}}{R^3}, \quad \vb{A} = \frac{(\vb{m}\times\vb{R})}{R^3} 
+	\]
+	Note that the scalar potential is the same as the static potential of the electric dipole moment of Problem 1.27b. [But this gives only the irrotational part of the electric field.]
+	\item[(b)] Calculate the electric and magnetic fields in $K$ from the potentials and show that the electric field can be expressed alternatively as
+	\begin{align*}
+		\vb{E} &= \vb{E}_\text{dipole}(\vb{p}_\text{eff}=\bm{\beta}\times\vb{m}) - \vb{m}\times\frac{[3\vb{n}(\vb{n}\cdot\bm{\beta})-\bm{\beta}]}{R^3} \\
+		\vb{E} &= \vb{E}_\text{dipole}\left(\vb{p}_\text{eff}=\frac{\bm{\beta}}{2}\times\vb{m}\right) + \frac{3}{2}\vb{n}\times\frac{[\vb{m}(\vb{n}\cdot\bm{\beta}) + \bm{\beta}(\vb{n}\cdot\vb{m})]}{R^3} \\
+		\vb{E} &= \vb{B}\times\bm{\beta} \\
+	\end{align*}
+	where $\vb{B}$ is the magnetic dipole field. In light of Problem 6.22, comment on the interpretation of the different forms.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An isotropic linear material medium, characterized by the constitutive relations (in rest frame $K'$), $\vb{D}'=\epsilon\vb{E}'$ and $\mu\vb{H}'=\vb{B}'$, is in the uniform translation with velocity $\vb{v}$ in the inertial frame $K$. By exploiting the fact that $F_{\mu\nu}=(\vb{E},\vb{B})$ and $G_{\mu\nu}=(\vb{D},\vb{H})$ transform as second rank 4-tensors under Lorentz transformations, show that the macroscopic fields $\vb{D}$ and $\vb{H}$ are given in terms of $\vb{E}$ and $\vb{B}$ by
+\begin{align*}
+	\vb{D} &= \epsilon\vb{E} + \gamma^2\left( \epsilon-\frac{1}{\mu} \right)[\beta^2\vb{E}_\perp + \bm{\beta}\times\vb{B}] \\
+	\vb{H} &= \frac{1}{\mu}\vb{B} + \gamma^2\left( \epsilon-\frac{1}{\mu} \right)[-\beta^2\vb{B}_\perp + \bm{\beta}\times\vb{E}]
+\end{align*}
+where $\vb{E}_\perp$ and $\vb{B}_\perp$ are components perpendicular to $\vb{v}$.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider a hollow right-circular cylinder of magnetic insulator (relative permeabilities $\epsilon$ and $\mu$ and inner and outer radii $a$ and $b$) set in rotation about its axis at angular speed $\omega$ in a uniform axial magnetic field $B_0$. In 1913 the Wilsons measured the voltage difference between its inner and outer surfaces caused by a radial internal electric field. Assuming that locally the relations of Problem 11.30 hold, that the velocity $\vb{v}=\omega\rho\hat{\bm{\phi}}$, and that there are only the field components $E_\rho$ and $B_z$, which are independent of $z$ and $\phi$, solve the equations $\nabla\cdot\vb{D}=0$ and $\nabla\times\vb{H}=0$ within the cylinder and show that the internal fields are
+\[
+E_\rho=-\frac{\mu\omega\rho B_0}{c(1-\omega^2\rho^2/c^2)}\left( 1-\frac{1}{\mu\epsilon} \right); \quad B_z = \mu B_0\left[ \frac{1-\omega^2\rho^2/c^2\mu\epsilon}{1-\omega^2\rho^2/c^2} \right]
+\]
+and that for nonrelativistic motion $\omega b/c\ll1$ the voltage difference is
+\[
+V = \frac{\mu\omega}{2c}B_0(b^2-a^2)\left( 1-\frac{1}{\mu\epsilon} \right)
+\]
+This experiment was an early validation of special relativity and Minkowski's electrodynamics of material media in motion. If you are curious about how the Wilsons made a magnetic insulator, look up the paper.
+
+Reference: M. Wilson and H. A. Wilson, \textit{Proc. Roy, Soc. London} \textbf{A89}, 99-106 (1913).
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\end{document}

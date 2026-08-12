@@ -1,0 +1,655 @@
+% ============================================================
+%  J. D. Jackson – Classical Electrodynamics (3rd Ed.)
+%  Chapter 1: Introduction to Electrostatics – Problem Set
+% ============================================================
+
+\documentclass[12pt]{article}
+
+% — Packages —
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{physics}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{mdframed}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{bm}
+\usepackage{mathrsfs}
+\pgfplotsset{compat=1.15}
+
+% — Page style —
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Plane Electromagnetic Waves and Wave Propagation}
+\lhead{Jackson}
+\cfoot{\thepage}
+
+% — Colors —
+\definecolor{probcolor}{RGB}{0, 70, 127}
+
+% — Problem environment —
+\newcounter{problem}
+\newenvironment{problem}[1][]{%
+\refstepcounter{problem}%
+\begin{mdframed}[linecolor=probcolor, linewidth=0.8pt,
+innerleftmargin=8pt, innerrightmargin=8pt,
+innertopmargin=6pt, innerbottommargin=6pt]%
+\noindent\textbf{\color{probcolor}Problem \theproblem\ifx&#1&\else\ \ (#1)\fi}\quad
+}{%
+\end{mdframed}%
+\vspace{6pt}
+}
+
+% — Solution environment —
+\newenvironment{solution}{%
+\par\noindent\textbf{Solution.}\quad
+}{%
+\hfill$\blacksquare$\par\vspace{12pt}
+}
+
+% — Section formatting —
+\titleformat{\section}{\large\bfseries\color{probcolor}}{}{0em}{}[\titlerule]
+
+% ============================================================
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Plane Electromagnetic Waves and Wave Propagation}}\par
+\vspace{6pt}
+{\large J. D. Jackson, \textit{Classical Electrodynamics} (3rd Ed.)}\par
+\vspace{4pt}
+{\normalsize Problem Set: Chapter 7}\par
+\vspace{2pt}
+{\small Started: \today}\par
+\end{center}
+
+\vspace{8pt}
+\hrule
+\vspace{16pt}
+
+% ============================================================
+
+\begin{problem}
+% Problem statement here
+For each set of Stokes parameters below deduce the amplitude of the electric field, up to an overall phase, in both linear polarization and circular polarization bases and make an accurate drawing similar to Fig. 7.4 showing the lengths of the axes of one of the ellipses and its orientation.
+\begin{enumerate}
+	\item[(a)] $s_0=3, \quad s_1=-1, \quad s_2=2, \quad s_3=-2$
+	\item[(b)] $s_0=25, \quad s_1=0, \quad s_2=24, \quad s_3=7$
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A plane wave is incident on a layered interface as shown in the figure. The indices of refraction of the three nonpermeable media are $n_1,n_2,n_3$. The thickness of the intermediate layer is $d$. Each of the other media is semi-infinite.
+\begin{enumerate}
+	\item[(a)] Calculate the transmission and reflection coefficients (ratios of transmitted and reflecting Poynting's flux to the incident flux), and sketch their behavior as a function of frequency for $n_1=1,n_2=2,n_3=3$; $n_1=3,n_2=2,n_3=1$; and $n_1=2,n_2=4,n_3=1$.
+	\begin{center}
+		\includegraphics[width=6cm]{images/2.jpeg}
+	\end{center}
+	\item[(b)] The medium $n_1$ is part of an optical system (e.g., a lens); medium $n_3$ is air $(n_3=1)$. It is desired to put an optical coating (medium $n_2$) on the surface so that there is no reflected wave for a frequency $\omega_0$. What thickness $d$ and index pf refracting $n_2$ are necessary?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Two plane semi-infinite slabs of the same uniform, isotropic, nonpermeable, lossless dielectric with index of refraction $n$ are parallel and separated by an air gap $(n=1)$ of width $d$. A plane electromagnetic wave of frequency $\omega$ is incident on the gap from one of the slabs with angle of incidence $i$. For linear polarization \textit{both} parallel \textit{and} perpendicular to the plane of incidence,
+\begin{enumerate}
+	\item[(a)] calculate the ratio of power transmitted into the second slab to the incident power and the ratio of reflected to incident power;
+	\item[(b)] for $i$ greater than the critical angle for total internal reflection, sketch the ratio of transmitted power to incident power as a function of $d$ measured in units of wavelength in the gap.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A plane-polarized electromagnetic wave of frequency $\omega$ in free space is incident normally on the flat surface of a nonpermeable medium of conductivity $\sigma$ and dielectric constant $\epsilon$.
+\begin{enumerate}
+	\item[(a)] Calculate the amplitude and phase of the reflected wave relative to the incident wave for arbitrary $\sigma$ and $\epsilon$.
+	\item[(b)] Discuss the limiting cases of a very poor and a very good conductor, and show that for a good conductor the reflection coefficient (ratio of reflected to incident intensity) is approximately
+	\[
+	R \simeq 1 - 2\frac{\omega}{c}\delta
+	\]
+	where $\delta$ is the skin depth.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A plane polarized electromagnetic wave $\vb{E}=\vb{E}_ie^{i\vb{k}\cdot\vb{x} - i\omega t}$ is incident normally on a flat uniform sheet of an \textit{excellent} conductor $(\sigma\gg\omega\epsilon_0)$ having a thickness $D$. Assuming that in space and in the conducting sheet $\mu/\mu_0=\epsilon/\epsilon_0-1$, discuss the reflection and transmission of the incident wave.
+\begin{enumerate}
+	\item[(a)] Show that the amplitudes of the reflected and transmitted waves, correct to the first order in $(\epsilon_0\omega/\sigma)^{1/2}$, are:
+	\begin{align*}
+		\frac{E_r}{E_i} &= \frac{-(1-e^{-2\lambda})}{(1-e^{-2\lambda}) + \gamma(1+e^{-2\lambda})} \\
+		\frac{E_t}{E_i} &= \frac{2\gamma e^{-\lambda}}{(1-e^{-2\lambda}) + \gamma(1+e^{-2\lambda})}
+	\end{align*}
+	where
+	\begin{align*}
+		\gamma &= \sqrt{\frac{2\epsilon_0\omega}{\sigma}}(1-i) = \frac{\omega\delta}{c}(1-i) \\
+		\lambda &= (1-i)D/\delta
+	\end{align*}
+	and $\delta=\sqrt{2/\omega\mu\sigma}$ is the penetration depth.
+	\item[(b)] Verify that for zero thickness and infinite thickness you obtain the proper limiting results.
+	\item[(c)] Show that, except for sheets of very small thickness, the transmission coefficient is
+	\[
+	T = \frac{8(\Re{\gamma})^2e^{-2D/\delta}}{1 - 2e^{-2D/\delta}\cos(2D/\delta) + e^{-4D/\delta}}
+	\]
+	sketch $\log T$ as a function of $(D/\delta)$, assuming $\Re{\gamma}=10^{-2}$.
+	
+	Define "very small thickness."
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A plane wave of frequency $\omega$ is incident normally from vacuum on a semi-infinite slab of material with a \textit{complex} index of refraction $n(\omega)$ $[n^2(\omega)=\epsilon(\omega)/\epsilon_0]$.
+\begin{enumerate}
+	\item[(a)]  Show that the ratio of reflected power to incident power is
+	\[
+	R = \left| \frac{1 - n(\omega)}{1 + n(\omega)} \right|^2
+	\]
+	while the ratio of power transmitted into the medium to the incident power is
+	\[
+	T = \frac{4\Re{n(\omega)}}{|1 + n(\omega)|^2}
+	\]
+	\item[(b)] Evaluate $\Re{i\omega(\vb{E}\cdot\vb{D}^* - \vb{B}\cdot\vb{H}^*)/2}$ as a function of $(x,y,z)$. Show that this rate of change of energy per unit volume accounts for the relative transmitted power $T$.
+	\item[(c)] For a conductor, with $n^2=1+i(\sigma/\omega\epsilon_0)$, $\sigma$ real, write out the results of parts (a) and (b) in the limit $\epsilon_0\omega\ll\sigma$. Express your answer in terms of $\delta$ as much as possible. Calculate $\frac{1}{2}\Re{\vb{J}^*\cdot\vb{E}}$ and compare with the results of part (b). Do both enter the complex form of Poynting's theorem?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A ribbon beam of plane-polarized radiation of wavelength $\lambda$ is totally reflected internally at a plane boundary between two nonpermeable, media with indices of refraction $n$ and $n'$. $(n'<n)$. As discussed in Section 7.4, the ratio of the reflected to incident amplitudes is a complex number of modulus unity, $E_0''/E_0=\exp[i\phi(i,i_0)]$ for the angle of incidence $i>i_0$, where $\sin i_0=n'/n$.
+\begin{enumerate}
+	\item[(a)] Show that for a "monochromatic" ribbon beam of radiation in the $z$ direction with an electric field amplitude, $E(x)e^{(ikz-i\omega t)}$, where $E(x)$ is smooth and finite in transverse extent (but many wavelengths broad), the lowest order approximation in terms of plane waves is
+	\[
+	\vb{E}(x,z,t) = \bm{\epsilon}\int \, d\kappa \, A(\kappa)e^{i\kappa x + ikz - i\omega t}
+	\]
+	where $\bm{\epsilon}$ is a polarization vector, and $A(\kappa)$ is the Fourier transform of $E(x)$, with support in $\kappa$ around $\kappa=0$ small compared to $k$. The finite beam consists of plane waves with a small range of angles of incidence, centered around the geometrical optics value.
+	\item[(b)] Consider the reflected beam and show that for $i>i_0$ the electric field can be expressed approximately as
+	\[
+	\vb{E}''(x,z,t) = \bm{\epsilon}''E(x''-\delta x)\exp[i\vb{k}''\cdot\vb{x} - i\omega t + i\phi(i,i_0)]
+	\]
+	where $\bm{\epsilon}''$ is a polarization vector, $x''$ is the $x$ coordinate perpendicular to $\vb{k}''$, the reflected wave vector, and $\delta x = -(1/k)[d\phi(i,i_0)/di]$.
+	\item[(c)] With the Fresnel expressions of Section 7.3 for the phases $\phi(i,i_0)$ for the two states of plane polarization, show that the lateral displacement of reflected beams with respect to the geometric optics position are
+	\[
+	D_{\perp} = \frac{\lambda}{\pi}\frac{\sin i}{(\sin^2i - \sin^2i_0)^{1/2}} \quad \text{and} \quad D_{\parallel} = D_{\perp}\cdot\frac{\sin^2i_0}{[\sin^2i - \cos^2i\cdot\sin^2i_0]}
+	\]
+	The displacement is known as the \textit{Goos-Hänchen effect} (\textit{op. cit.}).
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A monochromatic plane wave of frequency $\omega$ is incident normally on a stack of layers of various thickness $t_j$ and lossless indices of refraction $n_j$. Inside the stack, the wave has both forward and backward moving components. The change in the wave through any interface from one side of a layer to the other can be described by means of $2\times2$ transfer matrices. If the electric field is written as
+\[
+E = E_+e^{ikx} + E_-e^{-ikx}
+\]
+in each layer, the transfer matrix equation $E'=TE$ is explicitly
+\[
+\begin{pmatrix}
+	E_+' \\ E_-'
+\end{pmatrix}
+=
+\begin{pmatrix}
+	t_{11} & t_{12} \\
+	t_{21} & t_{22}
+\end{pmatrix}
+\begin{pmatrix}
+	E_+ \\ E_-
+\end{pmatrix}
+\]
+\begin{enumerate}
+	\item[(a)] Show that the transfer matrix for propagation inside, but across, a layer of index of refraction $n_j$ and thickness $t_j$ is
+	\[
+	T_{\text{layer}}(n_j,t_j) = 
+	\begin{pmatrix}
+		e^{ik_jt_j} & 0 \\
+		0 & e^{-ik_jt_j}
+	\end{pmatrix} = 
+	I\cos(k_jt_j) + i\sigma_3\sin(k_jt_j)
+	\]
+	where $k_j=n_j\omega/c$, $I$ is the unit matrix, and $\sigma_k$ are the Pauli spin matrices of quantum mechanics. Show that the inverse matrix is $T^*$.
+	\item[(b)] Show that the transfer matrix to cross an interface from $n_1$ $(x<x_0)$ to $n_2$ $(x>x_0)$ is
+	\[
+	T_{\text{interface}}(2,1) = 
+	\frac{1}{2}
+	\begin{pmatrix}
+		n+1 & -(n-1) \\
+		-(n-1) & n+1
+	\end{pmatrix} =
+	I\frac{(n+1)}{2} - \sigma_1\frac{(n-1)}{2}
+	\] 
+	where $n=n_1/n_2$.
+	\item[(c)]
+	Show that for a complete stack
+	\[
+	E_{\text{trans}} = \frac{\det(T)}{t_{22}}E_{\text{inc}}, \quad E_{\text{refl}} = -\frac{t_{21}}{t_{22}}E_{\text{inc}}
+	\]
+	where $t_{ij}$ are the of elements $T$, the product of the forward-going transfer matrices, including from the material filling space on the incident side into the first layer and from the last layer inter the medium filling space on the transmitted side.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A stack of optical elements consists of $N$ layers with index of refraction $n$ and thickness $t_1$, separated by air gaps $(n_2=1)$ of thickness $t_2$. A monochromatic plane wave is incident normally. With appropriate thicknesses, a modest number of layers can cause almost total reflection of a given range of frequencies, even for normal $n$ values (e.g., $1.3<n<1.8$).
+\begin{enumerate}
+	\item[(a)] Show the transfer matrix for the stack is $T_{\text{stack}}=T^N(I\cos\alpha_2 - i\sigma_3\sin\alpha_2)$, where $\alpha_2 = \omega t_2/c$, and the single air gap plus foil transfer matrix is
+	\begin{align*}
+		T &= (1/4n)\{ [(n+1)^2\cos(\alpha_1 + \alpha_2) - (n-1)^2\cos(\alpha_1 - \alpha_2)]I \\
+		&\ \ \ \ \ \ \ \ \ \ \quad + i\sigma_3[(n+1)^2\sin(\alpha_1 + \alpha_2) + (n-1)^2\sin(\alpha_1 - \alpha_2)] \\
+		&\ \ \ \ \ \ \ \ \ \ \quad + 2\sigma_1(n^2-1)\sin\alpha_1\sin\alpha_2 \\
+		&\ \ \ \ \ \ \ \ \ \ \quad - 2\sigma_2(n^2-1)\sin\alpha_1\cos\alpha_2\}
+	\end{align*}
+	with $\alpha_1=n\omega t_1/c$.
+	\item[(b)] If all layers (both air gaps and foils) have optical thicknesses of a quarter-wavelength of the incident wave, show that
+	\[
+	T = -\exp(-\lambda\sigma_1), \quad \text{where} \ \lambda = \ln(n)
+	\]
+	is (roughly) the amplitude "decay constant" per layer. Show that the fractional transmitted intensity is
+	\[
+	\frac{|E_{\text{trans}}|^2}{|E_{\text{inc}}|^2} = \sech^2[N\ln(n)] = \frac{4n^{2N}}{n^{2N} + 1} \to 4\exp[-N\ln(n^2)]
+	\]
+	The asymptotic form holds for $n^{2N}\gg1$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An arbitrary optical element of length $L$ is placed in a uniform nonabsorbing medium with index of refraction $n(\omega)$ with its front face at $x=0$ and its back face at $x=L$. If a monochromatic plane wave of frequency $\omega$ with amplitude $\psi_{\text{inc}}(\omega,x,t)=\exp[ik(\omega)x - i\omega t]$ is incident on the front face of the element, the transmitted wave amplitude is $\psi_{\text{trans}}(\omega,x,t)=\exp[ik(\omega)(x-L) - i\omega t]$, where the relative transmission amplitude $T(\omega) = \tau(\omega)\exp[i\phi(\omega)]$ is a complex quantity of magnitude $\tau(\omega)$ and phase $\phi(\omega)$.
+
+A plane wave of radiation $\psi_{\text{inc}}(x,t)$, consisting of a coherent superposition of different frequencies centered around $\omega=\omega_0$, with support $A(\omega)$ narrow on the scale of variation of $\tau(\omega)$, $\phi(\omega)$, and $k(\omega)$, is incident on the optical element. Show that the transmitted wave for $x>L$ is approximately
+\[
+\psi_{\text{trans}}(x,t) \approx \tau(\omega_0)e^{i\beta}\psi_{\text{inc}}(x',t')
+\]
+where $\beta$ is a constant phase and $x'=x-L$, $t'=t-T$. The transit or group delay time (sometimes attributed in another context to E.P. Wigner) is $T=[d\phi(\omega)/d\omega]_{\omega=\omega_0}$. If $cT<L$, some authors speak of superluminal propagation through the element. Discuss.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A simple example of the transit time of the preceding problem is afforded by a slab of lossless dielectric of thickness $d$ and index of refraction $n$ in vacuum.
+\begin{enumerate}
+	\item[(a)] For a plane wave incident normally, show that the magnitude of the transmitted amplitude is
+	\[
+	|\tau(\omega)| = \frac{4n}{\sqrt{[(n+1^2) - (n-1)^2\cos(2z)]^2 + [(n-1)^2\sin(2z)]^2}}
+	\]
+	where $z=n\omega d/c$.
+	\item[(b)] Neglecting dispersion, show that for $z\to0$ and $z=\pi$, $|\tau|=1.0$ and $cT/d=(n^2+1)/2$, while for $z=\pi/2$ (quarter-wave plate), $|\tau|=2n/(n^2+1)$ and $cT/d=2n^2/(n^2+1)$. Show also that $cT/d$, averaged over any integer number of quarter-wavelength optical paths, is $\langle cT/d\rangle=n$. Does this result tell you anything about what you might expect for the observed transit time of a long wave train $(\Delta\omega/\omega)\ll1$ through a piece of window glass? Explain.
+	\item[(c)] Calculate numerically and plot the results as functions of $z$ for the magnitude of the transmission amplitude, its phase, and the transit time in units of $d/c$ for $n=1.5$ and $n=2.0$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The time-dependence of electrical disturbances in good conductors is governed by the frequency-dependent conductivity (7.58). Consider longitudinal electric fields in a conductor, using Ohm's law, the continuity equation, and the differential form of Coulomb's law.
+\begin{enumerate}
+	\item[(a)] Show that the time-Fourier-transformed charge density satisfies the equation
+	\[
+	[\sigma(\omega) - i\omega\epsilon_0]\rho(\vb{x},\omega) = 0
+	\]
+	\item[(b)] Using the representation $\sigma(\omega) = \sigma_0/(1-i\omega\tau)$, where $\sigma_0 = \epsilon_0\omega_p^2\tau$ and $\tau$ is a damping time, show that in the approximation $\omega_p\tau\gg1$ any initial disturbance will oscillate with the plasma frequency and decay in amplitude with a decay constant $\lambda=1/2\tau$. Note that if you use $\sigma(\omega)\simeq\sigma(0)=\sigma_0$ in part (a), you will find no oscillations and extremely rapid damping with the (wrong) decay constant $\lambda_w=\sigma_0/\epsilon_0$
+\end{enumerate}
+\textit{Reference:} W. M. Saslow and G. Wilkinson, \textit{Am. J. Phys.} \textbf{39}, 1244 (1971)
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A stylized model of the ionosphere is a medium described by the dielectric constant (7.59). Consider the earth with such a medium beginning suddenly at height $h$ and extending to infinity. For waves with polarization both perpendicular to the plane of incidence (from a horizontal antenna) and in the plane on incidence (from a vertical antenna),
+\begin{enumerate}
+	\item[(a)] show from Fresnel's equations for reflection and refraction that for $\omega>\omega_p$ there is a range of angles of incidence for which reflection is not total, but for larger angles there is total reflection back towards the earth.
+	\item[(b)] A radio amateur operating at a wavelength of 21 meters in the early evening finds that she can receive distant stations located more than 1000 km away, but non closer. Assuming that the signals are being reflected from the $F$ layer of the ionosphere at an effective height of 300 km, calculate the electron density. Compare with the known maximum and minimum $F$ layer densities of $\sim2\times10^{12}$ m$^{-3}$ in daytime and $\sim(2-4)\times10^{11}$ m$^{-3}$ at night.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A simple model of propagation of radio waves in the earth's ionosphere consists of a flat earth at $z=0$ and a nonuniform medium with $\epsilon=\epsilon(z)$ for $z>0$. Consider the Maxwell equations under the assumption that the fields are independent of $y$ and can be written as functions of $z$ times $e^{i(kx-\omega t)}$.
+\begin{enumerate}
+	\item[(a)] Show that the wave equation governing the propagation for $z>0$ is
+	\[
+	\frac{d^2F}{dz^2} + q^2(z)F = 0
+	\]
+	where
+	\[
+	q^2(z) = \omega^2\mu_0\epsilon(z) - k^2
+	\]
+	and $F=E_y$ for \textit{horizontal} polarization, and
+	\[
+	q^2(z) = \omega^2\mu_0\epsilon(z) + \frac{1}{2\epsilon}\frac{d^2\epsilon}{dz^2} - \frac{3}{4\epsilon^2}\left( \frac{d\epsilon}{dz} \right)^2 - k^2
+	\]
+	with $F=\sqrt{\epsilon/\epsilon_0}E_z$ for \textit{vertical} polarization.
+	\item[(b)] Use the WKB approximation to treat the propagation of waves directed vertically into the ionosphere $(k=0)$, assuming that the dielectric constant is given by (7.59) with a plasma frequency $\omega_p(z)$ governed by an electron density like that shown in Fig. 7.11. Verify that the qualitative arguments in Section 7.6 hold, with departures in detail only for $\omega\sim\omega_{p,\text{max}}$.
+	\item[(c)] Using the WKB results of part (b) and the concepts of the propagation of a pulse from Section 7.8, define an effective height of the ionosphere $h'(\omega)$ by calculating the time $T$ for a pulse of dominant frequency $\omega$ to travel up and be reflected back $(h'\equiv cT/2)$. [The WKB approximation is discussed in most books on quantum mechanics.]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The partially ionized interstellar medium (mostly hydrogen) responds to optical frequencies as an electron plasma in a weak magnetic field. The broad-spectrum pulses from a pulsar allow determination of some average properties of the interstellar medium (e.g., mean electron density and mean magnetic field). The treatment of an electronic plasma in a magnetic field of Section 7.6 is pertinent.
+\begin{enumerate}
+	\item[(a)] Ignoring the weak magnetic field and assuming that $\text{max}(\omega_p)\ll\omega$, show that $c$ times the transit time of a pulse of mean frequency $\omega$ from a pulsar a distance $R$ away is
+	\[
+	ct(\omega) \approx R + \frac{e^2}{2\epsilon_0m_e}\int n_e(z) \, dz
+	\]
+	where $n_e(z)$ is the electron density along the path of the light.
+	\item[(b)] The presence of the magnetic field causes a rotation of the plane of linear polarization (Faraday effect). Show that to lowest order in the magnetic field, the polarized light from the pulsar has its polarization rotated through an angle $\delta\theta(\omega)$:
+	\[
+	\delta\theta(\omega) \approx -\frac{e^3}{2\epsilon_0cm_e^2\omega^2}\int n_e(z)B_{\parallel}(z) \, dz
+	\]
+	where $B_{\parallel}(z)$ is the component of $\vb{B}$ parallel to the path of the light.
+	\item[(c)] Assuming you had an independent measure of the pulsar distance $R$, what observations would you make in order to infer $\langle n_e\rangle$ and $\langle B_{\parallel}\rangle$? What assumptions, if any, about the polarization are necessary?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Plane waves propagate in a homogeneous, nonpermeable, by \textit{anisotropic} dielectric. The dielectric is characterized by a tensor $\epsilon_{ij}$, but if coordinate axes are chosen as the principle axes, the components of displacement along these axes are related to the electric-field components by $D_i=\epsilon_iE_i$ $(i=1,2,3)$, where $\epsilon_i$ are the eigenvalues of the matrix $\epsilon_{ij}$.
+\begin{enumerate}
+	\item[(a)] Show that plane waves with frequency $\omega$ and wave vector $\vb{k}$ must satisfy
+	\[
+	\vb{k}\times(\vb{k}\times\vb{E}) + \mu_0\omega^2\vb{D} = 0
+	\]
+	\item[(b)] Show that for a given wave vector $\vb{k}=k\vb{n}$ there are two distinct modes of propagation with different phase velocities $v=\omega/k$ that satisfy the Fresnel equation
+	\[
+	\sum_{i=1}^3 \frac{n_i^2}{v^2-v_i^2} = 0
+	\]
+	where $v_i=1/\sqrt{\mu_0\epsilon_i}$ is called the principle velocity, and $n_i$ is the component of $\vb{n}$ along the $i$th principle axis.
+	\item[(c)] Show that $\vb{D}_a\cdot\vb{D}_b=0$, where $\vb{D}_a,\vb{D}_b$ are the displacements associated with the two modes of propagation.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the problem of dispersion and waves in an electronic plasma when a uniform external magnetic induction $\vb{B}_0$ is present, as in Section 7.6.
+\begin{enumerate}
+	\item[(a)] Show that in general the susceptibility tensor $\chi_{jk}(\omega)$  defined through $D_j=\sum_k\epsilon_{jk}E_k$, and $\epsilon_{jk}=\epsilon_0(\delta_{jk}+\chi_{jk})$, is
+	\[
+	\chi_{jk} = -\frac{\omega_p^2}{\omega^2(\omega^2 - \omega_B^2)}[\omega^2\delta_{jk} - \omega_B^2b_jb_k - i\omega\omega_B\epsilon_{jkl}b_l]
+	\]
+	where $\vb{b}$ is a unit vector in the direction of $\vb{B}_0$.
+	\item[(b)] By straightforward diagonalization of the dielectric tensor $\epsilon_{jk}$ or by an airtight argument based on the approach and results of Section 7.6, find the eigenvalues $\epsilon_j$, $j=1,2,3$.
+	\item[(c)] A plane wave $(\omega,\vb{k}=k\vb{n})$ must satisfy the vector equation of Problem 7.16a. Show that in terms of $\chi_{jk}$ the electric field and wave number must satisfy the three homogeneous equations,
+	\[
+	(1-\xi)E_j + \xi n_j(\vb{n}\cdot\vb{E}) + \sum_k \chi_{jk}E_k = 0, \quad j=1,2,3
+	\]
+	where $\xi=(ck/\omega)^2$. Keeping only first-order terms in an expansion of $\xi_{jk}$ in powers of $\omega_B/\omega$, show that the effective dielectric constant for propagation of the plane wave is
+	\[
+	\epsilon_\pm/\epsilon_0 \approx 1 - \frac{\omega_p^2}{\omega^2} \mp \frac{\omega_p^2\omega_B\vb{b}\cdot\vb{n}}{\omega^3}
+	\]
+	for positive and negative helicity waves.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Magnetohydrodynamic waves can occur in a compressible, nonviscous, perfectly conducting fluid in a uniform static magnetic induction $\vb{B}_0$. If the propagation direction is not parallel or perpendicular to $\vb{B}_0$, the waves are non separated into purely longitudinal (magnetostatic) or transverse (Alfvén) waves. Let the angle between the propagation direction $\vb{k}$ and the field $\vb{B}_0$ be $\theta$.
+\begin{enumerate}
+	\item[(a)] Show that there are three different waves with phase velocities given by
+	\begin{align*}
+		u_1^2 &= (v_A\cos\theta)^2 \\
+		u_{2,3}^2 &= \frac{1}{2}(s^2 + v_A^2) \pm \frac{1}{2}[(s^2 + v_A^2) - 4s^2v_A^2\cos^2\theta]^{1/2}
+	\end{align*}
+	where $s$ is the sound velocity in the fluid, and $v_A=(B_0^2/\mu\rho_0)^{1/2}$ is the Alfvén velocity.
+	\item[(b)] Find the velocity eigenvectors for the three different waves, and prove that the first (Alfvén) wave is always transverse, while the other two are neither longitudinal nor transverse.
+	\item[(c)] Evaluate the phase velocities and eigenvectors of the mixed waves in the approximation that $v_A\gg s$. Show that for one wave the only appreciable component of velocity is parallel to the magnetic field, while for the other the only component is perpendicular to the field and in the plane containing $\vb{k}$ and $\vb{B}_0$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An approximately monochromatic plane wave packet in one dimension has the instantaneous form, $u(x,0)=f(x)e^{ik_0x}$, with $f(x)$ the modulation envelope. For each of the forms $f(x)$ below, calculate the wave-number spectrum $|A(k)|^2$ of the packet, sketch $|u(x,0)|^2$ and $|A(k)|^2$, evaluate explicitly the rms deviations from the means $\Delta x$ and $\Delta k$ (defined in terms of the intensities $|u(x,0)|^2$ and $|A(k)|^2$), and test inequality (7.82).
+\begin{enumerate}
+	\item[(a)] $\displaystyle f(x) = Ne^{-\alpha|x|/2}$
+	\item[(b)] $\displaystyle f(x) = Ne^{-\alpha^2x^2/4}$
+	\item[(c)] $\displaystyle f(x) = \left\{ \begin{array}{ll} N(1-\alpha|x|) & \alpha|x|<1 \\ 0 & \alpha|x|>1 \end{array}\right.$
+	\item[(d)] $\displaystyle f(x) = \left\{ \begin{array}{ll} N & \alpha|x|<1 \\ 0 & \alpha|x|>1 \end{array}\right.$
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A homogeneous, isotropic, nonpermeable dielectric is characterized by an index of refraction $n(\omega)$, which is in general complex in order to describe absorptive processes.
+\begin{enumerate}
+	\item[(a)] Show that the general solution for plane waves in one dimension can be written
+	\[
+	u(x,t) = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} \, d\omega \, e^{-i\omega t}[A(\omega)e^{i(\omega/c)n(\omega)x} + B(\omega)e^{-i(\omega/c)n(\omega)x}]
+	\]
+	where $u(x,t)$ is a component of $\vb{E}$ or $\vb{B}$.
+	\item[(b)] If $u(x,t)$ is real, show that $n(-\omega)=n^*(\omega)$.
+	\item[(c)] Show that, if $u(0,t)$ and $\partial u(0,t)/\partial x$ are the boundary values of $u$ and its derivative at $x=0$, the coefficients $A(\omega)$ and $B(\omega)$ are
+	\[
+	\begin{Bmatrix}
+		A(\omega) \\ B(\omega)
+	\end{Bmatrix} = 
+	\frac{1}{2}\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} \, dt \, e^{i\omega t}\left[ u(0,t) \mp \frac{ic}{\omega n(\omega)}\frac{\partial u}{\partial x}(0,t) \right]
+	\]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the nonlocal (in time) connection between $\vb{D}$ and $\vb{E}$,
+\[
+\vb{D}(\vb{x},t) = \epsilon_0\left\{ \vb{E}(\vb{x},t) + \int \, d\tau \, G(\tau)\vb{E}(\vb{x},t-\tau) \right\}
+\]
+with the $G(\tau)$ appropriate for the single-resonance model,
+\[
+\epsilon(\omega)/\epsilon_0 = 1 + \omega_p^2(\omega_0^2 - \omega^2 - i\gamma\omega)^{-1}
+\]
+\begin{enumerate}
+	\item[(a)] Convert the nonlocal connection between $\vb{D}$ and $\vb{E}$ into an instantaneous relation involving derivatives of $\vb{E}$ with respect to time by expanding the electric field in the integral in a Taylor series in $\tau$. Evaluate the integrals over $G(\tau)$ explicitly up to at least $\partial^2\vb{E}/\partial t^2$.
+	\item[(b)] Show that the series obtained in part (a) can be obtained formally by converting the frequency-representation relation, $\vb{D}(\vb{x},\omega) = \epsilon(\omega)\vb{E}(\vb{x},\omega)$ into a space-time relation,
+	\[
+	\vb{D}(\vb{x},t) = \epsilon\left( i\frac{\partial}{\partial t} \right)\vb{E}(\vb{x},t)
+	\]
+	where the variable $\omega$ in $\epsilon(\omega)$ is replaced by $\omega\to i(\partial/\partial t)$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Use the Kramers-Kronig relation (7.120) to calculate the real part of $\epsilon(\omega)$, given the imaginary part of $\epsilon(\omega)$ for positive $\omega$ as
+\begin{enumerate}
+	\item[(a)] $\displaystyle \Im{\epsilon/\epsilon_0} = \lambda[\theta(\omega-\omega_1) - \theta(\omega - \omega_2)], \quad \omega_2>\omega_1>0$
+	\item[(b)] $\displaystyle \Im{\epsilon/\epsilon_0} = \frac{\lambda\gamma\omega}{(\omega_0^2 - \omega^2)^2 + \gamma^2\omega^2}$
+\end{enumerate}
+In each case sketch the behavior of $\Im{\epsilon(\omega)}$ and the result for $\Re{\epsilon(\omega)}$ as functions of $\omega$. Comment on on the reasons for similarities or differences of your results as compared with the curves in Fig. 7.8. The step function $\theta(x)=0, \, x<0$ and $\theta(x)=1, \, x>0$.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Discuss the extension of the Kramers-Kronig relations (7.120) for a medium with a static electrical conductivity $\sigma$. Show that the first equation in (7.120) is unchanged, but that the second is changed into
+\[
+\Im{\epsilon(\omega)} = \frac{\sigma}{\omega} - \frac{2\omega}{\pi}P\int_0^{\infty} \frac{[\Re{\epsilon(\omega')} - \epsilon_0]}{\omega'^2 - \omega^2} \, d\omega'
+\]
+[\textit{Hint:} Consider $\epsilon(\omega)-i]\sigma/\omega$ as analytic for $\Im{\omega}\geq0$.]
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Use the relation (7.113) and the analyticity of $\epsilon(\omega)/\epsilon_0$ for $\Im{\omega}\geq0$ to prove that on the positive imaginary axis $\epsilon(\omega)/\epsilon_0$ is real and monotonically decreasing away from the origin toward unity as $\omega\to i\infty$, provided $\Im{\epsilon}\geq0$ for real positive frequencies. Assume that (7.114) holds for real $\omega$.
+	\item[(b)] With the assumption that $\Im{\epsilon}$ vanishes for finite real $\omega$ only at $\omega=0$, show that $\epsilon(\omega)$ has no real zeros in the upper half-$\omega$-plane.
+	\item[(c)] Write down a Kramers-Kronig relation for $\epsilon_0/\epsilon(\omega)$ and deduce a sum rule similar to (7.122), but as an integral over $\Im{\epsilon_0/\epsilon(\omega)}$.
+	\item[(d)] With the one-resonance model (7.107) for $\epsilon(\omega)$ determine $\Im{\epsilon(\omega)}$ and $\Im{1/\epsilon(\omega)}$ and verify explicitly that the sum rules (7.122) and part (c) are satisfied.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Equation (7.67) is an expression for the square of the index of refraction for waves propagating along field lines through a plasma in a uniform external magnetic field. Using this as a model for propagation in the magnetosphere, consider the arrival of a whistler signal (actually the Brillouin precursor and subsequently of Section 7.11).
+\begin{enumerate}
+	\item[(a)] Make a reasonably careful sketch of $c \, dk/d\omega$, where $k=\omega n(\omega)/c$, for the positive helicity wave, assuming $\omega_p/\omega_B\geq1$. Indicate the interval where $c \, dk/d\omega$ is imaginary, but do not try to sketch it there!
+	\item[(b)] Show that on the interval, $0<\omega<\omega_B$, the minimum of $c \, dk/d\omega$ occurs at $\omega/\omega_B\simeq\frac{1}{4}$, provided $\omega_p/\omega_B\geq1$. Find approximate expressions for $c \, dk/d\omega$ for $\omega$ near zero and for $\omega$ near $\omega_B$.
+	\item[(c)] By means of the method of stationary phase and the general structure of the solution to Problem 7.20a, show that the arrival of a whistler is signaled by a rising and falling frequency as a function of time, the falling frequency component being the source of the name.
+	\item[(d)] (Optional) Consider the form of the signal in the Brillouin precursor. Show that it consists of a modulated waveform of frequency $\omega_0=\omega_B/4$ whose envelope is the Airy integral. This then evolves into a signal beating with the two frequencies of part (c).
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A charged particle (charge $Ze$) moves at constant velocity $\vb{v}$ through a medium described by a dielectric function $\epsilon(\vb{q},\omega)/\epsilon_0$ or, equivalently, by a conductivity function $\sigma(\vb{q},\omega)=i\omega[\epsilon_0-\epsilon(\vb{q},\omega)]$. It is desired to calculate the energy loss per unit time by the moving particle in terms of the dielectric function $\epsilon(\vb{q},\omega)$ in the approximation that the electric field is the negative gradient of the potential and current flow obeys Ohm's law, $\vb{J}(\vb{q},\omega)=\sigma(\vb{q},\omega)\vb{E}(\vb{q},\omega)$.
+\begin{enumerate}
+	\item[(a)] Show that with suitable normalization, the Fourier transform of the particle's charge density is
+	\[
+	\rho(\vb{q},\omega) = \frac{Ze}{(2\pi)^3}\delta(\omega - \vb{q}\cdot\vb{v})
+	\]
+	\item[(b)] Show that the Fourier components of the scalar potential are
+	\[
+	\phi(\vb{q},\omega) = \frac{\rho(\vb{q},\omega)}{q^2\epsilon(\vb{q},\omega)}
+	\]
+	\item[(c)] Starting from $dW/dt=\int\vb{J}\cdot\vb{E} \, d^3x$ show that the energy loss per unit time can be written as
+	\[
+	-\frac{dW}{dt} = \frac{Z^2e^2}{4\pi^3}\int \frac{d^3q}{q^2}\int_0^\infty \, d\omega \, \omega\Im{\frac{1}{\epsilon(\vb{q},\omega)}}\delta(\omega - \vb{q}\cdot\vb{v})
+	\]
+	[This shows that $\Im{\epsilon(\vb{q},\omega)}^{-1}$ is related to energy loss and provides, by studying characteristic energy losses in thin foils, information on $\epsilon(\vb{q},\omega)$ for solids.]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The angular momentum of a distribution of electromagnetic fields in vacuum is given by
+\[
+\vb{L} = \frac{1}{\mu_0c^2}\int \, d^3x \, \vb{x}\times(\vb{E}\times\vb{B})
+\]
+where the integration is over all space.
+\begin{enumerate}
+	\item[(a)] For fields produced a finite time in the past (and so localized to a finite region of space) show that, provided the magnetic field is eliminated in favor of the vector potential $\vb{A}$, the angular momentum can be written in the form
+	\[
+	\vb{L} = \frac{1}{\mu_0c^2}\int \, d^3x \, \left[ \vb{E}\times\vb{A} + \sum_{j=1}^3 E_j(\vb{x}\times\nabla)A_j \right]
+	\]
+	The first term is sometimes identified with the "spin" of the photon and the second with its "orbital" angular momentum because of the presence of the angular momentum operator $\vb{L}_{op}=-i(\vb{x}\times\nabla)$.
+	\item[(b)] Consider an expansion of the vector potential in the radiation gauge in terms of plane waves.
+	\[
+	\vb{A}(\vb{x},t) = \sum_\lambda\int \frac{d^3k}{(2\pi)^3}\vb{k}[|a_+(\vb{k})|^2 - |a_-(\vb{k})|^2]
+	\]
+	Can the term "spin" angular momentum be justified from this expression? Calculate the energy of the field in terms of the plane wave expansion of $\vb{A}$ and compare.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A circularly polarized plane wave moving in the $z$ direction has a finite extent in the $x$ and $y$ directions. Assuming that the amplitude modulation is slowly varying (the wave is many wavelengths broad), show that the electric and magnetic fields are given approximately by
+\begin{align*}
+	\vb{E}(x,y,z,t) &\simeq \left[ E_0(x,y)(\vb{e}_1 \pm \vb{e}_2) + \frac{i}{k}\left( \frac{\partial E_0}{\partial x} \pm i\frac{\partial E_0}{\partial y} \right)\vb{e}_3 \right]e^{ikz-i\omega t} \\
+	\vb{B} &\simeq \mp\sqrt{\mu\epsilon}\vb{E}
+\end{align*}
+where $\vb{e}_1,\vb{e}_2,\vb{e}_3$ are unit vectors in the $x,y,z$ directions.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+For the circularly polarized wave of Problem 7.28 with $E_0(x,y)$ a real function of $x$ and $y$, calculate the time-averaged component of angular momentum parallel to the direction of propagation. Show that the ratio of this component of angular momentum to energy of the wave in vacuum is
+\[
+\frac{L_3}{U} = \pm\omega^{-1}
+\]
+Interpret the result in terms of quanta of radiation (photons). Show that for a cylindrically symmetric, finite plane wave, the transverse components of angular momentum vanish.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Starting with the expression for the total energy of an arbitrary superposition of plane electromagnetic waves (7.8, 7.11) in otherwise empty space, show that the total number of photons (defined for each plane wave of wave vector $\vb{k}$ and polarization $\epsilon$ as its energy divided by $\hbar ck$) is given by the double integral
+\[
+N = \frac{\epsilon_0}{4\pi^2\hbar c} \int \, d^3x \int \, d^3x' \, \left[ \frac{\vb{E}(\vb{x},t)\cdot\vb{E}(\vb{x}',t) + \vb{B}(\vb{x},t)\cdot\vb{B}(\vb{x}',t)}{|\vb{x}-\vb{x}'|^2} \right]
+\]
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\end{document}

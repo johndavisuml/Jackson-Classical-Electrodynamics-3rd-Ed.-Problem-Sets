@@ -1,0 +1,582 @@
+% ============================================================
+%  J. D. Jackson – Classical Electrodynamics (3rd Ed.)
+%  Chapter 1: Introduction to Electrostatics – Problem Set
+% ============================================================
+
+\documentclass[12pt]{article}
+
+% — Packages —
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{physics}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{mdframed}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{bm}
+\pgfplotsset{compat=1.15}
+
+% — Page style —
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Boundary-Value Problems in Electrostatics: II}
+\lhead{Jackson}
+\cfoot{\thepage}
+
+% — Colors —
+\definecolor{probcolor}{RGB}{0, 70, 127}
+
+% — Problem environment —
+\newcounter{problem}
+\newenvironment{problem}[1][]{%
+\refstepcounter{problem}%
+\begin{mdframed}[linecolor=probcolor, linewidth=0.8pt,
+innerleftmargin=8pt, innerrightmargin=8pt,
+innertopmargin=6pt, innerbottommargin=6pt]%
+\noindent\textbf{\color{probcolor}Problem \theproblem\ifx&#1&\else\ \ (#1)\fi}\quad
+}{%
+\end{mdframed}%
+\vspace{6pt}
+}
+
+% — Solution environment —
+\newenvironment{solution}{%
+\par\noindent\textbf{Solution.}\quad
+}{%
+\hfill$\blacksquare$\par\vspace{12pt}
+}
+
+% — Section formatting —
+\titleformat{\section}{\large\bfseries\color{probcolor}}{}{0em}{}[\titlerule]
+
+% ============================================================
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Boundary-Value Problems in Electrostatics: II}}\par
+\vspace{6pt}
+{\large J. D. Jackson, \textit{Classical Electrodynamics} (3rd Ed.)}\par
+\vspace{4pt}
+{\normalsize Problem Set: Chapter 3}\par
+\vspace{2pt}
+{\small Started: \today}\par
+\end{center}
+
+\vspace{8pt}
+\hrule
+\vspace{16pt}
+
+% ============================================================
+
+\begin{problem}
+% Problem statement here
+Two concentric spheres have radii $a,b \, (b>a)$ and each is divided into two hemispheres by the same horizontal plane. The upper hemisphere of the inner sphere and the lower hemisphere of the outer sphere are maintained at potential $V$. The other hemispheres are at zero potential.
+
+Determine the potential in the region $a\leq r\leq b$ as a series in Legendre polynomials. Include terms at least up to $l=4$. Check your solution against known results in the limiting cases $b\to\infty$, and $a\to0$.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A spherical surface of radius $R$ has charge uniformly distributed over its surface with a density $Q/4\pi R^2$, except for a spherical cap at the north pole, defined by the cone $\theta = \alpha$.
+\begin{enumerate}
+	\item[(a)] Show that the potential inside the spherical surfaces can be expressed as
+	\[
+	\Phi = \frac{Q}{8\pi\epsilon_0}\sum_{l=0}^{\infty} \frac{1}{2l + 1}\left[ P_{l+1}(\cos\alpha) - P_{l-1}(\cos\alpha) \right]\frac{r^l}{R^{l+1}}P_{l}(\cos\theta)
+	\]
+	where, for $l = 0, \, P_{l-1}(\cos\alpha) = -1$. What is the potential outside?
+	\item[(b)] Find the magnitude and the direction of the electric field at the origin.
+	\item[(c)] Discuss the limiting forms of the potential (part (a)) and electric field (part (b)) as the spherical cap becomes (1) very small, and (2) so large that the area with charge on it becomes a very small cap at the south pole.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A thin, flat, conducting, circular disc of radius $R$ is located in the $xy$-plane with its center at the origin, and is maintained at a fixed potential $V$. With the information that the charge density on a disc at fixed potential is proportional to $(R^2 - \rho^2)^{-1/2}$, where $\rho$ is the distance out from the center of the disc,
+\begin{enumerate}
+	\item[(a)] show that for $r>R$ the potential is
+	\[
+	\Phi(r,\theta,\phi) = \frac{2V}{\pi}\frac{R}{r}\sum_{l=0}^{\infty} \frac{(-1)^{l}}{2l+1}\left( \frac{R}{r} \right)^{2l}P_{2l}(\cos\theta)
+	\]
+	\item[(b)] find the potential for $r<R$.
+	\item[(c)] What is the capacitance of the disc?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The surface of a hollow conducting sphere of inner radius $a$ is divided into an \textit{even number} of equal segments by a set of planes; their common line of intersection is the $z$-axis and they are distributed uniformly in the angle $\phi$. (The segments are like the skin on wedges of an apple, or the earth's surface between successive meridians of longitude.) The segments are kept at fixed potentials $\pm V$, alternately.
+\begin{enumerate}
+	\item[(a)] Set up a series representation for the potential inside the sphere for the general case of $2n$ segments, and carry the calculation of the coefficients in the series far enough to determine exactly which coefficients are different from zero. For the nonvanishing terms, exhibit the coefficients as an integral over $\cos\theta$.
+	\item[(b)] For the special case of $n=1$ (two hemispheres) determine explicitly the potential up to and including all terms with $l=3$. By a coordinate transformation verify that this reduces to result (3.36) of section 3.3.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A hollow sphere of inner radius $a$ has the potential specified on its surface to be $\Phi = V(\theta,\phi)$. Prove the equivalence of two forms of solution for the potential inside the sphere:
+\begin{enumerate}
+	\item[(a)] 
+	\[
+	\Phi(\vb{x}) = \frac{a(a^2 - r^2)}{4\pi}\int \frac{V(\theta',\phi')}{(r^2 	+ a^2 - 2ar\cos\gamma)^{3/2}} \, d\Omega'
+	\]
+	where $\cos\gamma = \cos\theta\cos\theta' + \sin\theta\sin\theta'\cos(\phi - \phi')$.
+	\item[(b)]
+	\[
+	\Phi(\vb{x}) = \sum_{l=0}^{\infty}\sum_{m=-l}^{l} A_{lm}\left(\frac{r}{a}\right)^lY_{lm}(\theta,\phi)
+	\]
+	where $a_{lm} = \int \, d\Omega' \, Y_{lm}^*(\theta',\phi')V(\theta',\phi')$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Two point charges $q$ and $-q$ are located on the $z$-axis at $z = +a$ and $z = -a$, respectively.
+\begin{enumerate}
+	\item[(a)] Find the electrostatic potential as an expansion in spherical harmonics and powers of $r$ for both $r>a$ and $r<a$.
+	\item[(b)] Keeping the product $qa = p/2$ constant, take the limit of $a\to0$ and find the potential for $r\neq0$. This is by definition a dipole along the $z$-axis and its potential.
+	\item[(c)] Suppose now that the dipole of part (b) is surrounded by a \textit{grounded} spherical shell of radius $b$ concentric with the origin. By linear superposition find the potential everywhere inside the shell.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Three point charges $(q,-2q,q)$ are located in a straight line with separation $a$ and with the middle charge $(-2q)$ at the origin of a grounded conducting spherical shell of radius $b$, as indicated in the sketch.
+\begin{center}
+	\includegraphics[width = 5cm]{images/3.jpeg}
+\end{center}
+\begin{enumerate}
+	\item[(a)] Write down the potential of the three charges in the absence of the grounded sphere. Find the limiting form of the potential as $a\to0$, but the product $qa^2=Q$ remains finite. Write this latter answer in spherical coordinates.
+	\item[(b)] The presence of the grounded sphere of radius $b$ alters the potential for $r<b$. The added potential can be viewed as caused by the surface-charge density induced on the inner surface at $r=b$ or by image charges located at $r>b$. Use linear superposition to satisfy the boundary conditions and find the potential everywhere inside the sphere for $r<a$ and $r>a$. Show that in the limit $a\to0$,
+	\[
+	\Phi(r\theta,\phi) \to \frac{Q}{2\pi\epsilon_0r^3}\left( 1 - \frac{r^5}{b^5} \right)P_2(\cos\theta)
+	\]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+There is a puzzling aspect of the solution (3.136) for the potential inside a grounded sphere with a uniformly charged wire along a diameter. Very close to the wire (i.e., for $\rho = r\sin\theta\ll b$), the potential should be that of a uniformly charged wire, namely $\Phi = (Q/4\pi\epsilon_0b)\ln(b/\rho) + \Phi_0$. The solution (3.136) does not explicitly have this behavior.
+\begin{enumerate}
+	\item[(a)] Show by use of the Legendre differential equation (3.10) and some integration by parts, that $\ln(\csc\theta)$ has the appropriate expansion in spherical harmonics to permit the solution (3.136) to be written in the alternative form,
+	\[
+	\Phi(\vb{x}) = \frac{Q}{4\pi\epsilon_0b}\left\{ \ln\left( \frac{2b}{r\sin\theta} \right) - 1 - \sum_{j=1}^{\infty} \frac{4j+1}{2j(2j+1)}\left( \frac{r}{b} \right)^{2j}P_{2j}(\cos\theta) \right\}
+	\]
+	in which the expected behavior near the wire is manifest. Give an interpretation of the constant term $\Phi_0 = -Q/4\pi\epsilon_0b$. Note that in this form, for any $r/b<1$ the Legendre polynomial series is rapidly convergent at all angles.
+	\item[(b)] Show by use of the expansion (3.38) that
+	\[
+	\frac{1}{2}\left( \frac{1}{\sin\theta/2} + \frac{1}{\cos\theta/2} \right) = 2\sum_{j=0}^{\infty}P_{2j}(\cos\theta)
+	\]
+	and therefore the charge density on the inner surface of the sphere, Eq. (3.137), can be expressed alternatively as
+	\[
+	\sigma(\theta) = -\frac{Q}{4\pi b^2}\left\{ \frac{1}{2}\left( \frac{1}{\sin\theta/2} + \frac{1}{\cos\theta/2} \right) - \sum_{j=0}^{\infty}P_{2j}(\cos\theta) \right\}
+	\]
+	The (integrable) singular behavior at $\theta = 0$ and $\theta = \pi$ is now exhibited explicitly. The series provides corrections in $\ln(1/\theta)$ as $\theta\to0$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A hollow right circular cylinder of radius $b$ has its axis coincident with the $z$-axis and its ends at $z=0$ and $z=L$. The potential on the end faces zero, while the potential on the cylindrical surface is given as $V(\theta,z)$. Using the appropriate separation of variables in cylindrical coordinates, find a series solution for the potential anywhere inside the cylinder.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+For the cylinder in Problem 3.9 the cylindrical surface is made of two equal half-cylinders, one at potential $V$ and the other at potential $-V$, so that
+\[
+V(\phi,z) = \left\{  
+\begin{array}{ll}
+	V & -\pi/2 < \phi < \pi/2 \\ [0.5em]
+	-V & \pi/2 < \phi < 3\pi/2
+\end{array}\right.
+\]
+\begin{enumerate}
+	\item[(a)] Find the potential inside the cylinder.
+	\item[(b)] Assuming $L\gg b$, consider the potential at $z=L/2$ as a function of $\rho$ and $\phi$ and compare it with two-dimensional Problem 2.13.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A modified Bessel-Fourier series on the interval $0\leq\rho\leq a$ for an arbitrary function $f(\rho)$ can be based on the "homogeneous" boundary conditions:
+\[
+\begin{array}{ll}
+	\rho = 0, &\displaystyle \rho J_{\nu}(k\rho)\frac{dJ_{\nu}(k'\rho)}{d\rho} = 0 \\ [1em]
+	\rho = a, &\displaystyle \frac{d}{d\rho}\ln[J_{\nu}(k\rho)] = -\frac{\lambda}{a} \quad (\lambda\in\mathbb{R})
+\end{array}
+\]
+The first condition restricts $\nu$. The second condition yields eigenvalues $k=y_{\nu n}/a$, where $y_{\nu n}$ is the $n$th positive root of $xdJ_{\nu}/dx + \lambda J_{\nu}(x) = 0$.
+\begin{enumerate}
+	\item[(a)] Show that the Bessel functions of different eigenvalues are orthogonal in the usual way.
+	\item[(b)] Find the normalization integral and show that an arbitrary function $f(\rho)$ can be expanded on the interval in the modified Bessel-Fourier series
+	\[
+	f(\rho) = \sum_{n=1}^{\infty} A_nJ_{\nu}\left( \frac{y_{\nu n}\rho}{a} \right)
+	\]
+	with the coefficients $A_n$ given by
+	\[
+	A_n = \frac{2}{a^2}\left[ \left( 1 - \frac{\nu^2}{y_{\nu n}^2} \right)J_{\nu}^2(y_{\nu n}) + \left( \frac{dJ_{\nu}(y_{\nu n})}{dy_{\nu n}} \right)^2 \right]^{-1}
+	\int_0^a f(\rho) \rho J_{\nu}\left( \frac{y_{\nu n}\rho}{a} \right) \, d\rho
+	\]
+	The dependence on $\lambda$ is implicit in this form, but the square bracket has alternative forms:
+\begin{align*}
+	\left[ \left( 1 - \frac{\nu^2}{y_{\nu n}^2} \right)J_{\nu}^2(y_{\nu n}) + \left( \frac{dJ_{\nu}(y_{\nu n})}{dy_{\nu n}} \right)^2 \right]^{-1} &= 
+	\left( 1 + \frac{\lambda^2 - \nu^2}{y_{\nu n}^2} \right)J_{\nu}^2(y_{\nu n}) \\
+	&= \left( 1 + \frac{\lambda^2 - \nu^2}{y_{\nu n}^2} \right)\left[ \frac{dJ_{\nu}(y_{\nu n})}{dy_{\nu n}} \right]^2 \\
+	&= [J_{\nu}^2(y_{\nu n}) - J_{\nu - 1}(y_{\nu n})J_{\nu + 1}(y_{\nu n})]
+\end{align*}
+For $\lambda\to\infty$ we recover the result of (3.96) and (3.97). The choice $\lambda = 0$ is another simple alternative.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An infinite, thin, plane sheet of conducting material has a circular hole of radius $a$ cut in it. A thin, flat disc of the same material and slightly smaller radius lies in the plane, filling the hole, but separated from the sheet by a very narrow insulating ring. The disc is maintained at a fixed potential $V$, while the infinite sheet is kept at zero potential.
+\begin{enumerate}
+	\item[(a)] Using appropriate cylindrical coordinates, find an integral expression involving Bessel functions for the potential at any point above the plane.
+	\item[(b)] Show that the potential a perpendicular distance $z$ above the \textit{center} of the disc is
+	\[
+	\Phi_0(z) = V\left( 1 - \frac{z}{\sqrt{a^2 + z^2}} \right)
+	\]
+	\item[(c)] Show that the potential a perpendicular distance $z$ above the \textit{edge} of the disc is
+	\[
+	\Phi_a(z) = \frac{V}{2}\left( 1 - \frac{kz}{\pi a}K(k) \right)
+	\]
+	where $k = 2a/\sqrt{z^2 + 4a^2}$, and $K(k)$ is the complete elliptic integral of the first kind.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Solve for the potential in Problem 3.1, using the appropriate Green function obtained in the text, and verify that the answer obtained in this way agrees with the direct solution from the differential equation.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A line charge of length $2d$ with total charge $Q$ has a linear charge density varying as $(d^2 - z^2)$, where $z$ is the distance from the midpoint. A grounded, conducting, spherical shell of inner radius $b>d$ is centered at the midpoint of the line charge.
+\begin{enumerate}
+	\item[(a)] Find the potential everywhere inside the spherical shell as an expression in Legendre polynomials.
+	\item[(b)] Calculate the surface-charge density induced on the shell.
+	\item[(c)] Discuss your answers to parts (a) and (b) in the limit that $d\ll b$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the following "spherical cow" model of a battery connected to an external circuit. A sphere of radius $a$ and conductivity $\sigma$ is embedded in a uniform medium of conductivity $\sigma'$. Inside the sphere there is a uniform (chemical) force in the $z$ direction acting on the charge carriers; its strength as an effective electric field entering Ohm's law is $F$ In the steady state, electric fields exists inside and outside the sphere and surface charge resides on its surface.
+\begin{enumerate}
+	\item[(a)] Find the electric field (in addition to $F$) and current density everywhere in space. Determine the surface-charge density and show that the electric dipole moment of the sphere is $p = 4\pi\epsilon_0\sigma a^3F/(\sigma + 2\sigma')$.
+	\item[(b)] Show that the total current flowing out through the upper hemisphere of the sphere is
+	\[
+	I = \frac{2\sigma\sigma'}{\sigma + 2\sigma'} \cdot \pi a^2F
+	\]
+	Calculate the total power dissipation outside the sphere. Using the lumped circuit reltions, $P=I^2R_e = IV_e$, find the effective external resistance $R_e$ and voltage $V_e$.
+	\item[(c)] Find the power dissipated within the sphere and deduce the effective internal resistance $R_i$ and voltage $V_i$.
+	\item[(d)] Define the total voltage through the relation $V_t = (R_e + R_i)/I$ and show that $V_t = 4aF/3$, as well as $V_e + V_i = V_t$. Show that $IV_t$ is the power supplied by the "chemical" force.
+\end{enumerate}
+Reference: W. M. Saslow, \textit{Am. J. Phys.} \textbf{62}, 495-501 (1994).
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Starting from the Bessel differential equation and appropriate limiting procedures, verify the generalization of (3.108),
+	\[
+	\frac{1}{k}\delta(k-k') = \int_0^{\infty} \rho J_{\nu}(k\rho)J_{\nu}(k\rho') \, d\rho
+	\]
+	or equivalently that
+	\[
+	\frac{1}{\rho}\delta(\rho-\rho') = \int_0^{\infty} \rho J_{\nu}(k\rho)J_{\nu}(k\rho') \, dk
+	\]
+	where $\Re{\nu}>-1$.
+	\item[(b)] Obtain the following expansion:
+	\[
+	\frac{1}{|\vb{x} - \vb{x}'|} = \sum_{-\infty}^{\infty}\int_0^{\infty} \, dk \, e^{im(\phi - \phi')} J_{\nu}(k\rho)J_{\nu}(k\rho') e^{-k(z_> - z_<)}
+	\]
+	\item[(c)] By appropriate limiting procedures prove the following expansions:
+\begin{align*}
+	\frac{1}{\sqrt{\rho^2 + z^2}} &= 
+	\int_0^{\infty} e^{-k|z|}J_0(k\rho) \, dk \\
+	J_0(k\sqrt{\rho^2 + \rho'^2 - 2\rho\rho'\cos\phi}) &=
+	\sum_{m=-\infty}^{\infty} e^{im\phi}J_m(k\rho)J_m(k\rho') \\
+	e^{ik\rho\cos\phi} &=
+	\sum_{m=-\infty}^{\infty} i^me^{im\phi}J_m(k\rho)
+\end{align*}
+	\item[(d)] From the last result obtain an integral representation of the Bessel function:
+	\[
+	J_m(x) = \frac{1}{2\pi i^m}\int_0^{2\pi} e^{ix\cos\phi - im\phi} \, d\phi
+	\]
+	Compare the standard integral representations.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The Dirichlet Green function for the unbounded space between the planes at $z=0$ and $z=L$ allow discussion of a point charge or a distribution of charge between parallel conducting planes held at zero potential.
+\begin{enumerate}
+	\item[(a)] Using cylindrical coordinates show that one form of the Green function is
+	\[
+	G(\vb{x},\vb{x}') = \frac{4}{L}\sum_{n=1}^{\infty}\sum_{m=-\infty}^{\infty} e^{im(\phi - \phi')}\sin\left( \frac{n\pi z}{L} \right)\sin\left( \frac{n\pi z'}{L} \right)I_m\left( \frac{n\pi}{L}\rho_< \right)K_m\left( \frac{n\pi}{L}\rho_> \right)
+	\]
+	\item[(b)] Show that an alternative form of the Green function is
+	\[
+	G(\vb{x},\vb{x}') = 2\sum_{m=-\infty}^{\infty}\int_0^{\infty} \, dk \, e^{im(\phi - \phi')}J_m(k\rho)J_m(k\rho')\frac{\sinh(kz_<)\sinh[k(L - z_>)]}{\sinh(kL)}
+	\]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The configuration of Problem 3.12 is modified by placing a conducting plane held at zero potential parallel to and a distance $L$ away from the plane with the disc insert in it. For definiteness put the grounded plane at $z=0$ and the other plane with the center of the disc on the $z$-axis at $z=L$.
+\begin{enumerate}
+	\item[(a)] Show that the potential between the planes can be written in cylindrical coordinates $(z,\rho,\phi)$ as
+	\[
+	\Phi(z,\rho) = V\int_0^{\infty} \, d\lambda \, J_1(\lambda)J_0(\lambda\rho/a)\frac{\sinh(\lambda z/a)}{\sinh(\lambda L/a)}
+	\]
+	\item[(b)] Show that in the limit $a\to\infty$ with $z,\rho,L$ fixed the solution of part (a) reduces to the expected result. Viewing your result as the lowest order answers in an expression in powers of $a^{-1}$, consider the question of corrections to the lowest order expression if $a$ is \textit{large} compared to $\rho$ and $L$, but not infinite. Are there difficulties? Can you obtain an explicit \textit{estimate} of the corrections?
+	\item[(c)] Consider the limit of $L\to\infty$ with $(L-z)$, $a$, and $\rho$ fixed and show that the results of Problem 3.12 are recovered. What about corrections for $L\gg a$, but not $L\to\infty$?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider a point charge $q$ between two infinite parallel conducting planes held at zero potential. Let the planes be located at $z=0$ and $z=L$ in a cylindrical coordinate system, with the charge on the $z$-axis at $z=z_0$, $0<z_0<L$. Use Green's reciprocation theorem of Problem 1.12 with problem 3.18 as the comparison problem.
+\begin{enumerate}
+	\item[(a)] Show that the amount of induced charge on the plate at $z=L$  inside a circle of radius $a$ whose center is on the $z$-axis is given by
+	\[
+	Q_L(a) = -\frac{q}{V}\Phi(z_0,0)
+	\]
+	where $\Phi(z_0,0)$ is the potential of Problem 3.18 evaluated at $z=z_0,\rho=0$. Find the \textit{total} charge induced on the upper plate. Compare with the solution (in method and answer) of Problem 1.13.
+	\item[(b)] Show that the induced charge \textit{density} on the upper plate can be written as
+	\[
+	\sigma(\rho) = -\frac{q}{2\pi}\int_0^{\infty} \, dk \, \frac{\sinh(kz_0)}{\sinh(kL)}kJ_0(k\rho)
+	\]
+	This integral can be expressed (see, e.g., \textit{Gradshteyn} and \textit{Ryzhik}, p. 728, formula 6.666) as an infinite series involving the modified Bessel functions $K_0(n\pi\rho/L)$, showing that at large radial distances the induced charge density falls off as $(\rho)^{-1/2}e^{-\pi\rho/L}$.
+	\item[(c)] Show that the charge density at $\rho=0$ can be written as the series
+	\[
+	\sigma(0) = -\frac{q}{2\pi L^2}\sum_{n>0, \, \text{odd}} [(n - z_0/L)^{-2} - (n + z_0/L)^{-2}]
+	\]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] From the results of Problem 3.17 or from first principles show that the potential at a point charge $q$ between two infinite parallel conducting planes held at zero potential can be written as
+	\[
+	\Phi(z,\rho) = \frac{q}{\pi\epsilon_0L}\sum_{n=1}^{\infty} \sin\left( \frac{n\pi z_0}{L} \right)\sin\left( \frac{n\pi z}{L} \right)K_0\left( \frac{n\pi\rho}{L} \right)
+	\]
+	where the planes are at $z=0$ and $z=L$ and the charge is on the $z$-axis at the point $z=z_0$.
+	\item[(b)] Calculate the induced surface-charge densities $\sigma_0(\rho)$ and $\sigma_L(\rho)$ on the lower and upper plates. The result for $\sigma_L(\rho)$ is
+	\[
+	\sigma_L(\rho) = \frac{q}{L^2}\sum_{n=1}^{\infty} (-1)^n n\sin\left( \frac{n\pi z_0}{L} \right)K_0\left( \frac{n\pi\rho}{L} \right)
+	\]
+	Discuss the connection of this expression with that of 3.19b and 3.19c.
+	\item[(c)] From the answer in part (b), calculate the total charge $Q_L$ on the plate $z=L$. By summing the Fourier series or by other means of comparison, check your answer against the known expression of Problem 1.13 [C. Y. Fong and C. Kittel, \textit{Am. J. Phys.} \textbf{35}, 1091 (1967).]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] By using the Green function of problem 3.17b in the limit $L\to\infty$, show that the capacitance of a flat, thin, circular, conducting disc of radius $R$ located parallel to, and a distance $d$ above, a grounded conducting plane is given by
+	\[
+	\frac{4\pi\epsilon_0}{C} = \int_0^{\infty} \, dk \, (1-e^{-2kd})\frac{\displaystyle\left[ \int_0^R \rho J_0(k\rho)\sigma(\rho) \, d\rho \right]^2}{\displaystyle\left[ \int_0^R \rho\sigma(\rho) \, d\rho \right]^2}
+	\]
+	where $\sigma(\rho)$ is the charge density on the disc.
+	\item[(b)] Use the expression in part (a) as a variational or stationary principle for $C^{-1}$ with the approximation that $\sigma(\rho)=\text{constant}$. Show explicitly that you obtain the correct limiting value for $C^{-1}$ as $d\ll R$. Determine an approximate value of $C^{-1}$ for an isolated disc $(d\gg R)$ and evaluate the ratio of it to the exact result, $4\pi\epsilon_0/C = (\pi/2)R^{-1}$.
+	\item[(c)] As a better trial form for $\sigma(\rho)$ consider a linear combination of a constant and $(R^2 - \rho^2)^{-1/2}$, the latter being the correct form for an isolated disc.
+\end{enumerate}
+For part (b) the following integrals may be of use:
+\[
+\int_0^{\infty} \, dt \, \left[ \frac{J_1(t)}{t} \right]^2 = \frac{4}{3\pi}, \quad \int_0^{\infty} \frac{dt \, J_1^2(t)}{t} = \frac{1}{2}
+\]
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The geometry of a two-dimensional potential problem is defined in polar coordinates by the surfaces $\phi=0$, $\phi=\beta$, and $\rho = a$, as indicated in the sketch.
+\begin{center}
+	\includegraphics[width = 5cm]{images/22.jpeg}
+\end{center}
+Using separation of variables in polar coordinates, show that the Green function can be written as
+\[
+G(\rho,\phi;\rho',\phi') = \sum_{m=1}^{\infty} \frac{4}{m}\rho_<^{m\pi/\beta}\left( \frac{1}{\rho_>^{m\pi/\beta}} - \frac{\rho_>^{m\pi/\beta}}{a^{2m\pi/\beta}} \right)\sin\left( \frac{m\pi\phi}{\beta} \right)\sin\left( \frac{m\pi\phi'}{\beta} \right)
+\]
+Problem 2.25 may be of use.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A point charge $q$ is located at the point $(\rho',\phi',z')$ inside a grounded cylindrical box defined by the surfaces $z=0,z=L,\rho=a$. Show that the potential inside the box can be expressed in the following alternative forms:
+\begin{align*}
+	\Phi(\vb{x},\vb{x}') &= \frac{q}{\pi\epsilon_0a}\sum_{m=-\infty}^{\infty}\sum_{n=1}^{\infty} \frac{\displaystyle e^{im(\phi - \phi')}J_m\left( \frac{x_{mn}\rho}{a} \right)J_m\left( \frac{x_{mn}\rho'}{a} \right)}{\displaystyle x_{mn}J_{m+1}^2(x_{mn})\sinh\left( \frac{x_{mn}L}{a} \right)} \\
+	&\quad \times \sinh\left[ \frac{x_{mn}}{a}z_< \right]\sinh\left[ \frac{x_{mn}}{a}(L - z_>) \right] \\
+	\Phi(\vb{x},\vb{x}') &= \frac{q}{\pi\epsilon_0L}\sum_{m=-\infty}^{\infty}\sum_{n=1}^{\infty} e^{im(\phi - \phi')}\sin\left( \frac{n\pi z}{L} \right)\sin\left( \frac{n\pi z'}{L} \right)\frac{\displaystyle I_m\left( \frac{n\pi\rho_<}{L} \right)}{\displaystyle I_m\left( \frac{n\pi a}{L} \right)} \\
+	&\quad \times \left[ I_m\left( \frac{n\pi a}{L} \right)K_m\left( \frac{n\pi\rho_>}{L} \right) - K_m\left( \frac{n\pi a}{L} \right)I_m\left( \frac{n\pi\rho_>}{L} \right) \right] \\
+	\Phi(\vb{x},\vb{x}') &= \frac{2q}{\pi\epsilon_0La^2}\sum_{m=-\infty}^{\infty}\sum_{k=1}^{\infty}\sum_{n=1}^{\infty} \frac{\displaystyle e^{im(\phi - \phi')}\sin\left( \frac{k\pi z}{L} \right)\sin\left( \frac{k\pi z'}{L} \right)J_m\left( \frac{x_{mn}\rho}{a} \right)J_m\left( \frac{x_{mn}\rho'}{a} \right)}{\displaystyle \left[ \left( \frac{x_{mn}}{a} \right)^2 + \left( \frac{k\pi}{L} \right)^2 \right]J_{m+1}^2(x_{mn})}
+\end{align*}
+Discuss the relation of the last expansion (with its extra summation) to the other two.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The walls of the conducting cylindrical box of Problem 3.23 are all at zero potential, except for a disc in the upper end, defined by $\rho = b<a$, at potential $V$.
+\begin{enumerate}
+	\item[(a)] Using the various forms of the Green function obtained in Problem 3.23, find three expansions for the potential inside the cylinder.
+	\item[(b)] For each series, calculate numerically the ratio of the potential at $\rho=0,z=L/2$ to the potential of the disc, assuming $b=L/4=a/2$. Try to obtain at least two-significant-figure accuracy. Is one series less rapidly convergent than the others? Why?
+	
+	(\textit{Abramowitz and Stegun} have tables; Mathematica has Bessel functions, as does the software of \textit{Press et al}.)
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the surface-charge densities for the problem 3.13 of the conducting plane with a circular hole of radius $a$.
+\begin{enumerate}
+	\item[(a)] Show that the surface-charge densities on the top and bottom of the plane for $\rho\geq a$ are
+	\begin{align*}
+		\sigma_+(\rho) &= -\epsilon_0E_0 + \Delta\sigma(\rho) \\
+		\sigma_-(\rho) &= \epsilon_0E_1 + \Delta\sigma(\rho)
+	\end{align*}
+	where
+	\[
+	\Delta\sigma(\rho) = -\epsilon_0\frac{(E_0 - E_1)}{\pi}\left[ \frac{a}{\sqrt{\rho^2 - a^2}} - \sin^{-1}\left( \frac{a}{\rho} \right) \right]
+	\]
+	How does $\Delta\sigma(\rho)$ behave for large $\rho$? Is $\Delta\sigma(\rho)$, defined in terms of $\Phi^{(1)}$, zero for $\rho<a$? Explain.
+	\item[(b)] Show by direct integration that
+	\[
+	\lim_{R\to\infty}\left[ 2\pi\int_a^R \, d\rho \, \rho(\sigma_+ + \sigma_-) + 2\pi\epsilon_0\int_0^R \, d\rho \, \rho(E_0 - E_1) \right] = 0
+	\]
+	Interpret.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the Green function appropriate for Neumann boundary conditions for the volume $V$ between the concentric spherical surfaces defined by $r=a$ and $r=b$, $a<b$. To be able to use (1.46) for the potential, impose the simple constraint (1.45). Use an expansion in spherical harmonics of the form,
+\[
+G(\vb{x},\vb{x}') = \sum_{l=0}^{\infty} g_l(r,r')P_l(\cos\gamma)
+\]
+where $g_l(r,r') = r_<^l/r_>^{l+1} + f_l(r,r')$.
+\begin{enumerate}
+	\item[(a)] Show that for $l>0$, the radial Green function has the symmetric form
+	\[
+	g_l(r,r') = \frac{r_<^l}{r_>^{l+1}} + \frac{1}{(b^{2l+1} - a^{2l+1})}\left[ \frac{l+1}{l}(rr')^l + \frac{l}{l+1}\frac{(ab)^{2l+1}}{(rr')^{l+1}} + a^{2l+1}\left( \frac{r^l}{r'^{l+1}} + \frac{r'^l}{r^{l+1}} \right) \right]
+	\]
+	\item[(b)] Show that for $l=0$
+	\[
+	g_0(r,r') = \frac{1}{r_>} - \left( \frac{a^2}{a^2 + b^2} \right)\frac{1}{r'} + f(r)
+	\]
+	where $f(r)$ is arbitrary. Show explicitly in (1.46) that answers for the potential $\Phi(\vb{x})$ are independent of $f(r)$.
+	
+	[The arbitrariness in the Neumann Green function can be removed symmetrizing $g_0$ in $r$ and $r'$ with a suitable choice of $f(r)$.]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Apply the Neumann Green function of Problem 3.26 to the situation in which the normal electric field is $E_r = -E_0\cos\theta$ at the outer surface $(r=b)$ and is $E_r = 0$ on the inner surface $(r=a)$.
+\begin{enumerate}
+	\item[(a)] Show that the electrostatic potential inside the volume $V$ is
+	\[
+	\Phi(\vb{x}) = E_0\frac{r\cos\theta}{1-p^3}\left( 1 + \frac{a^3}{2r^3} \right)
+	\]
+	where $p=a/b$. Find the components of the electric field,
+	\[
+	E_r(r,\theta) = -E_0\frac{\cos\theta}{1 - p^3}\left( 1 - \frac{a^3}{r^3} \right), \quad E_{\theta}(r,\theta) = E_0\frac{\sin\theta}{1-p^3}\left( 1 + \frac{a^3}{2r^3} \right)
+	\]
+	\item[(b)] Calculate the Cartesian or cylindrical components of the field, $E_z$ and $E_{\rho}$ and make a sketch or computer plot of the lines of electrical force for a typical case of $p=0.5$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\end{document}

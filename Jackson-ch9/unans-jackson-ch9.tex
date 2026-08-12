@@ -1,0 +1,441 @@
+% ============================================================
+%  J. D. Jackson – Classical Electrodynamics (3rd Ed.)
+%  Chapter 9: Radiating Systems, Multipole Fields and Radiation – Problem Set
+% ============================================================
+
+\documentclass[12pt]{article}
+
+% — Packages —
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{physics}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{mdframed}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{bm}
+\usepackage{mathrsfs}
+\pgfplotsset{compat=1.15}
+
+% — Page style —
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Radiating Systems, Multipole Fields and Radiation}
+\lhead{Jackson}
+\cfoot{\thepage}
+
+% — Colors —
+\definecolor{probcolor}{RGB}{0, 70, 127}
+
+% — Problem environment —
+\newcounter{problem}
+\newenvironment{problem}[1][]{%
+\refstepcounter{problem}%
+\begin{mdframed}[linecolor=probcolor, linewidth=0.8pt,
+innerleftmargin=8pt, innerrightmargin=8pt,
+innertopmargin=6pt, innerbottommargin=6pt]%
+\noindent\textbf{\color{probcolor}Problem \theproblem\ifx&#1&\else\ \ (#1)\fi}\quad
+}{%
+\end{mdframed}%
+\vspace{6pt}
+}
+
+% — Solution environment —
+\newenvironment{solution}{%
+\par\noindent\textbf{Solution.}\quad
+}{%
+\hfill$\blacksquare$\par\vspace{12pt}
+}
+
+% — Section formatting —
+\titleformat{\section}{\large\bfseries\color{probcolor}}{}{0em}{}[\titlerule]
+
+% ============================================================
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Radiating Systems, Multipole Fields and Radiation}}\par
+\vspace{6pt}
+{\large J. D. Jackson, \textit{Classical Electrodynamics} (3rd Ed.)}\par
+\vspace{4pt}
+{\normalsize Problem Set: Chapter 9}\par
+\vspace{2pt}
+{\small Started: \today}\par
+\end{center}
+
+\vspace{8pt}
+\hrule
+\vspace{16pt}
+
+% ============================================================
+
+\begin{problem}
+% Problem statement here
+A common textbook example of a radiating system (see Problem 9.2) is a configuration of charges fixed relative to each other but in rotation. The charge density is obviously a function of time, but it is not in the form of (9.1).
+\begin{enumerate}
+	\item[(a)] Show that for rotating charges one alternative is to calculate \textit{real} time-dependent multipole moments using $\rho(\vb{x},t)$ directly and then compute the multipole moments for a given harmonic frequency with the convention of (9.1) by inspection or Fourier decomposition of the time-dependent moments. Note that care must be taken when calculating $q_{lm}(t)$ to form linear combinations that are real before making the connection.
+	\item[(b)] Consider a charge density $\rho(\vb{x},t)$ that is periodic in time with a period $T=2\pi/\omega_0$. By making a Fourier \textit{series} expansion, show that it can be written as
+	\[
+	\rho(\vb{x},t) = \rho_0(\vb{x}) + \sum_{n=1}^\infty \Re{2\rho_n(\vb{x})e^{-in\omega_0t}}
+	\]
+	where
+	\[
+	\rho_n(vb{x}) = \frac{1}{T}\int_0^T \rho(\vb{x},t)e^{in\omega_0t} \, dt
+	\]
+	This shows explicitly how to establish connection with (9.1).
+	\item[(c)] For a single charge $q$ rotating about the origin in the $xy$-plane in a circle of radius $R$ at constant angular speed $\omega_0$, calculate the $l=0$ and $l=1$ multipole moments by the methods of parts (a) and (b) and compare. In method (b) express the charge density $\rho_n(\vb{x})$ in cylindrical coordinates. Are there higher multipoles, for example, quadrupole? At what frequencies?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A radiating quadrupole consists of a square of side $a$ with charges $\pm q$ at alternate corners. The square rotates with angular velocity $\omega$ about an axis normal to the plane of the squares and through its center. Calculate the quadrupole moments, the radiation fields, the angular distribution of radiation, and the total radiated power, all in the long-wavelength approximation. What is the frequency of the radiation?
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Two halves of a spherical metallic shell of radius $R$ and infinite conductivity are separated by a very small insulating gap. An alternating potential is applied between the two halves of the sphere so that the potentials are $\pm V\cos\omega t$. In the long-wavelength limit, find the radiation fields, the angular distribution of radiated power, and the total radiated power from the sphere.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Apply the approach of Problem 9.1b to the current and magnetization densities of the particle of charge $q$ rotating about the origin in the $xy$-plane in a circle of radius $R$ at constant angular speed $\omega_0$. The motion is such that $\omega_0R\ll c$.
+\begin{enumerate}
+	\item[(a)] Find $(J_x)_n$, $(J_y)_n$, and $(J_z)_n$ in terms of cylindrical coordinates for all $n$. Also determine the components of the orbital "magnetization," $(\vb{x}\times\vb{J}_n)/2$, and its divergence [which plays the role for magnetic charge density for magnetic multipoles, as in $M_{lm}$ (9.172)].
+	\item[(b)] What long-wavelength magnetic multipoles $(l,m)$ occur and at what frequencies? [Remember that the multipole order does not necessarily equal the harmonic number $n$.]
+	\item[(c)] Use linear superposition to generalize your argument to the four charges rotating in Problem 9.2 at radius $R=a/\sqrt{2}$. What harmonics occur, and what magnetic multipoles at each harmonic? Is there a magnetic multipole contribution at the $E2$ frequency of Problem 9.2? Is it significant relative to the $E2$ radiation?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Show that for harmonic time variation at frequency $\omega$ the electric dipole scalar and vector potentials in the Lorenz gauge and the long-wavelength limit are
+	\begin{align*}
+		\Phi(\vb{x}) &= \frac{e^{ikr}}{4\pi\epsilon_0r^2}\vb{n}\cdot\vb{p}(1-ikr) \\
+		\vb{A}(vb{x}) &= -i\frac{\mu_0\omega}{4\pi}\frac{e^{ikr}}{r}\vb{p} \qquad \text{[this is (9.16)]}
+	\end{align*}
+	where $k=\omega/c$, $\vb{n}$ is a unit vector in the radial direction, $\vb{p}$ is the dipole moment (9.17), and the time dependence $e^{-i\omega t}$ is understood.
+	\item[(b)] Calculate the electric and magnetic fields \textit{from the potentials} and show that they are given my (9.18).
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Starting from the general expression (9.2) for $\vb{A}$ and the corresponding expression for $\Phi$, expand both $R=|\vb{x}-\vb{x}|$ and $t'=t-R/c$ to first order in $|\vb{x}'|/r$ to obtain the electric dipole potentials for arbitrary time variation
+	\begin{align*}
+		\Phi(\vb{x},t) &= \frac{1}{4\pi\epsilon_0}\left[ \frac{1}{r^2}\vb{n}\cdot\vb{p}_{\text{ret}} + \frac{1}{cr}\vb{n}\cdot\frac{\partial\vb{p}_{\text{ret}}}{\partial t} \right] \\
+		\vb{A}(\vb{x},t) &= \frac{\mu_0}{4\pi r}\frac{\partial\vb{p}_{\text{ret}}}{\partial t}
+	\end{align*}
+	where $\vb{p}_{\text{ret}}=\vb{p}(t'=t-r/c)$ is the dipole moment evaluated at the retarded time measured from the origin.
+	\item[(b)] Calculate the dipole electric and magnetic fields directly from these potentials and show that
+	\begin{align*}
+		\vb{B}(\vb{x},t) &= \frac{\mu_0}{4\pi}\left[ -\frac{1}{r^2}\vb{n}\times\frac{\partial\vb{p}_{\text{ret}}}{\partial t} - \frac{1}{cr}\vb{n}\times\frac{\partial^2\vb{p}_{\text{ret}}}{\partial t^2} \right] \\
+		\vb{E}(\vb{x},t) &= \frac{1}{4\pi\epsilon_0}\left\{ \left( 1 + \frac{r}{c}\frac{\partial}{\partial t} \right)\left[ \frac{3\vb{n}(\vb{n}\cdot\vb{p}_{\text{ret}}) - \vb{p}_{\text{ret}}}{r^3} \right] + \frac{1}{c^2r}\vb{n}\times\left( \vb{n}\times\frac{\partial^2\vb{p}_{\text{ret}}}{\partial t^2} \right) \right\}
+	\end{align*}
+	\item[(c)] Show explicitly how you can go back and forth between these results and the harmonic fields of (9.18) by the substitutions $-i\omega\leftrightarrow\partial/\partial t$ and $\vb{p}^{ikr-i\omega t}\leftrightarrow\vb{p}_{\text{ret}}(t')$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] By means of Fourier superposition of different frequencies or equivalent means, show for a real electric dipole $\vb{p}(t)$ that the instantaneous radiated power per unit solid angle at a distance $r$ from the dipole in a direction $\vb{n}$ is
+	\[
+	\frac{dP(t)}{d\Omega} = \frac{Z_0}{16\pi^2c^2}\left| \left[ \vb{n}\times\frac{d^2\vb{p}}{dt'^2}(t') \right]\times\vb{n} \right|^2
+	\]
+	where
+	\item[(b)] Show similarly for a real quadrupole tensor $Q_{\alpha\beta}(t)$ given by (9.41) with a real charge density $\rho(\vb{x},t)$ that the instantaneous radiated power per unit solid angle is
+	\[
+	\frac{dP(t)}{d\Omega} = \frac{Z_0}{576\pi^2c^4}\left| \left[ \vb{n}\times\frac{d^3\vb{Q}}{dt'^3}(\vb{n},t') \right]\times\vb{n} \right|^2
+	\]
+	where $\vb{Q}(\vb{n},t)$ is defined by (9.43).
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Show that a classical oscillating electric dipole $\vb{p}$ with fields given by (9.18) radiates electromagnetic angular momentum to infinity at the rate
+	\[
+	\frac{d\vb{L}}{dt} = \frac{k^3}{12\pi\epsilon_0}\Im{\vb{p}^*\times\vb{p}}
+	\]
+	\item[(b)] What is the ratio of angular momentum radiated to energy radiated? Interpret.
+	\item[(c)] For a charge $e$ rotating in the $xy$-plane at radius $a$ and angular speed $\omega$, show that there is only a $z$ component of radiated angular momentum with magnitude $dL_z/dt=e^2k^3a^2/6\pi\epsilon_0$. What about a charge oscillating along the $z$-axis?
+	\item[(d)] What are the results corresponding to parts (a) and (b) for magnetic dipole radiation?
+\end{enumerate}
+\textit{Hint:} The electromagnetic angular momentum density comes from more than the transverse (radiation zone) components of the fields.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] From the electric dipole fields with general time dependence of Problem 9.6, show that the total power and the total rate of radiation of angular momentum through a sphere at large radius $r$ and time $t$ are
+	\begin{align*}
+		P(t) &= \frac{1}{6\pi\epsilon_0c^3}\left( \frac{\partial^2\vb{p}_{\text{ret}}}{\partial t^2} \right)^2 \\
+		\frac{d\vb{L}_{em}}{dt} &= \frac{1}{6\pi\epsilon_0c^3}\left( \frac{\partial\vb{p}_{\text{ret}}}{\partial t}\times\frac{\partial^2\vb{p}_{\text{ret}}}{\partial t^2} \right)
+	\end{align*}
+	where the dipole moment $\vb{p}$ is evaluated at the retarded time $t'=t-r/c$.
+	\item[(b)] The dipole moment is caused by a particle of mass $m$ and charge $e$ moving nonrelativistically in a fixed central potential $V(r)$. Show that the radiated power and angular momentum for such a particle can be written as
+	\begin{align*}
+		P(t) &= \frac{\tau}{m}\left( \frac{dV}{dr} \right)^2 \\
+		\frac{d\vb{L}_{em}}{dt} &= \frac{\tau}{m}\left( \frac{dV}{rdr} \right)\vb{L}
+	\end{align*}
+	where $\tau=e^2/6\pi\epsilon_0mc^3$ ($=2e^2/3mc^3$ in Gaussian units) is a characteristic time, $\vb{L}$ is the particle's angular momentum, and the right-hand sides are evaluated at the retarded time. Related these results to those from the Abraham-Lorentz equation for radiation damping [Section 16.2].
+	\item[(c)] Suppose the charged particle is an electron in a hydrogen atom. Show that the inverse time defined by the ratio of angular momentum radiated to the particle's angular momentum is of the order of $\alpha^4c/a_0$, where $\alpha=e^2/4\pi\epsilon_0\hbar c\approx1/137$ is the fine structure constant and $a_0$ is the Bohr radius. How does this inverse time compare to the observed rate of radiation in hydrodgen atoms?
+	\item[(d)] Relate the expressions in parts (a) and (b) to those for harmonic time dependence in Problem 9.8.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The transition charge and current densities for the radiative transition from the $m=0,2p$ state in hydrogen to the $1s$ ground state are, in the notation of (9.1) and with the neglect of spin,
+\begin{align*}
+	\rho(r,\theta,\phi,t) &= \frac{2e}{\sqrt{6}a_0^4}\cdot re^{-3r/2a_0}Y_{00}Y_{10}e^{-i\omega_0t} \\
+	\vb{J}(r,\theta,\phi,t) &= \frac{-iv_0}{2}\left( \frac{\hat{\vb{r}}}{2} + \frac{a_0}{z}\hat{\vb{z}} \right)\rho(r,\theta,\phi,t)
+\end{align*}
+where $a_0=4\pi\epsilon_0\hbar^2/me^2=0.529\times10^{-10}$ m is the Bohr radius, $\omega_0=3e^2/32\pi\epsilon_0\hbar a_0$ is the frequency difference of the levels, and $v_0=e^2/4\pi\epsilon_0\hbar=\alpha c\approx c/137$ is the Bohr orbit speed.
+\begin{enumerate}
+	\item[(a)] Show that the effective transitional (orbital) "magnetization" is
+	\[
+	"\bm{\mathcal{M}}"(r,\theta,\phi,t) = -i\frac{\alpha ca_0}{4}\tan\theta(\hat{\vb{x}}\sin\phi - \hat{\vb{y}}\cos\phi)\cdot\rho(r,\theta,\phi,t)
+	\]
+	Calculate $\nabla\cdot"\bm{\mathcal{M}}"$ and evaluate all the nonvanishing radiation multipoles in the long-wavelength limit.
+	\item[(b)] In the electric dipole approximation calculate the total time-averaged power radiated. Express your answer in units of $(\hbar\omega_0)\cdot(\alpha^4c/a_0)$, where $\alpha=e^2/4\pi\epsilon_0\hbar c$ is the fine structure constant.
+	\item[(c)] Interpreting the classically calculated power as the photon energy $(\hbar\omega_0)$ times the transition probability, evaluate numerically the transition probability in units of reciprocal seconds.
+	\item[(d)] If, instead of the semiclassical charge density used above, the electron in the $2p$ state was described by a \textit{circular} Bohr orbit of radius $2a_0$, rotating with the transition frequency $\omega_0$, what would the radiated power be? Express your answer in the same units as in part (b) and evaluate the ratio of the two powers numerically.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Three charges are located along the $z$-axis, a charge $+2q$ at the origin, and charges $-q$ at $z=\pm a\cos\omega t$. Determine the lowest nonvanishing multipole moments, the angular distribution of radiation, and the total power radiated. Assume that $ka\ll1$.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An almost spherical surface defined by
+\[
+R(\theta) = R_0[1 + \beta P_2(\cos\theta)]
+\]
+has inside of it a uniform volume distribution of charge totaling $Q$. The small parameter $\beta$ varies harmonically in time at frequency $\omega$. This corresponds to surface waves on a sphere. Keeping only lowest order terms in $\beta$ and making the long-wavelength approximation, calculate the nonvanishing multipole moments, the angular distribution of radiation, and the total power radiated.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The uniform charge density of Problem 9.12 is replaced by a uniform density of intrinsic magnetization parallel to the $z$-axis and having total magnetic moment $M$. With the same approximations as above calculate the nonvanishing radiation multipole moments, the angular distribution of radiation, and the total power radiated.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An antenna consists of a circular loop of wire of radius $a$ located in the $xy$-plane with its center at the origin. The current in the wire is
+\[
+I = I_0\cos\omega t = \Re{I_0e^{-i\omega t}}
+\]
+\begin{enumerate}
+	\item[(a)] Find the expressions for $\vb{E},\vb{H}$ in the radiation zone without approximations as to the magnitude of $ka$. Determine the power radiated per unit solid angle.
+	\item[(b)] What is the lowest nonvanishing multipole moment ($Q_{l,m}$ or $M_{l,m}$)? Evaluate this moment in the limit $ka\ll1$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Two fixed electric dipoles of dipole moment $p$ are located in the $xy$-plane a distance $2a$ apart, their axes parallel and perpendicular to the plane, but their moments directed oppositely. The dipoles rotate with constant angular speed $\omega$ about the $z$-axis located halfway between them. The motion in nonrelativistic $(\omega a/c\ll1)$.
+\begin{enumerate}
+	\item[(a)] Find the lowest nonvanishing multipole moments.
+	\item[(b)] Show that the magnetic field in the radiation zone is, apart from an overall phase factor,
+	\[
+	\vb{H} = \frac{cpa}{2\pi}k^3[(\hat{\vb{x}}+i\hat{\vb{y}})\cos\theta - \hat{\vb{z}}\sin\theta e^{i\phi}]\cos\theta\frac{e^{ikr}}{r}
+	\]
+	\item[(c)] Show that the angular distribution of the radiation is proportional to $(\cos^2\theta+\cos^4\theta)$ and the total time-averaged power radiated is
+	\[
+	P = \frac{4}{15\pi\epsilon_0}ck^6p^2a^2
+	\]
+\end{enumerate}
+\textit{Hint:} Problem 6.21 is relevant.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A thin linear antenna of length $d$ is excited in such a way that the sinusoidal current makes a full wavelength of oscillation as shown in the figure.
+\begin{center}
+	\includegraphics[width=6cm]{images/16.jpeg}
+\end{center}
+\begin{enumerate}
+	\item[(a)] Calculate exactly the power radiated per solid angle and plot the angular distribution of radiation.
+	\item[(b)] Determine the total power radiated and find a numerical value for the radiation resistance. 
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Treat the linear antenna of Problem 9.16 by the multipole expansion method.
+\begin{enumerate}
+	\item[(a)] Calculate the multipole moments (electric dipole, magnetic dipole, and electric quadrupole) exactly and in the long-wavelength approximation.
+	\item[(b)] Compare the shape of the angular distribution of radiated power for the lowest nonvanishing multipole with the exact distribution of Problem 9.16.
+	\item[(c)] Determine the total power radiated for the lowest multipole and the corresponding radiation resistance using both multipole moments from part (a). Compare with Problem 9.16b. Is there a paradox here?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A qualitative understanding of the result for the reactance of a short antenna whose radiation fields are described by the electric dipole fields of Section 9.2 can be achieved by considering the idealized dipole fields (9.18).
+\begin{enumerate}
+	\item[(a)] Show that the integral over all angles at fixed distance $r$ of $\epsilon_0|\vb{E}|^2-\mu_0|\vb{H}|^2$ is
+	\[
+	\int [\epsilon_0|\vb{E}|^2 - \mu_0|\vb{H}|^2x] \, d\Omega = \frac{1}{2\pi\epsilon_0}\frac{|\vb{p}|^2}{r^6}
+	\]
+	\item[(b)] Using (6.140) for the reactance, show that the contribution $X_a$ to the reactance from fields at distances $r>a$ is
+	\[
+	X_a = -\frac{\omega|\vb{p}|^2}{6\pi\epsilon_0|I_i|^2a^3}
+	\]
+	where $I_i$ is the input current.
+	\item[(c)] For the short center-fed antenna of Section 9.2 show that $X_a\simeq-d^2/24\pi\epsilon_0\omega a^3$, corresponding to an effective capacitance $24\pi\epsilon_0a^3/d^2$. With $a=d/2$, $X_a$ gives only a small fraction of the total negative reactance of a short antenna. The fields close to the antenna, obviously not dipole in character, contribute heavily. For calculations of reactances of short antennas, see the book by \textit{Schelkunoff and Friis}.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the excitation of a waveguide on Problem 8.19 from the point of view of multipole moments of the source.
+\begin{enumerate}
+	\item[(a)] For the linear probe antenna calculate the multipole moment components of $\vb{p}$, $\vb{m}$, $Q_{\alpha\beta}$, $Q_{\alpha\beta}^M$ that enter (9.69).
+	\item[(b)] Calculate the amplitudes for excitation of the TE$_{1,0}$ mode and evaluate the power flow. Compare the multipole expansion result with the answer given in Problem 8.19b. Discuss the reasons for agreement or disagreement. What about the comparison for excitation of other modes?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Verify by direct calculation that the \textit{static} tangential electric field (3.186) in a circular opening in a flat conducting plane, when inserted into the defining equation (9.72) for the electric dipole moment $\vb{p}_{\text{eff}}$, leads to the expression (9.75).
+	\item[(b)] Determine the value of $i\mu\omega\vb{m}_{\text{eff}}$ given by (9.72) with the static electric field in part (a).
+	\item[(c)] Use the \textit{static} normal magnetic field (5.132) for the corresponding magnetic boundary problem with a circular opening to compute via (9.74) the magnetic dipole moment $\vb{m}_{\text{eff}}$ and compare with (9.75).
+	\item[(d)] Comment on the differences between the results of parts (b) and (c) and the use of the definitions (9.72) in a consistent fashion. [See Section 9 of the article, Diffraction Theory, by C. J. B. Bouwkamp in \textit{Reports on Progress in Physics}, Vol. 17, ed. A. C. Strickland, The Physical Society, London (1954).]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The fields representing a transverse magnetic wave propagating in a cylindrical waveguide of radius $R$ are:
+\[
+\begin{array}{lll}
+	\displaystyle E_z = J_m(\gamma r)e^{im\phi}e^{i\beta z - i\omega t}, &\quad& \displaystyle H_z=0 \\ [1em]
+	\displaystyle E_\phi = \frac{-m\beta}{\gamma^2}\frac{E_z}{r}, &\quad& \displaystyle H_r = -\frac{k}{Z_0\beta}E_\phi \\ [1em]
+	\displaystyle E_r = \frac{i\beta}{\gamma^2}\frac{\partial E_z}{\partial r}, &\quad& \displaystyle H_\phi = \frac{k}{Z_0\beta}E_r
+\end{array}
+\]
+where $m$ is the index specifying the angular dependence, $\beta$ is the propagation constant, $\gamma^2=k^2-\beta^2 \, (k=\omega/c)$, where $\gamma$ is such that $J_m(\gamma R)=0$. Calculate the ratio of the $z$ component of the electromagnetic angular momentum to the energy in the field. It may be advantageous to perform some integration by parts, and to use the differential equation satisfied by $E_z$, to simplify your calculations.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A spherical hole of radius $a$ in a conducting medium can serve as an electromagnetic resonant cavity.
+\begin{enumerate}
+	\item[(a)] Assuming infinite conductivity, determine the transcendental equations for the characteristic frequencies $\omega_{lm}$ of the cavity for TE and TM modes.
+	\item[(b)] Calculate numerical values for the wavelength $\lambda_{lm}$ in units of the radius $a$ for the four lowest modes for TE and TM waves.
+	\item[(c)] Calculate explicitly the electric and magnetic fields inside the cavity for the lowest TE and lowest TM mode.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The spherical resonant cavity of Problem 9.22 has nonpermeable walls of large, but finite, conductivity. In the approximation that the skin depth $\delta$ is small compared to the cavity of radius $a$, show that the $Q$ of the cavity, defined by equation (8.86), is given by
+\begin{align*}
+	Q &= \frac{a}{\delta} \quad  \text{for all TE modes} \\
+	Q &= \frac{a}{\delta}\left( 1 - \frac{l(l+1)}{x_{lm}^2} \right) \quad \text{for TM modes}
+\end{align*}
+where $x_{lm}=(a/c)\omega_{lm}$ for TM modes.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Discuss the normal modes of oscillation of a perfectly conducting solid sphere of radius $a$ in free space. (This problem was solved by J. J. Thomson in the 1880s.)
+\begin{enumerate}
+	\item[(a)] Determine the characteristic equations for the eigenfrequencies for TE and TM modes of oscillation. Show that the roots for $\omega$ always have a negative imaginary part, assuming a time dependence of $e^{-i\omega t}$.
+	\item[(b)] Calculate the eigenfrequencies for the $l=1$ and $l=2$ TE and TM modes. Tabulate the wavelength (defined in terms of the real part of the frequency) in units of the radius $a$ and the decay time (defined as the time taken for the \textit{energy} to fall to $e^{-1}$ of its initial value) in units of the transit time $(a/c)$ for each of the modes.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\end{document}

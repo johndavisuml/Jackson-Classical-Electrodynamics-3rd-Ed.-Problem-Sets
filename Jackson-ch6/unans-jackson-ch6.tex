@@ -1,0 +1,606 @@
+% ============================================================
+%  J. D. Jackson – Classical Electrodynamics (3rd Ed.)
+%  Chapter 1: Introduction to Electrostatics – Problem Set
+% ============================================================
+
+\documentclass[12pt]{article}
+
+% — Packages —
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{physics}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{mdframed}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{bm}
+\usepackage{mathrsfs}
+\pgfplotsset{compat=1.15}
+
+% — Page style —
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Maxwell's Equations, Macroscopic Electromagnetism, Conservation Laws}
+\lhead{Jackson}
+\cfoot{\thepage}
+
+% — Colors —
+\definecolor{probcolor}{RGB}{0, 70, 127}
+
+% — Problem environment —
+\newcounter{problem}
+\newenvironment{problem}[1][]{%
+\refstepcounter{problem}%
+\begin{mdframed}[linecolor=probcolor, linewidth=0.8pt,
+innerleftmargin=8pt, innerrightmargin=8pt,
+innertopmargin=6pt, innerbottommargin=6pt]%
+\noindent\textbf{\color{probcolor}Problem \theproblem\ifx&#1&\else\ \ (#1)\fi}\quad
+}{%
+\end{mdframed}%
+\vspace{6pt}
+}
+
+% — Solution environment —
+\newenvironment{solution}{%
+\par\noindent\textbf{Solution.}\quad
+}{%
+\hfill$\blacksquare$\par\vspace{12pt}
+}
+
+% — Section formatting —
+\titleformat{\section}{\large\bfseries\color{probcolor}}{}{0em}{}[\titlerule]
+
+% ============================================================
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Maxwell's Equations, Macroscopic Electromagnetism, Conservation Laws}}\par
+\vspace{6pt}
+{\large J. D. Jackson, \textit{Classical Electrodynamics} (3rd Ed.)}\par
+\vspace{4pt}
+{\normalsize Problem Set: Chapter 6}\par
+\vspace{2pt}
+{\small Started: \today}\par
+\end{center}
+
+\vspace{8pt}
+\hrule
+\vspace{16pt}
+
+% ============================================================
+
+\begin{problem}
+% Problem statement here
+In three dimensions the solution to the solution to the wave equation (6.32) for a point source in space and time (a light flash at $t'=0,\vb{x}'=0$) is a spherical shell disturbance of radius $R=ct$, namely the Green function $G^{(+)}$ (6.44). It may be initially surprising that in one or two dimensions, the disturbance possesses a "wake," even though the source is a "point" in space and time. The solutions for fewer dimensions than three can be found by superposition in the superfluous dimension(s), to eliminate dependence on such variable(s). For example, a flashing line source of uniform amplitude is equivalent to a point source in two dimensions.
+\begin{enumerate}
+	\item[(a)] Starting with the retarded solution to the three-dimensional wave equation (6.47), show that the source $f(\vb{x}',t')=\delta(x')\delta(y')\delta(t')$, equivalent to a $t=0$ point source at the origin in two spatial dimensions, produces a two-dimensional wave,
+	\[
+	\Psi(x,y,t) = \frac{2c\Theta(ct-\rho)}{\sqrt{c^2t^2-\rho^2}}
+	\]
+	where $\rho^2=x^2+y^2$ and $\Theta(\xi)$ is the unit step function [$\Theta(\xi)=0 \, (1)$ if $\xi< \, (>) \, 0$]
+	\item[(b)] Show that a "sheet" source, equivalent to a point pulsed source at the origin in one space dimension, produces a one-dimensional wave proportional to
+	\[
+	\Psi(x,t) = 2\pi c\Theta(ct-|x|)
+	\]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The charge and current densities for a single point charge $q$ can be written formally as
+\[
+\rho(\vb{x}',t]) = q\delta[\vb{x}' - \vb{r}(t')]; \quad \vb{J}(\vb{x}',t') = q\vb{v}(t')\delta[\vb{x}' - \vb{r}(t')]
+\]
+where $\vb{r}(t')$ is the charge's position at time $t'$ and $\vb{v}(t')$ is its velocity. In evaluating expressions involving the retarded time, one must put $t'=t_{\text{ret}}=t-R(t')/c$, where $\vb{R}=\vb{x}-\vb{r}(t')$ (but $\vb{R}=\vb{x}-\vb{x}'(t')$ inside the delta functions).
+\begin{enumerate}
+	\item[(a)] As a preliminary to deriving the Heaviside-Feynman expressions for the electric and magnetic fields of a point charge, show that
+	\[
+	\int \, d^3x' \, \delta[\vb{x}' - \vb{r}(t_{\text{ret}})] = \frac{1}{\kappa}
+	\]
+	where $\kappa=1-\vb{v}\cdot\hat{\vb{R}}/c$. Note that $\kappa$ is evaluated at the retarded time.
+	\item[(b)] Starting with the Jefimenko generalizations of the Coulomb and Biot-Savart laws, use the expressions for the charge and current densities for a point charge and the result of part (a) to obtain the Heaviside-Feynman expressions for the electric and magnetic fields of a point charge,
+	\[
+	\vb{E} = \frac{q}{4\pi\epsilon_0}\left\{ \left[ \frac{\hat{\vb{R}}}{\kappa R^2} \right]_{\text{ret}} + \frac{\partial}{c\partial t}\left[ \frac{\hat{\vb{R}}}{\kappa R^2} \right]_{\text{ret}} - \frac{\partial}{c^2\partial t}\left[ \frac{\vb{v}}{\kappa R} \right]_{\text{ret}} \right\}
+	\]
+	and
+	\[
+	\vb{B} = \frac{\mu_0q}{4\pi}\left\{ \left[ \frac{\vb{v}\times\hat{\vb{R}}}{\kappa R^2} \right]_{\text{ret}} + \frac{\partial}{c\partial t}\left[ \frac{\vb{v}\times\hat{\vb{R}}}{\kappa R} \right]_{\text{ret}} \right\}
+	\]
+	\item[(c)] In our notation Feynman's expression for the electric field is
+	\[
+	\vb{E} = \frac{q}{4\pi\epsilon_0}\left\{ \left[ \frac{\hat{\vb{R}}}{R^2} \right]_{\text{ret}} + \frac{[R]_{\text{ret}}}{c}\frac{\partial}{\partial t}\left[ \frac{\hat{\vb{R}}}{R^2} \right]_{\text{ret}} + \frac{\partial^2}{c^2\partial t^2}\left[ \hat{\vb{R}} \right]_{\text{ret}} \right\}
+	\]
+	while Heaviside's expression for the magnetic field is
+	\[
+	\vb{B} = \frac{\mu_0q}{4\pi}\left\{ \left[ \frac{\vb{v}\times\hat{\vb{R}}}{\kappa^2R^2} \right]_{\text{ret}} + \frac{1}{c\left[ R \right]_{\text{ret}}}\frac{\partial}{\partial t}\left[ \frac{\vb{v}\times\hat{\vb{R}}}{\kappa} \right]_{\text{ret}} \right\}
+	\]
+	Show the equivalence of the two sets of expressions for the fields.
+\end{enumerate}
+\textit{References:} O. Heaviside, \textit{Electromagnetic Theory,} Vol. 3 (1912), p. 464, Eq. (214). R.P. Feynman, \textit{The Feynman Lectures in Physics,} Vol. 1 (1963), Chapter 28, Eq. (28.3).
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The homogeneous diffusion equation (5.160) for the vector potential for quasi-static fields is unbounded conducting media has a solution to the initial value problem of the form,
+\[
+\vb{A}(\vb{x},t) = \int \, d^3x' \, G(\vb{x} - \vb{x}',t)\vb{A}(\vb{x}',0)
+\]
+where $\vb{A}(\vb{x}',0)$ describes the initial field configuration and $G$ is the appropriate kernel.
+\begin{enumerate}
+	\item[(a)] Solve the initial value problem by use of a three-dimensional Fourier transform in space for $\vb{A}(\vb{x},t)$. With the usual assumptions on interchange of orders of integration, show that the Green function has the Fourier representation,
+	\[
+	G(\vb{x} - \vb{x}',t) = \frac{1}{(2\pi)^3}\int \, d^3k \, e^{-k^2t/\mu\sigma}e^{i\vb{k}\cdot(\vb{x} - \vb{x}')}
+	\]
+	and it is assumed that $t>0$.
+	\item[(b)] By introducing a Fourier decomposition in both space and time, and performing the frequency integral in the complex $\omega$ plane to recover the result of part (a), show that $G(\vb{x} - \vb{x}',t)$ is the diffusion Green function that satisfies the inhomogeneous equation,
+	\[
+	\frac{\partial G}{\partial t} - \frac{1}{\mu\sigma}\nabla^2G = \delta^{(3)}(\vb{x} - \vb{x}')\delta(t)
+	\]
+	and vanishes for $t<0$.
+	\item[(c)] Show that if $\sigma$ is uniform throughout all space, the Green function is
+	\[
+	G(\vb{x},t;\vb{x}',0) = \Theta(t)\left( \frac{\mu\sigma}{4\pi t} \right)^{3/2}\exp\left( \frac{-\mu\sigma|\vb{x} - \vb{x}'|^2}{4t} \right)
+	\]
+	\item[(d)] Suppose that at time $t'=0$, the initial vector potential $\vb{A}(\vb{x}',0)$ is nonvanishing only in a localized region of linear extent $d$ around the origin. The time dependence of the fields is observed at a point $P$ far from the origin, i.e., $|\vb{x}|=r\gg d$. Show that there are three regimes of time, $0<t\leq T_1$, $T_1\leq t\leq T_2$, and $t\gg T_2$. Give plausible definitions of $T_1$ and $T_2$, and describe qualitatively the time dependence at $P$. Show that in the last regime, the vector potential is proportional to the volume integral of $\vb{A}(\vb{x}',0)$ times $t^{-3/2}$, assuming that integral exists. Relate your discussion to those of Section 5.18.B and Problems 5.35 and 5.36.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A uniformly magnetized and conducting sphere of radius $R$ and total magnetic moment $m=4\pi MR^3/3$ rotates about its magnetization axis with angular speed $\omega$. In the steady state no current flows in the conductor. The motion is nonrelativistic; the sphere has no excess charge on it.
+\begin{enumerate}
+	\item[(a)] By considering Ohm's law in the moving conductor, show that the motion induces an electric field and a uniform volume charge density in the conductor, $\rho=-m\omega/\pi c^2R^3$.
+	\item[(b)] Because the sphere is electrically neutral, there is no monopole electric field outside. Use symmetry arguments to show that the lowest possible electric multipolarity is quadrupole. Show that only a quadrupole field exists outside and that the quadrupole moment tensor has nonvanishing components, $Q_{33}=-4m\omega R^2/3c^2, Q_{11}=Q_{22}=-Q_{33}/2$.
+	\item[(c)] By considering the radial electric fields inside and outside the sphere, show that the necessary surface-charge density $\sigma(\theta)$ is
+	\[
+	\sigma(\theta) = \frac{1}{4\pi R^2} \cdot \frac{4m\omega}{3c^2} \cdot \left[ 1 - \frac{5}{2}P_2(\cos\theta) \right]
+	\]
+	\item[(d)] The rotating sphere serves as a unipolar induction device if a stationary circuit is attached by a slip ring to the pole and a sliding contact to the equator. Show that the line integral of the electric field from the equator contact to the pole contact (by any path) is $\mathscr{E}=\mu_0m\omega/4\pi R$.
+\end{enumerate}
+[See Landau and Lifshitz, \textit{Electrodynamics of Continuous Media}, p. 221, for an alternative discussion of this electromotive force.]
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A localized electric charge distribution produces an electrostatic field, $\vb{E}=-\nabla\Phi$. Into this field is placed a small localized time-independent current density $\vb{J}(\vb{x})$, which generates a magnetic field $\vb{H}$.
+\begin{enumerate}
+	\item[(a)] Show that the momentum of these electromagnetic fields, (6.117), can be transformed to
+	\[
+	\vb{P}_{\text{field}} = \frac{1}{c^2}\int \Phi\vb{J} \, d^3x
+	\]
+	provided the product $\Phi\vb{H}$ falls off rapidly enough at large distances. How rapidly is "rapidly enough"?
+	\item[(b)] Assuming that the current distribution is localized to a region small compared to the scale of variation of the electric field, expand the electrostatic potential in a Taylor series and show that
+	\[
+	\vb{P}_{\text{field}} = \frac{1}{c^2}\vb{E}(0)\times\vb{m}
+	\]
+	where $\vb{E}(0)$ is the electric field at the current distribution and $\vb{m}$ is the magnetic moment, (5.54), caused by the current.
+	\item[(c)] Suppose the current distribution is placed instead in a \textit{uniform} electric field $\vb{E}_0$ (filling all space). Show that, no matter how complicated is the localized $\vb{J}$, the result in part (a) is augmented by a surface integral contribution from infinity equal to minus one-third of the result of part (b), yielding
+	\[
+	\vb{P}_{\text{field}} = \frac{2}{3c^2}\vb{E}_0\times\vb{m}
+	\]
+\end{enumerate}
+Compare this result with that obtained by working directly with (6.117) and the considerations at the end of Section 5.6.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Consider a circular toroidal coil of mean radius $a$ and $N$ turns, with a small uniform cross section of area $A$ (both height and width small compared to $a$). The toroid has a current $I$ flowing in it and there is a point charge $Q$ located at its center. Calculate all the components of field momentum of the system; show that the component along the axis of the toroid is
+	\[
+	(\vb{P}_{\text{field}})_{\vb{z}} \approx \pm\frac{\mu_0QINA}{4\pi a^2}
+	\]
+	where the sign depends on the sense of the current flow in the coil. Assume that the electric field of the charge penetrates unimpeded into the region of nonvanishing magnetic field, as would happen for a toroid that is actually a set of $N$ small nonconducting tubes inside which ionized gas moves to provide the current flow.
+	\item[(b)] If $Q=10^{-6}$ C ($\approx6\times10^{12}$ electronic charges), $I=1.0$ A, $N=2000$, $A=10^{-4}$ m$^2$, $a=0.1$ m, find the electric field at the toroid in volts per meter, the magnetic induction in tesla, and the electromagnetic momentum in newton-seconds. Compare with the momentum of a $10$ $\mu$g insect flying at a speed of $0.1$ m/s.
+\end{enumerate}
+[Note that the system of charge and toroid is at rest. Its \textit{total} momentum must vanish. There must therefore be a canceling "hidden" mechanical momentum -- see Problem 12.8.]
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The microscopic current $\vb{j}(\vb{x},t)$ can be written as
+\[
+\vb{j}(\vb{x},t) = \sum_{j} q_j\vb{v}_j\delta(\vb{x} - \vb{x}_j(t))
+\]
+where the point charge $q_j$ is located at the point $\vb{x}_j(t)$ and has velocity $\vb{v}_j = d\vb{x}_j(t)/dt$. Just as for the charge density, this can be broken up into a "free" (conduction) electron contribution and a bound (molecular) current contribution.
+
+Following the averaging procedures of section 6.6 \textit{and} assuming \textit{nonrelativistic} addition of velocities, consider the average current, $\langle\vb{j}(\vb{x},t)\rangle$.
+\begin{enumerate}
+	\item[(a)] Show that the averaged current can be written in the form of (6.96) with the definitions (6.92), (6.97), and (6.98).
+	\item[(b)] Show that for a medium whose internal molecular velocities can be neglected, but which is in bulk motion (i.e., $\vb{v}_n=\vb{v}$ for all $n$),
+	\[
+	\frac{1}{\mu_0}\vb{B} - \vb{H} = \vb{M} + (\vb{D} - \epsilon_0\vb{E})\times\vb{v}
+	\]
+	This shows that a moving polarization $(\vb{P})$ produces an effective magnetization density.
+\end{enumerate}
+\textit{Hints for part (a)}: Consider quantities like $(d\vb{p}_n/dt)$, $(dQ'^{(n)}_{\alpha\beta}/dt)$ and see what they look like. Also note that
+\[
+\frac{df}{dt}(\vb{x} - \vb{x}_n(t)) = -\vb{v}_n\cdot\nabla f(\vb{x} - \vb{x}_n(t))
+\]
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A dielectric sphere of dielectric constant $\epsilon$ and radius $a$ is located at the origin. There is a uniform applied electric field $E_0$ in the $x$ direction. The sphere rotates with an angular velocity $\omega$ about the $z$-axis. Show that there is a magnetic field $\vb{H}=-\nabla\Phi_M$, where
+\[
+\Phi_M = \frac{3}{5}\left( \frac{\epsilon - \epsilon_0}{\epsilon + 2\epsilon_0} \right)\epsilon_0E_0\omega\left( \frac{a}{r_>} \right)^5\cdot xz
+\]
+where $r_>$ is the larger of $r$ and $a$. The motion is nonrelativistic.
+
+You may use the results of Section 4.4 for the dielectric sphere in an applied field.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Discuss the conservation of energy and linear momentum for a macroscopic system of sources and electromagnetic fields in a uniform, isotropic medium described by a permittivity $\epsilon$ and a permeability $\mu$. Show that in a straightforward calculation the energy density, Poynting vector, field-momentum density, and Maxwell stress tensor are given by the Minkowski expressions,
+\begin{align*}
+	u &= \frac{1}{2}(\epsilon E^2 + \mu H^2) \\
+	\vb{S} &= \vb{E}\times\vb{H} \\
+	\vb{g} &= \mu\epsilon\vb{E}\times\vb{H} \\
+	T_{ij} &= [\epsilon E_iE_j + \mu H_iH_j - \frac{1}{2}\delta_{ij}(\epsilon E^2 + \mu H^2)]
+\end{align*}
+What modifications arise if $\epsilon$ and $\mu$ are functions of position?
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+With the same assumptions as in Problem 6.9 discuss the conservation of angular momentum. Show that the differential and integral forms of the conservation law are
+\[
+\frac{\partial}{\partial t}(\mathscr{L}_{\text{mech}} + \mathscr{L}_{\text{field}}) + \nabla\cdot\overset{\leftrightarrow}{\vb{M}} = 0
+\]
+and
+\[
+\frac{d}{dt}\int_V (\mathscr{L}_{\text{mech}} + \mathscr{L}_{\text{field}}) \, d^3x + \int_S \vb{n}\cdot\overset{\leftrightarrow}{\vb{M}} \, da = 0
+\]
+where the field angular-momentum density is
+\[
+\mathscr{L}_{\text{field}} = \vb{x}\times\vb{g} = \mu\epsilon\times(\vb{E}\times\vb{H})
+\]
+and the flux of angular momentum is described by the tensor
+\[
+\overset{\leftrightarrow}{\vb{M}} = \overset{\leftrightarrow}{\vb{T}}\times\vb{x}
+\]
+\textit{Note:} Here we have used the dyadic notation for $M_{ij}$ and $T_{ij}$. A double-headed arrow conveys a fairly obvious meaning. For example, $\vb{n}\cdot\overset{\leftrightarrow}{\vb{M}}$ is a vector whose $j$th component is $\sum_in_iM_{ij}$. The second rank $\overset{\leftrightarrow}{\vb{M}}$ can be written as a thrid-rank tensor, $M_{ij}=T_{ij}x_k-T_{ik}x_j$. But in the indices $j$ and $k$ it is antisymmetric and so has only three independent elements. Including the index $i$, $M_{ijk}$ therefore has nine components and can be written as a pseudotensor of the second rank, as above.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A transverse plane wave is incident normally in vacuum on a perfectly absorbing flat screen.
+\begin{enumerate}
+	\item[(a)] From the law of conservation of linear momentum, show that the pressure (called radiation pressure) exerted on the screen is equal to he field energy per unit volume in the wave.
+	\item[(b)] In the neighborhood of the earth the flux of electromagnetic energy from the sun is approximately 1.4 kW/m$^2$. If an interplanetary "sailplane" had a sail of mass 1 g/m$^2$ of area and and negligible other weight, what would be its maximum acceleration in meters per second squared due to the solar radiation pressure? How does this compare with the acceleration due to the solar "wind" (corpuscular radiation)?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the definition of the admittance $Y=G-iB$ of a two-terminal linear passive network in terms of field quantities by means of the complex Poynting theorem of section 6.9.
+\begin{enumerate}
+	\item[(a)] By considering the complex conjugate of (6.134) obtain general expressions for the conductance $G$ and susceptance $B$ for the general case including radiation loss.
+	\item[(b)] Show that at low frequencies the expressions equivalent to (6.139) and (6.140) are
+	\begin{align*}
+		G &\simeq \frac{1}{|V_i|^2}\int_V \sigma|\vb{E}|^2 \, d^3x \\
+		B &\simeq -\frac{4\omega}{|V_i|^2}\int_V (w_m-w_e) \, d^3x
+	\end{align*}
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A parallel plate capacitor is formed of two flat rectangular perfectly conducting sheets of dimensions $a$ and $b$ separated by a distance $d$ small compared to $a$ or $b$. Current is fed in a taken out uniformly along the adjacent edges of length $b$. With the input current and voltage defined at this end of the capacitor, calculate the input impedance or admittance using the field concepts of section 6.9.
+\begin{enumerate}
+	\item[(a)] Calculate the electric and magnetic fields in the capacitor correct to second order in powers of the frequency, but neglected fringing fields.
+	\item[(b)] Show that the expansion of the reactance (6.140) in powers of the frequency to an appropriate order is the same as that obtained for a lumped circuit consisting of a capacitance $C=\epsilon_0ab/d$ in series with an inductance $L=\mu_0ad/3b$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An ideal circular parallel plate capacitor of radius $a$ and plate separation $d\ll a$ is connected to a current source by axial leads, as shown in the sketch. The current in the wire is $I(t)=I_0\cos\omega t$.
+\begin{center}
+	\includegraphics[width=5cm]{images/14.jpeg}
+\end{center}
+\begin{enumerate}
+	\item[(a)] Calculate the electric and magnetic fields between the plates to second order in powers of the frequency (or wave number), neglecting the effects of fringing fields.
+	\item[(b)] Calculate the volume integrals $w_e$ and $w_m$ that enter the definition of the reactance $X$, (6.140), to second order in $\omega$. Show that in terms of the input current $I_i$, defined by $I_i=-i\omega Q$, where $Q$ is the \textit{total charge} on one plate, these energies are
+	\[
+	\int w_e \, d^3x = \frac{1}{4\pi\epsilon_0}\frac{|I_i|^2d}{\omega^2a^2}, \quad \int w_m \, d^3x = \frac{\mu_0}{4\pi}\frac{|I_i|^2d}{8}\left( 1 + \frac{\omega^2a^2}{12c^2} \right)
+	\]
+	\item[(c)] Show that the equivalent series circuit has $C\simeq\pi\epsilon_0a^2/d$, $L\simeq\mu_0d/8\pi$, and that an estimate for the resonant frequency of the system is $\omega_{\text{res}}\simeq2\sqrt2c/a$. Compare with the first root of $J_0(x)$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+If a conductor or semiconductor has current flowing in it because of an applied electric field, and a transverse magnetic field is applied, there develops a component of electric field in the direction orthogonal to both the applied electric field (direction of current flow) and the magnetic field, resulting in a voltage difference between the sides of the conductor. This phenomenon is known as the \textit{Hall effect}.
+\begin{enumerate}
+	\item[(a)] Use the known properties of electromagnetic fields under rotations and spatial reflections and the assumption of Taylor series expansions around zero magnetic field strength to show that for an isotropic medium the generalization of Ohm's law, correct to second order in the magnetic field, must have the form
+	\[
+	\vb{E} = \rho_0\vb{J} + R(\vb{H}\times\vb{J}) + \beta_1H^2\vb{J} + \beta_2(\vb{H}\cdot\vb{J})\vb{H}
+	\]
+	where $\rho_0$ is the resistivity in the absence of the magnetic field and $R$ is called the Hall coefficient.
+	\item[(b)] What about the requirements of time reversal invariance?
+\end{enumerate}
+\textit{Reference:} D. Sivers, \textit{Phys. Rev.} \textbf{D2}, 2048 (1970).
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(c)] Calculate the force in newtons acting on a Dirac monopole of the minimum magnetic charge located a distance 0.5 \AA from and in the medium plane of a magentic dipole with dipole moment equal to one nuclear magneton $(e\hbar/2m_p)$.
+	\item[(d)] Compare the force in part with atomic forces such as the direct electrostatic force between charges (at the same separation), the spin-orbit force, the hyperfine interaction. Comment on the question of binding of magnetic monopoles to nuclei with magnetic moments. Assume that the monopole mass is at least that of a proton.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] For a particle possessing both electric and magnetic charges, show that the generalization of the Lorentz force in vacuum is
+	\[
+	\vb{F} = q_e\vb{E} + q_m\vb{B}/\mu_0 + q_e\vb{v}\times\vb{B} - q_m\vb{v}\times\epsilon_0\vb{E}
+	\]
+	\item[(b)] Show that this expression for the force is invariant under a duality transformation of both fields and charges, (6.151) and (6.152)
+	\item[(c)] Show that the Dirac quantization condition, (6.153), is generalized for two particles possessing electric and magnetic charges, $e_1,g_1$ and $e_2,g_2$, respectively, to
+	\[
+	\frac{e_1g_2 - e_2g_1}{\hbar} = 2\pi n
+	\]
+	and that the relation is invariant under a duality transformation of the charges.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the Dirac expression
+\[
+\vb{A}(\vb{x}) = \frac{g}{4\pi}\int_L \frac{d\vb{l}'\times(\vb{x} - \vb{x}')}{|\vb{x} - \vb{x}'|^3}
+\]
+for the vector potential of a magnetic monopole and its associated string $L$. Suppose for definiteness that the monopole is located at the origin and the string along the negative $z$ axis.
+\begin{center}
+	\includegraphics[width = 4cm]{images/18.jpeg}
+\end{center}
+\begin{enumerate}
+	\item[(a)] Calculate $\vb{A}$ explicitly and show that in spherical coordinates it has components
+	\[
+	A_r = 0, \quad A_\theta = 0, \quad A_\phi = \frac{g(1-\cos\theta)}{4\pi r\sin\theta} = \left( \frac{g}{4\pi r} \right)\tan\left( \frac{\theta}{2} \right)
+	\]
+	\item[(b)] Verify that $\vb{B}=\nabla\times\vb{A}$ is the Coulomb-like field of a point charge, except perhaps at $\theta=\pi$.
+	\item[(c)] With the $\vb{B}$ determined in part (b), evaluate the total magnetic flux passing through the circular loop of radius $R\sin\theta$ shown in the figure. Consider $\theta<\pi/2$ and $\theta>\pi/2$ separately, but always calculate the upwards flux.
+	\item[(d)] From $\oint\vb{A}\cdot d\vb{l}$ around the loop, determine the total magnetic flux through the loop. Compare the result with that found in part (c). Show that they are equal for $0<\theta<\pi/2$, but have \textit{constant} difference for $\pi/2<\theta<\pi$. Interpret this difference.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Apply space inversion to the monopole vector potential of Problem 6.18 and show that the vector potential becomes
+	\[
+	A'_\phi = -g\frac{(1+\cos\theta)}{4\pi r\sin\theta} = -\frac{g}{4\pi r}\cot\left( \frac{\theta}{2} \right)
+	\]
+	with the other components vanishing. Show explicitly that its curl gives the magnetic field of a magnetic monopole, except perhaps at $\theta=0$. [Remember the space-inversion properties of the magnetic charge!]
+	\item[(b)] Show that the difference, $\delta\vb{A}=\vb{A}'-\vb{A}$ can be expressed as the gradient of a scalar function, indicating that the original and space-inverted vector potentials differ by a gauge transformation.
+	\item[(c)] Interpret the gauge function in terms of Fig 6.9. [\textit{Hint:} Choose the contour $C$ to be a rectangle lying in a plane containing the $z$-axis, with three sides at infinity.]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An example of the preservation of causality and finite speed of propagation in spite of the use of the Coulomb gauge is afforded by a dipole source that is flashed on and off at $t=0$. The effective charge and current densities are
+\begin{align*}
+	\rho(\vb{x},t) &= \delta(x)\delta(y)\delta'(z)\delta(t) \\
+	J_z(\vb{x},t) &= -\delta(x)\delta(y)\delta(z)\delta'(t)
+\end{align*}
+where a prime means differentiation with respect to the argument. This dipole is of unit strength and it points in the negative $z$ direction.
+\begin{enumerate}
+	\item[(a)] Show that the instantaneous Coulomb potential (6.23) is
+	\[
+	\Phi(\vb{x},t) = -\frac{1}{4\pi\epsilon_0}\delta(t)\frac{z}{r^3}
+	\]
+	\item[(b)] Show that the \textit{transverse} current $\vb{J}_t$ is
+	\[
+	\vb{J}_t = -\delta'(t)\left[ \frac{2}{3}\bm{\epsilon}_3\delta(\vb{x}) - \frac{\bm{\epsilon}_3}{4\pi r^3} + \frac{3}{4\pi r^3}\vb{n}(\bm{\epsilon}_3\cdot\vb{n}) \right]
+	\]
+	where the factor of 2/3 multiplying the delta function comes from treating the gradient of $z/r^3$ according to (4.20).
+	\item[(c)] Show that the electric and magnetic fields are causal and that the electric field components are
+	\[
+	E_x(\vb{x},t) = \frac{1}{4\pi\epsilon_0}\frac{c}{r}\left[ -\delta''(r-ct) + \frac{3}{r}\delta'(r-ct) - \frac{3}{r^2}\delta(r-ct) \right]\sin\theta\cos\theta\cos\phi
+	\]
+	$E_y$ is the same as $E_x$, with $\cos\phi$ replaced by $\sin\phi$, and
+	\[
+	E_z(\vb{x},t) = \frac{1}{4\pi\epsilon_0}\frac{c}{r}\left[ \sin^2\theta\delta''(r-ct) + (3\cos^2\theta - 1)\cdot\left( \frac{\delta'(r-ct)}{r} - \frac{\delta(r-ct)}{r^2} \right) \right]
+	\]
+	\textit{Hint:} While the answer in part (b) displays the transverse current explicitly, the less explicit form
+	\[
+	\vb{J}_t(\vb{x},t) = -\delta'(t)\left[ \bm{\epsilon}_3\delta(\vb{x}) + \frac{1}{4\pi}\nabla\frac{\partial}{\partial z}\left( \frac{1}{r} \right) \right]
+	\]
+	can be used with (6.47) to calculate the vector potential and the fields for part (c). An alternative method is to use the Fourier transforms in time of $\vb{J}_t$ and $\vb{A}$, the Green function (6.40) and its spherical wave expansion from Chapter 9.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An electric dipole of dipole moment $\vb{p}$, fixed in direction, is located at a position $\vb{r}_0(t)$ with respect to the origin. Its velocity $\vb{v}=d\vb{r}_0/dt$ is nonrelativistic.
+\begin{enumerate}
+	\item[(a)] Show that the dipole's charge and current densities can be expressed formally as
+	\[
+	\rho(\vb{x},t) = -(\vb{p}\cdot\nabla)\delta(\vb{x}-\vb{r}_0(t)); \quad \vb{J}(\vb{x},t) = -\vb{v}(\vb{p}\cdot\nabla)\delta(\vb{x}-\vb{r}_0(t))
+	\]
+	\item[(b)] Show that the off-center moving dipole gives rise to a magnetic dipole field and an electric quadrupole field in addition to an electric dipole field, with moments
+	\[
+	\vb{m} = \frac{1}{2}\vb{p}\times\vb{v}
+	\]
+	and
+	\[
+	Q_{ij} = 3(x_{0i}p_j + x_{0j}p_i) - 2\vb{r}_0\cdot\vb{p}\delta_{ij}
+	\]
+	[There are, of course, still higher moments.]
+	\item[(c)] Show that the quasi-static electric quadrupole field is
+	\[
+	\vb{E}(\vb{x}) = \frac{1}{4\pi\epsilon_0}\frac{1}{r^4}[15\vb{n}(\vb{n}\cdot\vb{r}_0)(\vb{n}\cdot\vb{p}) - 3\vb{r}_0(\vb{n}\cdot\vb{p}) - 3\vb{p}(\vb{n}\cdot\vb{r}_0) - 3\vb{n}(\vb{r}_0\cdot\vb{p})]
+	\]
+	where $\vb{n}$ is a unit vector in the radial direction
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] For the off-center,slowly moving, electric dipole of Problem 6.21, show that the quasi-static vector potential produced by the current flow associated with the dipole motion is
+	\[
+	\vb{A}(\vb{x},t) = \frac{\mu_0\vb{v}(\vb{n}\cdot\vb{p})}{4\pi r^2} = \frac{\mu_0}{4\pi}\left[ \frac{1}{2}\frac{(\vb{p}\times\vb{v})\times\vb{x}}{r^3} + \frac{1}{2}\frac{[\vb{p}(\vb{x}\cdot\vb{v}) + \vb{v}(\vb{x}\cdot\vb{p})]}{r^3} \right]
+	\]
+	where the first term of the second form (antisymmetric in $\vb{v}$ and $\vb{p}$)  is the vector potential of the magnetic dipole whose moment is given in Problem 6.21. The added term is symmetric in $\vb{v}$ and $\vb{p}$.
+	\item[(b)] Show that the magnetic field of the symmetric term is
+	\[
+	\vb{B}_{\text{sym}} = -\frac{3\mu_0}{8\pi r^3}\vb{n}\times[\vb{p}(\vb{v}\cdot\vb{n}) + \vb{v}(\vb{p}\cdot\vb{n})]
+	\]
+	\item[(c)] By calculating its curl, show that $\vb{B}_{\text{sym}}$ is consistent with being the quasi-static magnetic field associated with the electric quadrupole field of Problem 6.21c.
+	\item[(d)] Show that the total magnetic field (computed from the first form of the vector potential, i.e., the sum of $\vb{B}_{\text{sym}}$ and the magnetic \textit{dipole} field) is
+	\[
+	\vb{B} = \frac{\mu_0}{4\pi}\vb{v}\times\frac{[3\vb{n}(\vb{n}\cdot\vb{p})-\vb{p}]}{r^3}
+	\]
+	Comment.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The wave equation (6.168) for the Hertz vectors contain arbitrary source terms involving the functions $\vb{V}$ and $\xi$. Consider the gauge transformations
+\[
+\bm{\Pi}'_e = \bm{\Pi}_e + \mu_0\nabla\times\vb{G} - \nabla g; \quad \bm{\Pi}'_m = \bm{\Pi}_m - \mu\frac{\partial\vb{G}}{\partial t}
+\]
+where $\vb{G}$ and $g$ are well-behaved functions of space and time.
+\begin{enumerate}
+	\item[(a)] Show that, if $\vb{G}$ and $g$ satisfy the wave equations
+	\[
+	\left( \mu\epsilon\frac{\partial^2}{\partial t^2} - \nabla^2 \right)
+	\begin{Bmatrix}
+		\vb{G} \\ g
+	\end{Bmatrix} = 
+	\begin{Bmatrix}
+		\displaystyle \frac{1}{\mu}(\vb{V} + \nabla\xi) \\ 0
+	\end{Bmatrix}
+	\]
+	then the new polarization potentials $\bm{\Pi}'_e$ and $\bm{\Pi}'_m$ satisfy (6.168) with vanishing $\vb{V}$ and $\xi$.
+	\item[(b)] Show that the gauge transformation on the Hertz vectors is equivalent to a gauge transformation on $\vb{A}$ and $\bm{\Phi}$. What is the gauge function $\Lambda$ of (6.19) in terms of $\vb{G}$ and $g$?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A current distribution $\vb{J}(\vb{x},t)$ localized near the origin varies slowly in time.
+\begin{enumerate}
+	\item[(a)] Use the Jefimenko expressions (6.55) and (6.56) for the retarded fields to evaluate the quasi-static fields far from the current distribution. Assuming that there are no electric multipole moments and retaining only the magnetic dipole contributions, show that the magnetic and electric fields at the point $(\vb{x}=\hat{\vb{r}}r,t)$ to first order in an expansion in successive time derivatives are
+	\begin{align*}
+		\vb{B} &= \frac{\mu_0}{4\pi}\frac{1}{r^3}\left( 1 + \frac{r}{c}\frac{\partial}{\partial t} \right)[3(\vb{m}(t-r/c)\cdot\hat{\vb{r}})\hat{\vb{r}} - \vb{m}(t-r/c)] \\
+		\vb{E} &= \frac{\mu_0}{4\pi}\frac{1}{r^2}\hat{\vb{r}}\times\frac{\partial\vb{m}(t-r/c}{\partial t}
+	\end{align*}
+	\item[(b)] The construction and excitation of an infinite, straight, right circular solenoid of radius $a$, with $N$ turns per unit length, are such that its current $I(t)$ is the same everywhere along its length and is changing very slowly in time. Show that the fields far from the solenoid are approximately
+	\begin{align*}
+		\vb{B} &\approx 0 + O\left( \frac{\partial^2I}{\partial t^2} \right) \\
+		\vb{E} &\approx -\frac{\mu_0}{2}\frac{Na^2}{\rho}\frac{\partial I(t-r/c)}{\partial t}\hat{\bm{\phi}}
+	\end{align*}
+	where $\rho$ is the perpendicular distance from the axis, provided $\text{max}(|dI/dt/I|)\ll c/\rho$. A long solenoid with a time-varying current has an electric field outside it, in contrast to the static solution. Verify that Faraday's law is satisfied.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Starting with the Lorentz force expression (6.114), show that in the dipole approximation the force acting on a neutral atom at rest can be expressed as
+	\[
+	\frac{d\vb{P}_{\text{atom}}}{dt} = (\vb{d}\cdot\nabla)\vb{E} + \dot{\vb{d}}\times\vb{B}
+	\]
+	where $\vb{d}$ is the atomic dipole moment and $\vb{E}$ and $\vb{B}$ are the electric and magnetic fields at the site of the atom.
+	\item[(b)] For a uniform plane wave of frequency $\omega$ in a nonmagnetic tenuous dielectric medium with index of refraction $n(\omega)$, show that the time rate of change of mechanical momentum per unit volume $\vb{g}_{\text{mech}}$ accompanying the electromagnetic momentum $\vb{g}_{\text{em}}$ (6.118) of the wave is
+	\[
+	\frac{d\vb{g}_{\text{mech}}}{dt} = \frac{1}{2}(n^2 - 1)\frac{d\vb{g}_{\text{em}}}{dt}
+	\]
+	[see Peierls (loc. cit.) for corrections for dense media and non-uniform waves.]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\end{document}

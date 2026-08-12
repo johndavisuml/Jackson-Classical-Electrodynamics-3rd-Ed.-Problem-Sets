@@ -1,0 +1,510 @@
+% ============================================================
+%  J. D. Jackson – Classical Electrodynamics (3rd Ed.)
+%  Chapter 1: Introduction to Electrostatics – Problem Set
+% ============================================================
+
+\documentclass[12pt]{article}
+
+% — Packages —
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{physics}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{mdframed}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{bm}
+\usepackage{mathrsfs}
+\pgfplotsset{compat=1.15}
+
+% — Page style —
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Waveguides, Resonant Cavities, and Optical Fibers}
+\lhead{Jackson}
+\cfoot{\thepage}
+
+% — Colors —
+\definecolor{probcolor}{RGB}{0, 70, 127}
+
+% — Problem environment —
+\newcounter{problem}
+\newenvironment{problem}[1][]{%
+\refstepcounter{problem}%
+\begin{mdframed}[linecolor=probcolor, linewidth=0.8pt,
+innerleftmargin=8pt, innerrightmargin=8pt,
+innertopmargin=6pt, innerbottommargin=6pt]%
+\noindent\textbf{\color{probcolor}Problem \theproblem\ifx&#1&\else\ \ (#1)\fi}\quad
+}{%
+\end{mdframed}%
+\vspace{6pt}
+}
+
+% — Solution environment —
+\newenvironment{solution}{%
+\par\noindent\textbf{Solution.}\quad
+}{%
+\hfill$\blacksquare$\par\vspace{12pt}
+}
+
+% — Section formatting —
+\titleformat{\section}{\large\bfseries\color{probcolor}}{}{0em}{}[\titlerule]
+
+% ============================================================
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Waveguides, Resonant Cavities, and Optical Fibers}}\par
+\vspace{6pt}
+{\large J. D. Jackson, \textit{Classical Electrodynamics} (3rd Ed.)}\par
+\vspace{4pt}
+{\normalsize Problem Set: Chapter 8}\par
+\vspace{2pt}
+{\small Started: \today}\par
+\end{center}
+
+\vspace{8pt}
+\hrule
+\vspace{16pt}
+
+% ============================================================
+
+\begin{problem}
+% Problem statement here
+Consider the electric and magnetic fields in the surface region of an excellent conductor in the approximation of Section 8.1, where the skin depth is very small compared to the radii of curvature of the surface or the scale of significant spatial variation of the fields just outside.
+\begin{enumerate}
+	\item[(a)] For a single-frequency component, show that the magnetic field $\vb{H}$ and the current density $\vb{J}$ are such that $\vb{f}$, the time-averaged force per unit area at the surface from the conduction current, is given by
+	\[
+	\vb{f} = -\vb{n}\frac{\mu_c}{4}|\vb{H}_{\parallel}|^2
+	\]
+	where $\vb{H}_{\parallel}$ is the peak parallel component of magnetic field at the surface, $\mu_c$ is the magnetic permeability of the conductor, and $\vb{n}$ is the outward normal at the surface.
+	\item[(b)] If the magnetic permeability $\mu$ outside the surface is different from $\mu_c$, is there an additional magnetic force per unit area? What about electric forces?
+	\item[(c)] Assume that the fields are a superposition of different frequencies (all high enough that the approximations still hold). Show that the time-averaged force takes the same form as in part (a) with $|\vb{H}_{\parallel}|^2$ replaced by $2\langle|\vb{H}_{\parallel}|^2\rangle$, where the angle brackets $\langle\cdots\rangle$ mean time average.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A transmission line consisting of two concentric circular cylinders of metal with conductivity $\sigma$ and skin depth $\delta$, as shown, is filled with a uniform lossless dielectric $(\mu,\epsilon)$. A TEM mode is propagated along this line. Section 8.1 applies.
+\begin{center}
+	\includegraphics[width=4cm]{images/2.jpeg}
+\end{center}
+\begin{enumerate}
+	\item[(a)] Show that the time-averaged power flow along the line is
+	\[
+	P = \sqrt{\frac{\mu}{\epsilon}}\pi a^2|H_0|^2\ln\left( \frac{b}{a} \right)
+	\]
+	where $H_0$ is the peak value of the azimuthal magnetic field at the surface of the inner conductor.
+	\item[(b)] Show that the transmitted power is attenuated along the line as
+	\[
+	P(z) = P_0e^{-2\gamma z}
+	\]
+	where
+	\[
+	\gamma = \frac{1}{2\sigma\delta}\sqrt{\frac{\epsilon}{\mu}}\frac{\left(\displaystyle \frac{1}{a} + \frac{1}{b} \right)}{\ln\left(\displaystyle \frac{b}{a} \right)}
+	\]
+	\item[(c)] The characteristic impedance $Z_0$ of the line is defined as the ratio of the voltage between the cylinders to the axial current flowing in one of them at any position $z$. Show that for this line
+	\[
+	Z_0 = \frac{1}{2\pi}\sqrt{\frac{\mu}{\epsilon}}\ln\left( \frac{b}{a} \right)
+	\]
+	\item[(c)] Show that the series resistance and impedance per unit length of the line are
+	\begin{align*}
+		R &= \frac{1}{2\pi\sigma\mu}\left( \frac{1}{a} + \frac{1}{b} \right) \\
+		L &= \left\{ \frac{\mu}{2\pi}\ln\left( \frac{b}{a} \right) + \frac{\mu_c\delta}{4\pi} \left( \frac{1}{a} + \frac{1}{b} \right) \right\}
+	\end{align*}
+	where $\mu_c$ is the permeability of the conductor. The correction to the inductance comes from the penetration of the flux into the conductors by a distance of order $\delta$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] A transmission line consists of two identical thin strips of metal, shown in cross section in the sketch. Assuming that $b\gg a$, discuss the propagation of a TEM mode on this line, repeating the derivations of problem 8.2. Show that
+	\begin{align*}
+		P&= \frac{ab}{2}\sqrt{\frac{\mu}{\epsilon}}|H_0|^2 \\
+		\gamma &= \frac{1}{a\sigma\delta}\sqrt{\frac{\epsilon}{\mu}} \\
+		Z_0 &= \sqrt{\frac{\mu}{\epsilon}}\left( \frac{a}{b} \right) \\
+		R &= \frac{2}{\sigma\delta b} \\
+		L &= \left( \frac{\mu a + \mu_c\delta}{b} \right) 
+	\end{align*}
+	\begin{center}
+		\includegraphics[width=11cm]{images/3.jpeg}
+	\end{center}
+	where the symbols on the left has the same meanings as in Problem 8.2.
+	\item[(b)] The lower half of the figure shows the cross section of a microstrip line with a strip of width $b$ mounted on a dielectric substrate of thickness $h$ and dielectric constant $\epsilon$, all on a ground plane. What differences occur here compared to part (a) if $b\gg h$? If $b\ll h$?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Transverse electric and magnetic waves are propagated along a hollow, right circular cylinder with inner radius $R$ and conductivity $\sigma$.
+\begin{enumerate}
+	\item[(a)] Find the cutoff frequencies of the various TE and TM modes. Determine numerically the lowest cutoff frequency (the dominant mode) in terms of the tube radius and the ratio of cutoff frequencies of the next four higher modes to that of the dominant mode. For this part assume that the conductivity of the cylinder is infinite.
+	\item[(b)] Calculate the attenuation constant of the waveguide as a function of frequency for the lowest two distinct modes and plot them as a function of frequency.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A waveguide is constructed so that the cross section of the guide forms a right triangle with sides of length $a,a,\sqrt{2}a$, as shown. The medium inside has $\mu_r=\epsilon_r=1$.
+\begin{enumerate}
+	\item[(a)] Assuming infinite conductivity for the walls, determine the possible modes of propagation and their cutoff frequencies.
+	\begin{center}
+		\includegraphics[width=4cm]{images/5.jpeg}
+	\end{center}
+	\item[(b)] For the lowest modes of each type calculate the attenuation constant, assuming that the walls have large, but finite, conductivity. Compare the result with that for a square guide of side $a$ made from the same material.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A resonant cavity of copper consists of a hollow, right circular cylinder of inner radius $R$ and length $L$, with flat end faces.
+\begin{enumerate}
+	\item[(a)] Determine the resonant frequencies of the cavity for all types of waves. With $(1/\sqrt{\mu\epsilon}R)$ as a unit of frequency, plot the lowest four resonant frequencies of each type as a function of $R/L$ for $0<R/L<2$. Does the same mode have the lowest frequency for all $R/L$?
+	\item[(b)] If $R=2$ cm, $L=3$ cm, and the cavity is made of pure copper, what is the numerical value of $Q$ for the lowest resonant mode?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A resonant cavity consists of the empty space between two perfectly conducting, concentric spherical shells, the smaller having an outer radius $a$ and the larger an inner radius $b$. As shown in Section 8.9, the azimuthal magnetic field has a radial dependence given by spherical Bessel functions $j_l(kr)$ and $n_l(kr)$, where $k=\omega/c$.
+\begin{enumerate}
+	\item[(a)] Write down the transcendental equation for the characteristic frequencies of the cavity for arbitrary $l$.
+	\item[(b)] For $l=1$ use the explicit forms of the spherical Bessel functions to show that the characteristic frequencies are given by
+	\[
+	\frac{\tan kh}{kh} = \frac{\displaystyle \left( k^2 + \frac{1}{ab} \right)}{\displaystyle k^2 + ab\left( k^2 - \frac{1}{a^2} \right)\left( k^2 - \frac{1}{b^2} \right)}
+	\]
+	where $h=b-a$.
+	\item[(c)] For $h/a\ll1$, verify that the result of part (b) yields the frequency found in Section 8.9, and find the first order correction in $h/a$. [The result of part (b) seems to have been derived first by J.J. Thomson and published in his book \textit{Recent Researches in Electricity and Magnetism}, Oxford Clarendon Press, 1893, pp. 373 ff.]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+For the Schumann resonances of Section 8.9 calculate the $Q$ values on the assumption that the earth has a conductivity $\sigma_e$ and the ionosphere has a conductivity $\sigma_i$, with corresponding skin depths $\delta_e$ and $\delta_i$.
+\begin{enumerate}
+	\item[(a)] Show that to lowest order in $h/a$ the $Q$ value is given by $Q=Nh/(\delta_e+\delta_i)$ and determine the numerical factor $N$ for all $l$.
+	\item[(b)] For the lowest Schumann resonance evaluate the $Q$ value assuming $\sigma_e=0.1 \, (\Omega\text{m})^{-1}$, $\sigma_i=10^{-5} \, (\Omega\text{m})^{-1}$, $h=10^2$ km.
+	\item[(c)] Discuss the validity of the approximations used in part (a) for the range of parameters used in part (b).
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A hollow volume $V$ containing a uniform isotropic linear medium $(\epsilon,\mu)$ is bounded by a perfectly conducting closed surface $S$ (which may have more than one disconnected part). A harmonic electric field inside the cavity satisfies the vector Helmholtz equation,
+\[
+\nabla\times(\nabla\times\vb{E}) = k^2\vb{E} \quad \text{with} \ k^2 = \omega^2\mu\epsilon
+\]
+The boundary condition is $\vb{n}\times\vb{E}=0$ (and $\vb{n}\cdot\vb{B}=0$) on $S$.
+\begin{enumerate}
+	\item[(a)] Show that
+	\[
+	k^2 = \frac{\displaystyle \int_V \vb{E}^*\cdot[\nabla\times(\nabla\times\vb{E})] \, d^3x}{\displaystyle \int_V \vb{E}^*\cdot\vb{E} \, d^3x}
+	\]
+	is a variational principle for the eigenvalue $k^2$ in the sense that a change of $\vb{E}\to\vb{E}+\delta\vb{E}$, where  both $\vb{E}$ and $\delta\vb{E}$ satisfy the boundary conditions on $S$, leads to only second-order changes in $k^2$.
+	\item[(b)] Apply the variational principle to the TM$_{010}$ mode of a right cylindrical cavity of radius $R$ and length $d$, using the trial longitudinal electric field $E_z=E_0\cos(\pi\rho/2R)$ [no variational paramters]. Show that the estimate of the eigenvalue is
+	\[
+	kR = \frac{\pi}{2}\sqrt{\frac{\pi^2+4}{\pi^2-4}}
+	\]
+	Compare numerically with the known eigenvalue, the root $x_{01}$ of $J_0(x)$.
+	\item[(c)] Repeat the calculation of part (b) with $E_z=E_0[1+\alpha(\rho/R)^2-(1+\alpha)(\rho/R)^4]$, where $\alpha$ is a variational parameter. Show that for this trial function the best estimate is
+	\[
+	kR = \left[ 80 \cdot \left( \frac{17-2\sqrt{34}}{68+\sqrt{34}} \right) \right]^{1/2}
+	\]
+	How much better is this truly variational calculation than part (b)?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Use the variational principle of Problem 8.9 in terms of the electric field $\vb{E}$ to find an estimate of the eigenvalue for $k^2$ for the TE$_{111}$ mode in a right circular cylinder cavity of radius $R$ and length $d$ with perfectly conducting walls. Use as a trial function $B_z=B_0(\rho/R)(1-\rho/2R)\cos\phi\sin(\pi z/d)$. [This function satisfies the boundary conditions of $B_z=0$ at $z=0$ and $z=d$ and $\partial B_z/\partial\rho=0x$ at $\rho=R$.]
+\begin{enumerate}
+	\item[(a)] First show that variational principle can be reexpressed as
+	\[
+	k^2 = \frac{\displaystyle \int_V (\nabla\times\vb{E}^*)\cdot(\nabla\times\vb{E}) \, d^3x}{\displaystyle \int_V \vb{E}^*\cdot\vb{E} \, d^3x}
+	\]
+	\item[(b)] Show that the (transverse) components of the (trial) electric field are
+	\[
+	E_\rho = E_0(1-\rho/2R)\sin\phi\sin(\pi z/d); \quad E_\phi = E_0(1-\rho/2R)\cos\phi\sin(\pi z/d)
+	\]
+	\item[(c)]
+	Calculate the curl of $\vb{E}$ and show that the approximation for $k^2$ is
+	\[
+	k^2 = \frac{18}{5R^2} + \frac{\pi^2}{d^2}
+	\]
+	Compare with the exact result. For small enough $d/R$, this mode has a larger eigenvalue than the TM$_{00}$ mode. Why should the present variational estimate be at all reliable?
+	\item[(d)] The original variational expression in Problem 8.9 has an equivalent integrand in the numerator, $\vb{E}^*\cdot[\nabla(\nabla\cdot\vb{E})-\nabla^2\vb{E}]$. Discuss the relative merits of this integrand compared with the square of the curl of $\vb{E}$ in part (a) for the present problem.
+\end{enumerate} 
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Apply the variational method of Problem 8.9 to estimate the resonant frequency of the lowest TM mode in a "breadbox" cavity with perfectly conducting walls, of length $d$ in the $z$ direction, radius $R$ for the curved quarter-circle "front" of the breadbox, and the "bottom" and "back" of the box defined by the plane segments $(y=0,0<x<R)$ and $(x=0,0<y<R)$, respectively. Use the trial function,
+\[
+E_z = E_0(\rho/R)^\nu(1-\rho/R)\sin2\phi
+\]
+for the only component of the electric field present. This function gives vanishing tangential component of $\vb{E}$ on the boundary surfaces; the index $\nu$ is a variational parameter. Show that
+\[
+k^2R^2 = \frac{(\nu+2)(2\nu+3)(\nu^2+\nu+4)}{\nu(2\nu+1)}
+\]
+Minimize with respect to $\nu$ to find the best estimate of $kR$ from the given trial function. Compare with the exact answer, $kR=5.13562$, the first root of $J_2(x)$.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A waveguide with lossless dielectric inside and perfectly conducting walls has a cross-sectional contour $C$ that departs slightly from a comparison contour $C_0$ whose fields are known. The difference in boundaries is described by $\delta(x,y)$, the length measured from $C_0$ to $C$ along the normal to $C_0$ at the boundary point $(x,y)$. The derivative $d\delta/ds$ along the boundary is higher order in small quantities.
+\begin{enumerate}
+	\item[(a)] If the eigenvalue parameters and solutions for $C$ and $C_0$ are $(\gamma^2,\psi)$ and $(\gamma_0^2,\psi_0)$, respectively, without degeneracy, show that to first order in $\delta$
+	\[
+	\gamma^2 - \gamma_0^2 = -\frac{\displaystyle \oint_{C_0} \delta(x,y)\left[ \left| \frac{\partial\psi}{\partial n} \right|^2 - \psi_0^*\frac{\partial^2\psi_0}{\partial n^2} \right] \, dl}{\displaystyle \int_{S_0} |\psi_0|^2 \, dx \, dy}
+	\]
+	where only the first (second) term in the numerator occurs for TM (TE) modes. [\textit{Hint:} Follow the same general approach as used in Section 8.6 for the effects of finite conductivity.]
+	\item[(d)] Determine the perturbed value of $\gamma^2$ for the lowest TE and TM modes (TE$_{1,0}$ and TM$_{1,1}$) in a rectangular guide of the change in shape is as shown in the accompanying sketch.
+	\begin{center}
+		\includegraphics[width=5cm]{images/12.jpeg}
+	\end{center}
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+To treat perturbations if there is a degeneracy of modes in guides or cavities under ideal conditions, one must use degenerate-state perturbation theory. Consider the two-dimensional (waveguide) situation in which there is an $N$-fold degeneracy in the ideal circumstances (of perfect conductivity or chose shape of cross section), with no other nearby modes. There are $N$ linearly independent solutions $\psi_0^{(i)}$, chosen to be orthogonal, to the transverse wave equation, $(\nabla_t^2+\gamma_0^2)\psi_0^{(0)}=0$, $i=1,2,\dots,N$. in response to the perturbation, the degeneracy is in general lifted. There is a set of perturbed eigenvalues, $\gamma_k^2$, with associated eigenmodes, $\psi_k$, which can be expanded (in lowest order) in terms of the $N$ unperturbed eigenmodes: $\psi_k=\sum_ia_i\psi_0^{(i)}$.
+\begin{enumerate}
+	\item[(a)] Show that the generalization of (8.68) for finite conductivity (and the corresponding expression in Problem 8.12 on distortion of the shape of a waveguide) is the set of algebraic equations,
+	\[
+	\sum_{i=1}^N [(\gamma^2 - \gamma_0^2)N_j\delta_{ji} + \Delta_{ji}]a_i = 0 \qquad (j=1,2,\dots,N)
+	\]
+	where
+	\[
+	N_j = \int_A |\psi_0^{(j)} \, da \quad \text{and} \quad \Delta_{ji} = f\oint_C \frac{\partial\psi_0^{(j)*}}{\partial n}\frac{\partial\psi_0^{(i)}}{\partial n} \, dl
+	\]
+	for finite conductivity, and
+	\[
+	\Delta_{ji} = \oint_C \delta(x,y)\left[ \frac{\partial\psi_0^{(j)*}}{\partial n}\frac{\partial\psi_0^{(i)}}{\partial n} - \psi_0^{(j)*}\frac{\partial^2\psi_0^{(i)}}{\partial n^2} \right] \, dl
+	\]
+	for distortion of the boundary shape.
+	\item[(b)] The lowest mode in a circular guide of radius $R$ is the twofold degenerate TE$_{11}$ mode, with fields given by
+	\[
+	\psi^{(\pm)} = B_z = B_0J_1(\gamma_0\rho)\exp(\pm i\phi)\exp(ikz-i\omega t)
+	\]
+	The eigenvalue parameter is $\gamma_0=1.841/R$, corresponding to the first root of $dJ_1(x)/dx$. Suppose that the circular waveguide is distorted along its length into an elliptical shape with semimajor and semiminor axes, $a=R+\Delta R$, $b=R-\Delta R$, respectively. To first order in $\Delta R/R$, $\gamma_1^2=\gamma_0^2(1+\lambda\Delta R/R)$ and $\gamma_2^2=\gamma_0^2(1-\lambda\Delta R/R)$. Determine the numerical value of $\lambda$ and find the eigenmodes as linear combinations of $\psi^{(\pm)}$. Explain physically why the eigenmodes turn out as they do.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider an optical fiber with a graded index of refraction for rays confined to the $xz$-plane, $n(x)=n(0)\sech(\alpha x)$. The fiber has large enough transverse dimensions $(x)$ to contain all rays of interest, which are evidently symmetric about $x=0$. The invariant $\bar{n}=n(x_{\text{max}})=n(0)\cos\theta(0)$.
+\begin{enumerate}
+	\item[(a)] Solve the eikonal equations for the transverse coordinate $x(z)$ of the ray and show that
+	\[
+	\alpha x = \sinh^{-1}[\sinh(\alpha x_{\text{max}})\sin(\alpha z)]
+	\]
+	where the origin in $z$ is chosen when the ray has $x=0$. Sketch rays over one half-period for "launch angles" $\theta(0)=\pi/6$, $\pi/4$, and $\pi/3$.
+	\item[(b)] Find the half-period $Z$ of the ray. Does it depend on $\bar{n}$?
+	\item[(c)] Show that the optical path length for a half period, $L_{\text{opt}}=\int n(x) \, ds$ is $L_{\text{opt}}=n(0)Z$. Comment on the effectiveness of this particular grading of the index.
+	
+	\textit{Hint:} In the computation of $L_{\text{opt}}$, a useful change of variables is $\sinh(\alpha x)=\sinh(\alpha x_{\text{max}})\sin t$. The resulting integral can be done by contour integration:
+	\[
+	\int_0^{2\pi} \frac{d\theta}{1 + a^2\sin^2\theta} = \frac{\pi}{2\sqrt{1 + a^2}}
+	\]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Discuss the TE and TM modes in the dielectric slab waveguide of Section 8.11.A as a boundary-value problem.
+\begin{enumerate}
+	\item[(a)] Show that (8.123) emerges as the determining relation for both even and odd modes (in $x$) and that even or odd $p$ goes with the evenness or oddness of the mode, defined by the symmetry in $x$ of the transverse fields.
+	\item[(b)] Show that the eigenvalues of $\xi$ for the TE modes are given approximately by
+	\[
+	\xi \approx \frac{(p+1)\pi}{2(V+1)}\left[ 1 - \frac{(p+1)^2\pi^2}{24(V+1)^3} \right]
+	\]
+	the lowest order result is accurate for $V\gg1$ and small $p$. Check the accuracy of the full expression against solution of (8.123) by Newton's method for $V=1,2,3$.
+	\item[(c)] Calculate the power flow in the $z$ direction (per unit length in the $y$ direction) within the core $(|x|<a)$ and in the cladding $(|x|>a)$ for the even TE modes and show that the fractions are
+	\[
+	F_{\text{core}} = \frac{1}{S}\left[ 1 + \frac{\sin(2V\xi)}{2V\xi} \right] \quad \text{and} \quad F_{\text{clad}} = \frac{1}{S}\left[ \frac{\cos^2(V\xi)}{V\sqrt{1-\xi^2}} \right]
+	\]
+	where
+	\[
+	S = \left[ 1 + \frac{\sin(2V\xi)}{2V\xi} \right] + \left[ \frac{\cos^2(V\xi)}{V\sqrt{1-\xi^2}} \right]
+	\]
+	where $\xi$ is the root of (8.123) for the $p$th mode. Find the corresponding expressions for the odd TE modes.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The longitudinal phase velocity in the dielectric slab waveguide of the preceding problem is $v_p=\omega/k_z=c/(n_1\cos\theta_p)$. Intermodal dispersion occurs because the dielectric media have dispersion and also because the group velocity differs intrinsically for different modes.
+\begin{enumerate}
+	\item[(a)] Making the approximation that the dielectrics' dispersion can be neglected, show that the group velocity $v_g=d\omega/dk_z$ for the TE$_p$ mode is
+	\[
+	v_g = \frac{c\cos\theta_p}{n_1}\left[ \frac{1 + \beta_pa}{\cos^2\theta_p + \beta_pa} \right]
+	\]
+	where $\theta_p$ in the eigenangle of the $p$th mode $(\cos\theta_p=\sqrt{1-2\Delta\xi_p^2})$ and the $\beta_p$ is given by (8.124). Interpret the departure from $v_pv_g=c^2/n_1^2$ (as in metallic waveguides; $\beta_p\to\infty$) in terms of the Goos-Hänchen effect and ray-like propagation at the simple phase speed $c/n_1$ [\textit{Hint:} Write the eigenvalue relation (8.121) in terms of the independent variable $\omega$ and the dependent variable $k_z$ and differentiate with respect to $\omega$.]
+	\item[(b)] Write a program to valuate $v_g$ versus $V/V_t$, where $V_t=p\pi/2$ is the threshold frequency variable for the $p$th mode. Make a plot of $v_g/c$ for $n_1=1.5,n_2=1.0$ for $p=0,1,2,\dots,6$ as a function of $V/V_t(p=1)$ on the range $(0,10)$.
+	\item[(c)] Relate the results of part (b) to the optical path length difference for the step-index fiber shown in Fig. 8.12b. Can you generate a plot from the results for $v_g(p)$ at fixed $V$ for $n_1=1.01,n_2=1.0$ to compare with the "classical" ray result?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the propagating modes in a cylindrical optical fiber waveguide of radius $a$ with a step index of refraction, $n_1$ in the core $(\rho<a)$ and $n_2<n_1$ in the cladding $(\rho>a)$. Assume that the fields vary as $e^{im\phi+ik_zz-i\omega t}$. For bound modes, the fields in the core (cladding) are proportional to ordinary (modified) Bessel functions $J_\nu$ $(K_\nu)$ with appropriate values of $\nu$ and argument, as in (8.128).
+\begin{enumerate}
+	\item[(a)] Show that for $m\neq0$ the eigenvalue relation for the transverse parameter $\gamma_{mn}$ (and $\beta_{mn}$) is
+	\[
+	\left( \frac{n_1^2}{\gamma}\frac{J_m'}{J_m} + \frac{n_2^2}{\beta}\frac{K_m'}{K_m} \right)\left( \frac{1}{\gamma}\frac{J_m'}{J_m} + \frac{1}{\beta}\frac{K_m'}{K_m} \right) = \frac{m^2}{a^2}\left( \frac{n_1^2}{\gamma^2} + \frac{n_2^2}{\beta^2} \right)\left( \frac{1}{\gamma^2} + \frac{1}{\beta^2} \right)
+	\]
+	where $\gamma^2=n_1^2\omega^2/c^2-k_z^2$ and $\beta^2=k_z^2-n_2^2\omega^2/c^2$, while primes indicate derivatives with respect to the argument, and the argument of $J_m$ $(K_m)$ is $\gamma a$ $(\beta a)$. The first subscript on $\gamma$ is the azimuthal index $m$; the second designates the $n$th root of the eigenvalue equation for fixed $m$.
+	\item[(b)] Determine the eigenvalue equation for the $m=0$ modes (TE and TM) and show that the lowest "cutoff" frequency corresponds to $V=2.405$, the first root of $J_0(x)$, where "cutoff" is the frequency below which the guide radiates rather than confines.
+	\item[(c)] Show that the lowest HE mode (HE$_{11}$) has no cutoff frequency and that for $V\ll1$ the decay parameter $\beta a\approx Ae^{-B/V^2}$. Find $A$ and $B$ in terms of $n_1$ and $n_2$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] From the use of Green's theorem in two dimensions show that the TM and TE modes in a waveguide defined by the boundary-value problems (8.34) and (8.36) are orthogonal in the sense that
+	\[
+	\int_A E_{z\lambda}E_{z\mu} \, da = 0 \quad \text{for} \ \lambda\neq\mu
+	\]
+	for TM modes, and a corresponding relation for $H_z$ for TE modes.
+	\item[(b)] Prove that the relations (8.131)-(8.134) form a consistent set of normalization conditions for the fields, including the circumstances when $\lambda$ is a TM mode and $\mu$ is a TE mode.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The figure shows a cross-sectional view of an infinitely long rectangular waveguide with the center conductor of a coaxial line extending vertically a distance $h$ into its interior at $z=0$. The current along the probe oscillates sinusoidally in time with frequency $\omega$, and its variation in space can be approximated as $I(y)=I_0\sin[(\omega/c)(h-y)]$. The thickness of the probe can be neglected. The frequency is such that only the TE$_{10}$ mode can propagate in the guide.
+\begin{center}
+	\includegraphics[width=5cm]{images/19.jpeg}
+\end{center}
+\begin{enumerate}
+	\item[(a)] Calculate the amplitudes for excitation of both TE and TM modes for all $(m,n)$ and show how the amplitudes depend on $m$ and $n$ for $m,n\gg1$ for a fixed frequency $\omega$.
+	\item[(b)] For the propagating mode show that the power radiated in the positive $z$ direction is
+	\[
+	P = \frac{\mu c^2I_0^2}{\omega kab}\sin^2\left( \frac{\pi X}{a} \right)\sin^4\left( \frac{\omega h}{2c} \right)
+	\]
+	with an equal amount in the opposite direction. Here $k$ is the wave number for the TE$_{10}$ mode.
+	\item[(c)] Discuss the modifications that occur if the guide, instead of running off to infinity in both directions, is terminated with a perfectly conducting surface at $z=L$. What values of $L$ will maximize the power flow for a fixed current $I_0$? What is the radiation resistance of the probe (defined as the ratio of power flow to one-half the square of the current at the base of the probe) at maximum?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An infinitely long rectangular waveguide has a coaxial line terminating in the short side of the guide with the thin central conductor forming a semicircular loop of radius $R$ whose center is a height $h$ above the floor of the guide, as shown in the accompanying cross-sectional view. The half-loop is in the plane $z=0$ and its radius $R$ is sufficiently small that the current can be taken as having a constant value $I_0$ everywhere on the loop.
+\begin{center}
+	\includegraphics[width=6cm]{images/20.jpeg}
+\end{center}
+\begin{enumerate}
+	\item[(a)] Prove that to the extent that the current is constant around the half-loop, the TM modes are not excited. Give a physical explanation of this lack of excitation.
+	\item[(b)] Determine the amplitude for the lowest TE mode in the guide and show that its value is independent of the height $h$.
+	\item[(c)] Show that the power radiated in either direction in the lowest TE mode is
+	\[
+	P = \frac{I_0^2}{16}Z\frac{a}{b}\left( \frac{\pi R}{a} \right)^4
+	\]
+	where $Z$ is the wave impedance of the TE$_{10}$ mode. Here assume $R\ll a,b$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A hollow metallic waveguide with a distortion in the form of a localized bend or increase in cross section can support nonpropagating ("bound state") configurations of fields in the vicinity of the distortion. Consider a rectangular guide that has its distortion confined to a plane, as shown in the figure, and TE$_{10}$ as its lowest propagating mode, with perpendicular electric field $E_\perp=\psi$. On either side of $E_0\sin(\pi y/a)\exp(\pm ikz)$, where $k^2=(\omega/c)^2-(\pi/a)^2$. The distortion is described by a curvature $\kappa(s)=1/R(s)$ and width $w(s)$. Locally the element of area in the plane is $dA=h(s,t) \, ds \, dt$, where $s$ is the length along the guide wall and $t$ is the transverse coordinate, as shown in the figure, and $h(s,t)=1-\kappa(s)t$. In terms of $s$ and $t$ the Laplacian is
+\[
+\nabla^2\psi = \frac{1}{h}\frac{\partial}{\partial t}\left( h\frac{\partial\psi}{\partial t} \right) + \frac{1}{h}\frac{\partial}{\partial s}\left( \frac{1}{h}\frac{\partial\psi}{\partial s} \right)
+\]
+If the distortions are very small and change slowly in $s$ on the scale of the width $a$, an ansatz for the solution is
+\[
+\psi(s,t) = \frac{u(s)}{\sqrt{h(s,t)}}\cdot\sin\left[ \frac{\pi t}{w(s)} \right]
+\]
+[The factor in the denominator is equivalent to the factor $\rho^{-1/2}$ familiar from Bessel functions that converts the radial part of the Laplacian in polar coordinates to a simple second partial derivative (plus an additional term without derivatives).]
+\begin{enumerate}
+	\item[(a)] Show that substitution of the ansatz into the two-dimensional wave equation $(\nabla^2+\omega^2/c^2)\psi=0$, leads to the equation for $u(s)$.
+	\[
+	\frac{d^2u}{ds^2} + [k^2 - v(s)]u = 0 \quad \text{with} \quad v(s)=\pi^2\left( \frac{1}{w^2(s)} - \frac{1}{a^2} \right) - \frac{1}{4}\kappa^2(s)
+	\]
+	if small terms are neglected. Interpret $v(s)$ in analogy with the Schrödinger equation in one dimension.
+	\item[(b)] If the distortion is in the form of a bend through an angle $\theta$ with constant radius of curvature $R\gg a$, show that for $\theta a/R\ll1$ there is a "bound state" at frequency $\omega_0$ where
+	\[
+	\omega_0^2 \approx \left( \frac{\pi c}{a} \right)^2\left[ 1 - \left( \frac{\theta a}{8\pi R} \right)^2 \right]
+	\]
+\end{enumerate}
+References: J. Goldstone and R. L. Jaffe, \textit{Phys. Rev. B} \textbf{45}, 14100 (1992); J. P. Carini, J. T. Londergan, K. Mullen, and D. P. Murdock, \textit{Phys. Rev. B} \textbf{48}, 4503 (1993).
+\begin{center}
+	\includegraphics[width=9cm]{images/21.jpeg}
+\end{center}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\end{document}

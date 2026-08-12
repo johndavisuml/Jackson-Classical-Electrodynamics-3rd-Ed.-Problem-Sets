@@ -1,0 +1,410 @@
+% ============================================================
+%  J. D. Jackson – Classical Electrodynamics (3rd Ed.)
+%  Chapter 1: Introduction to Electrostatics – Problem Set
+% ============================================================
+
+\documentclass[12pt]{article}
+
+% — Packages —
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{physics}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{mdframed}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.15}
+
+% — Page style —
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Introduction to Electrostatics}
+\lhead{Jackson}
+\cfoot{\thepage}
+
+% — Colors —
+\definecolor{probcolor}{RGB}{0, 70, 127}
+
+% — Problem environment —
+\newcounter{problem}
+\newenvironment{problem}[1][]{%
+\refstepcounter{problem}%
+\begin{mdframed}[linecolor=probcolor, linewidth=0.8pt,
+innerleftmargin=8pt, innerrightmargin=8pt,
+innertopmargin=6pt, innerbottommargin=6pt]%
+\noindent\textbf{\color{probcolor}Problem \theproblem\ifx&#1&\else\ \ (#1)\fi}\quad
+}{%
+\end{mdframed}%
+\vspace{6pt}
+}
+
+% — Solution environment —
+\newenvironment{solution}{%
+\par\noindent\textbf{Solution.}\quad
+}{%
+\hfill$\blacksquare$\par\vspace{12pt}
+}
+
+% — Section formatting —
+\titleformat{\section}{\large\bfseries\color{probcolor}}{}{0em}{}[\titlerule]
+
+% ============================================================
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Introduction to Electrostatics}}\par
+\vspace{6pt}
+{\large J. D. Jackson, \textit{Classical Electrodynamics} (3rd Ed.)}\par
+\vspace{4pt}
+{\normalsize Problem Set: Chapter 1}\par
+\vspace{2pt}
+{\small Started: \today}\par
+\end{center}
+
+\vspace{8pt}
+\hrule
+\vspace{16pt}
+
+% ============================================================
+
+\begin{problem}
+% Problem statement here
+Use Gauss's theorem [and (1.21) if necessary] to prove the following:
+\begin{enumerate}
+	\item[(a)] Any excess charge placed on a conductor must lie entirely on its surface. (A conductor by definition contains charges capable of moving freely under the action of applied electric fields.)
+	\item[(b)] A closed, hollow conductor shields its interior from fields due to charges outside, but does not shield its exterior from the fields due to charges placed inside it.
+	\item[(c)] The electric field at the surface of a conductor is normal to the surface and has a magnitude $\sigma/\epsilon_0$, where $\sigma$ is the charge density per unit area on the surface.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The Dirac delta function in three dimensions can be taken as the improper limit as $a\to 0$ of the Gaussian function
+\[
+D(\alpha;x,y,z) = (2\pi)^{-3/2}\alpha^{-3}\exp\left[ -\frac{1}{2\alpha^2}(x^2 + y^2 + z^2) \right]
+\]
+Consider a general orthogonal coordinate system specified by the surface $u=$ constant, $w=$ constant, with length elements $dU/U$, $dv/V$, $dw/W$ in the three perpendicular directions. Show that
+\[
+\delta(\vb{x} - \vb{x}') = \delta(u-u')\delta(v-v')\delta(w-w') ] \cdot UVW
+\]
+by considering the limit of the Gaussian above. Note that as $\alpha\to 0$ only the infinitesimal length element need be used for the distance between the points in the exponent.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Using Dirac delta functions in the appropriate coordinates, express the following charge distributions as three-dimensional charge densities $\rho(\vb{x})$.
+\begin{enumerate}
+	\item[(a)] In spherical coordinates, a charge $Q$ uniformly distributed over a spherical shell of radius $R$.
+	\item[(b)] In cylindrical coordinates, a charge $\lambda$ per unit length uniformly distributed over a cylindrical surface of radius $b$.
+	\item[(c)] In cylindrical coordinates, a charge $Q$ spread uniformly over a flat circular disc of negligible thickness and radius $R$.
+	\item[(d)] The same as part (c), but using spherical coordinates.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Each of three charged spheres of radius $a$, one conducting, one having a uniform charge density with its volume, and one having a spherically symmetric charge density that varies radially as $r^n \ (n>-3)$, has total charge $Q$. Use Gauss's theorem to obtain the electric fields both inside and outside each sphere. Sketch the behavior of the fields as a function of radius for the first two spheres, and for the third wit $n=-2,+2$.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The time-averaged potential of a neutral hydrogen atom is given by
+\[
+\Phi = \frac{q}{4\pi\epsilon_0}\frac{e^{-\alpha r}}{r}\left( 1 + \frac{\alpha r}{2} \right)
+\]
+where $q$ is the magnitude of the electronic charge, and $\alpha^{-1} = a_0/2$, $a_0$ being the Bohr radius. Find the distribution of charge (both continuous and discrete) that will give this potential and interpret your result physically.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A simple capacitor is a device formed by two insulating conductors adjacent to each other. If equal and opposite charges are placed on the conductors, there will be a certain difference of potential between them. The ratio of the magnitude of the charge on one conductor to the magnitude of the potential difference is called the capacitance (in SI units it is measured in farads). Using Gauss's law, calculate the capacitance of 
+\begin{enumerate}
+	\item[(a)] two large, flat, conducting sheets of area $A$, separated by a small distance $d$;
+	\item[(b)] two concentric conducting spheres with radii $a,b$ $(b>a)$;
+	\item[(c)] two concentric conducting cylinders of length $L$, large compared to their radii $a,b$ $(b>a)$.
+	\item[(d)] What is the inner diameter of the outer conductor in an air-filled coaxial cable whose center conductor is a cylindrical wire of diameter 1 mm and whose capacitance is $3\times 10^{-11}$ F/m? $3\times 10^{-12}$ F/m?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Two long, cylindrical conductors of radii $a_1$ and $a_2$ are parallel and separated by a distance $d$, which is large compared with either radius. Show that the capacitance per unit length is given approximately by
+\[
+C \simeq \pi\epsilon_0\left( \ln \frac{d}{a} \right)^{-1}
+\]
+where $a$ is the geometrical mean of the two radii.
+
+Approximately what gauge wire (state diameter in millimeters) would be necessary to make a two-wire transmission line with a capacitance of $1.2\times 10^{-11}$ F/m if the separation of the wires was 0.5 cm? 1.5 cm? 5.0 cm?
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] For the three capacitor geometries in Problem 1.6 calculate the total electrostatic energy and express it alternatively in terms of the equal and opposite charges $Q$ and $-Q$ placed on the conductors \textit{and} the potential difference between them.
+	\item[(b)] Sketch the energy density of the electrostatic field in each case as a function of the appropriate linear coordinate.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Calculate the attractive force between conductors in the parallel plate capacitor (Problem 1.6a) and the parallel cylinder capacitor (Problem 1.7) for 
+\begin{enumerate}
+	\item[(a)] fixed charges on each conductor;
+	\item[(b)] fixed potential difference between conductors.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Prove the \textit{mean value theorem}: For charge-free space the value of electrostatic potential at any point is equal to the average of the potential over the surface of \textit{any} sphere centered on that point.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Use Gauss's theorem to prove that at the surface of a curved charged conductor, the normal derivative of the electric field is given by
+\[
+\frac{1}{E}\frac{\partial E}{\partial n} = -\left( \frac{1}{R_1} + \frac{1}{R_2} \right)
+\]
+where $R_1$ and $R_2$ are the principle radii of curvature of the surface.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Prove \textit{Green's reciprocation theorem}: If $\Phi$ is the potential due to a volume-charge density $\rho$ within a volume $V$ and a surface-charge density $\sigma$ on the conducting surface $S$ bounding the volume $V$, while $\Phi'$ is the potential due to another charge distribution $\rho'$ and $\sigma'$, then
+\[
+\int_V \rho\Phi' \, d^3x + \int_S \sigma\Phi' \, da = \int_V \rho'\Phi \, d^3x + \int_S \sigma'\Phi \, da
+\]
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The infinite grounded parallel conducting planes are separated by a distance $d$. A point charge $q$ is placed between the planes. Use the reciprocation theorem of Green to prove that the total induced charge on one of the planes is equal to $(-q)$ times the fractional perpendicular distance of the point charge from the other plane.
+
+(\textit{Hint:} As your comparison electrostatic problem with the same surfaces choose one whose charge densities and potential are known and simple.)
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the electrostatic Green functions of section 1.10 for Dirichlet and Neumann boundary conditions on the surface $S$ bounding the volume $V$. Apply Green's theorem (1.35) with integration variable $\vb{y}$ and $\phi = G(\vb{x},\vb{y})$, $\psi = G(\vb{x}',\vb{y})$, with $\nabla^2_y G(\vb{z},\vb{y}) = -4\pi\delta(\vb{y} - \vb{z})$. Find an expression for the difference $[G(\vb{x}',\vb{x}) - G(\vb{x},\vb{x}')]$ in terms of an integral over the boundary surface $S$.
+\begin{enumerate}
+	\item[(a)] For Dirichlet boundary conditions on the potential and the associated boundary condition on the Green function, show that $G_D(\vb{x},\vb{x}')$ must be symmetric in $\vb{x}$ and $\vb{x}'$.
+	\item[(b)] For Neumann boundary conditions, use the boundary condition (1.45) for $G_N(\vb{x},\vb{x}')$ to show that $G_N(\vb{x},\vb{x}')$ is not symmetric in general, but that $G_N(\vb{x},\vb{x}') - F(\vb{x})$ is symmetric in $\vb{x}$ and $\vb{x}'$, where
+	\[
+	F(\vb{x}) = \frac{1}{S} \oint_S G_N(\vb{x},\vb{y}) \, da_y
+	\]
+	\item[(c)] Show that the addition of $F(\vb{x})$ to the Green function does not affect the potential $\Phi(\vb{x})$. See problem 3.26 for an example of the Neumann Green function.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Prove \textit{Thomson's theorem}: If a number of surfaces are fixed in position and a given total charge is placed on each surfaces, then the electrostatic energy in the region bounded by the surfaces is an absolute minimum when the charges are placed so that every surface is an equipotential, as happens when they are conductors.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Prove the following theorem: If a number of conducting surfaces are fixed in position with a given total charge on each, the introduction of an uncharged, insulated conductor into the region bounded by the surfaces lowers the electrostatic energy.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A volume $V$ in a vacuum is bounded by a surface $S$ consisting of several separate conducting surfaces $S_i$. One conductor is held at \textit{unit} potential and all the other conductors at zero potential.
+\begin{enumerate}
+	\item[(a)] Show that the capacitance of the one conductor is given by
+	\[
+	C = \epsilon_0 \int_V |\nabla\Phi|^2 \, d^3x
+	\]
+	where $\Phi(\vb{x})$ is the solution for the potential.
+	\item[(b)] Show that the true capacitance $C$ is always less than or equal to the quantity
+	\[
+	C[\Psi] = \epsilon_0 \int_V |\nabla\Psi|^2 \, d^3x
+	\]
+	where $\Psi$ is any trial function satisfying the boundary conditions on the conductors. This is a variational principle for the capacitance that yields an \textit{upper bound}.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the configuration of conductors of Problem 1.17, with all conductors except $S_1$ held at zero potential.
+\begin{enumerate}
+	\item[(a)] Show that the potential $\Phi(\vb{x})$ anywhere in the volume $V$ \textit{and} on any of the surfaces $S_i$ can be written
+	\[
+	\Phi(\vb{x}) = \frac{1}{4\pi\epsilon_0}\oint_{S_1} \sigma_1(\vb{x}')G(\vb{x},\vb{x}') \, da'
+	\]
+	where $\sigma(\vb{x}')$ is the surface charge density on $S_1$ and $G(\vb{x},\vb{x}')$ is the Green function potential for a point charge in the presence of all the surfaces that are held at zero potential (but with $S_1$ absent). Show that the electrostatic energy is
+	\[
+	W = \frac{1}{8\pi\epsilon_0}\oint_{S_1} \, da \oint_{S_1} \, da' \, \sigma_1(\vb{x})G(\vb{x},\vb{x}')\sigma_1(\vb{x}')
+	\]
+	where the integrals are only over the surface $S_1$.
+	\item[(b)] Show that the variational expression
+	\[
+	C^{-1}[\sigma] = \frac{\displaystyle \oint_{S_1} \, da \oint_{S_1} \, da' \, \sigma_1(\vb{x})G(\vb{x},\vb{x}')\sigma_1(\vb{x}')}{4\pi\epsilon_0\left[\displaystyle \oint_{S_1} \sigma(\vb{x}) \, da \right]^2}
+	\]
+	with an arbitrary integrable function $\sigma(\vb{x})$ defined on $S_1$, is stationary for small variations of $\sigma$ away from $\sigma_1$. Use Thomson's theorem to prove that the reciprocal of $C^{-1}[\sigma]$ gives a \textit{lower bound} to the true capacitance of the conductor $S_1$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+For the cylindrical capacitor of problem 1.6c, evaluate the variational upper bound of problem 1.17b with the naïve trial function, $\Psi_1(\rho) = (b-\rho)/(b-a)$. Compare the variational result with the exact result for $b/a = 1.5,2,3$. Explain the trend of your results in terms of the functional form of $\Psi_1$. An improved trial function is treated by \textit{Collin} (pp. 275-277).
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+In estimating the capacitance of a given configuration of conductors, comparison with known capacitances is often helpful. Consider two configurations of $n$ conductors in which the $(n-1)$ conductors held at zero potential are the same, but the one conductor whose capacitance we wish to know is different. In particular, let the conductor in one configuration have a closed surface $S_1$ and in the other configuration have a surface $S_1'$ with $S_1'$ totally inside $S_1$.
+\begin{enumerate}
+	\item[(a)] Use the extremum principle of Section 1.12 and the variational principle of Problem 1.17 to prove that the capacitance $C'$ of the conductor with surface $S_1'$ is less than or equal to the capacitance $C$ of the conductor with surface $S_1$ that encloses $S_1'$.
+	\item[(b)] Set upper and lower limits for the capacitance of a conducting cube of side $a$. Compare your limits and also their average with the numerical value, $C\simeq 0.655(4\pi\epsilon_0 a)$.
+	\item[(c)] By how much do you estimate the capacitance per unit length of the two-wire system of Problem 1.7 will change (larger? smaller?) if \textit{one} of the wires is replaced by a wire of square cross section whose side is equal to its diameter?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A two-dimensional potential problem consists of a unit square area $(0\leq x\leq 1,0\leq y\leq 1)$ bounded by "surfaces" held at zero potential. Over the entire square there is a uniform charge density of unit strength (per unit length in $z$).
+\begin{enumerate}
+	\item[(a)] Apply the variational principle (1.63) for the Poisson equation with the "variational" trial function $\Psi(x,y) = A \cdot x(1-x) \cdot y(1-y)$ to determine the best value of the constant $A$. [I use quotation marks around variational because there are no parameters to vary except the overall scale.]
+	\item[(b)] The exact (albeit series) solution for this problem is [see Problems 2.15 and 2.16]
+	\[
+	4\pi\epsilon_0\Phi(x,y) = \frac{16}{\pi^2}\sum_{m=0}^{\infty} \frac{\sin[(2m+1)\pi x]}{(2m+1)^3}\left\{ 1 - \frac{\cosh[(2m+1)\pi(y-\frac{1}{2})]}{\cosh[(2m+1)\pi/2]} \right\}
+	\]
+	For $y=0.25$ and $y=0.5$, plot and compare the simple variational solution of part (a) with the exact series solution as functions of $x$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Two-dimensional relaxation calculations commonly use sites on a square lattice with spacing $\Delta x = \Delta y = h$, and label the sites by $(i,j)$, where $i,j$ can be approximated by the average of the values at neighboring sites.[Recall the relevant theorem about harmonic functions.] But what average?
+\begin{enumerate}
+	\item[(a)] If $F(x,y)$ is a well-behaved function in the neighborhood of the origin, but not necessarily harmonic, by explicitly Taylor series expansions, show that the "cross" sum
+	\[
+	S_c = F(h,0) + F(0,h) + F(-h,0) + F(0,-h)
+	\]
+	can be expressed as
+	\[
+	S_c = 4F(0,0) + h^2\nabla^2F + \frac{h^4}{12}(F_{xxxx} + F_{yyyy}) + O(h^6)
+	\]
+	\item[(b)] Similarly, show that the "square" sum,
+	\[
+	S_S = F(h,h) + F(-h,h) + F(-h,-h) + F(h,-h)
+	\]
+	can be expressed as
+	\[
+	S_S = 4F(0,0) + 2h^2\nabla^2F - \frac{h^4}{12}(F_{xxxx} + F_{yyyy}) + \frac{h^4}{2}\nabla^2(\nabla^2F) + O(h^6)
+	\]
+	Here $F_{xxxx}$ is the fourth partial derivative of $F$ with respect to $x$, evaluated at $x=0,y=0,$ etc. If $\nabla^2F=0$, the averages $S_c/4$ and $S_S/4$ each give the value of $F(0,0)$, correct to order $h^3$ inclusive. Note that an improvement can be obtained by forming the "improved" average,
+	\[
+	\langle\langle F(0,0) \rangle\rangle = \frac{1}{5}\left[ S_c + \frac{1}{4}S_S \right]
+	\]
+	where
+	\[
+	\langle\langle F(0,0) \rangle\rangle = F(0,0) + \frac{3}{10}h^2\nabla^2F + \frac{h^4}{40}\nabla^2(\nabla^2F) + O(h^6)
+	\]
+	If $\nabla^2F = 0$, then $\tilde{S}$ gives $F(0,0)$ to order $h^5$ inclusive. For Poisson's equation, the charge density and its lowest order Laplacian can be inserted for the same accuracy.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A transmission line consists of a long straight conductor with a hollow square region in its interior, with a square conductor of one-quarter the area of the hollow region centered in the empty space, with edges parallel to the inner sides of the outer conductor. If the conductors are raised to different potentials, the potential and electric field in the space between them exhibit an eightfold symmetry; the basic unit is sketched in the accompanying figure. The efficacy of the relaxation method in determining the properties of the transmission line can be illustrated by a simple calculation.
+\begin{enumerate}
+	\item[(a)] Using only the four interior points indicated in the figure, write down the relaxation equation for each point for the "cross" and the "improved" averaging schemes (defined in problem 1.22) if the inner conductor has $\Phi = 100$ V and the outer has $\Phi = 0$. By performing either the relaxation iteration process or solving the set of algebraic equations for each scheme, find estimates for the potential at each of the four points for the two schemes.
+	\item[(b)] From the results of part (a) make the best estimate (or estimates) you can for the capacitance per unit length of the transmission line.
+	\item[(c)] (Optional) Using your favorite computational tools, repeat the relaxation calculation with half the lattice spacing (21 interior points) and compare.
+\end{enumerate}
+\textbf{Answer:} $\Phi_1 = 48,87$ V, $\Phi_2 = 47.18$ V, $\Phi_3 = 38.34$ V, $\Phi_4 = 19.81$ V, and $C = 10.23 \, \epsilon_0$ F/m [from an accurate numerical calculation].
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider solution of the two-dimensional Poisson equation problem of Problem 1.21, a unit square with zero potential on the boundary and a constant unit charge density in the interior, by the technique of relaxation. Choose $h=0.25$ so that there are nine interior sites. Using symmetry to reduce the number of needed sites to three, at $(0.25,0.25)$, $(0.5,0.25)$, and $(0.5,0.5)$. With so few sites, it is easy to do the iterations with a block of paper and a pocket calculator, but suit yourself.
+\begin{enumerate}
+	\item[(a)] Use the "improved grid" averaging of Problem 1.22 and the simple (Jacobian) iteration scheme, starting with $4\pi\epsilon_0\Phi=1.0$ at all three interior sites. Do at least six iterations, preferably eight to ten.
+	\item[(b)] Repeat the iteration procedure with the same starting values, but using Gauss-Seidel iteration.
+	\item[(c)] Graph the two sets of results of each iteration versus iteration number and compare with the exact values, $4\pi\epsilon_0\Phi(0.25,0.25)=0.5691$, $4\pi\epsilon_0\Phi(0.5,0.25)=0.7205$, $4\pi\epsilon_0\Phi(0.5,0.5)=0.9258$. Comment on rate of convergence and final accuracy.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\end{document}

@@ -1,0 +1,419 @@
+% ============================================================
+%  J. D. Jackson – Classical Electrodynamics (3rd Ed.)
+%  Chapter 10: Scattering and Diffraction – Problem Set
+% ============================================================
+
+\documentclass[12pt]{article}
+
+% — Packages —
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{physics}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{mdframed}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{bm}
+\usepackage{mathrsfs}
+\pgfplotsset{compat=1.15}
+
+% — Page style —
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Scattering and Diffraction}
+\lhead{Jackson}
+\cfoot{\thepage}
+
+% — Colors —
+\definecolor{probcolor}{RGB}{0, 70, 127}
+
+% — Problem environment —
+\newcounter{problem}
+\newenvironment{problem}[1][]{%
+\refstepcounter{problem}%
+\begin{mdframed}[linecolor=probcolor, linewidth=0.8pt,
+innerleftmargin=8pt, innerrightmargin=8pt,
+innertopmargin=6pt, innerbottommargin=6pt]%
+\noindent\textbf{\color{probcolor}Problem \theproblem\ifx&#1&\else\ \ (#1)\fi}\quad
+}{%
+\end{mdframed}%
+\vspace{6pt}
+}
+
+% — Solution environment —
+\newenvironment{solution}{%
+\par\noindent\textbf{Solution.}\quad
+}{%
+\hfill$\blacksquare$\par\vspace{12pt}
+}
+
+% — Section formatting —
+\titleformat{\section}{\large\bfseries\color{probcolor}}{}{0em}{}[\titlerule]
+
+% ============================================================
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Scattering and Diffraction}}\par
+\vspace{6pt}
+{\large J. D. Jackson, \textit{Classical Electrodynamics} (3rd Ed.)}\par
+\vspace{4pt}
+{\normalsize Problem Set: Chapter 10}\par
+\vspace{2pt}
+{\small Started: \today}\par
+\end{center}
+
+\vspace{8pt}
+\hrule
+\vspace{16pt}
+
+% ============================================================
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Show that for arbitrary initial polarization, the scattering cross section of a perfectly conducting sphere of radius $a$, summed over outgoing polarizations, is given in the long-wavelength limit by
+	\[
+	\frac{d\sigma}{d\Omega}(\bm{\epsilon}_0,\vb{n}_0,\vb{n}) = k^4a^6\left[ \frac{5}{4} - | \bm{\epsilon}_0\cdot\vb{n} |^2 - \frac{1}{4}|\vb{n}\cdot( \vb{n}_0\times\bm{\epsilon}_0 ) |^2 - \vb{n}_0\cdot\vb{n} \right]
+	\]
+	where $\vb{n}_0$ and $\vb{n}$ are the directions of the incident and scattered radiations, respectively, while $\bm{\epsilon}_0$ is the(perhaps complex) unit polarization vector of the incident radiation $(\bm{\epsilon}_0^*\cdot\bm{\epsilon}_0=1; \vb{n}_0\cdot\bm{\epsilon}_0=0)$.
+	\item[(b)] If the incident radiation is linearly polarized, show that the cross section is
+	\[
+	\frac{d\sigma}{d\Omega}(\bm{\epsilon}_0,\vb{n}_0,\vb{n}) = k^4a^6\left[ \frac{5}{8}(1 + \cos^2\theta) - \cos\theta - \frac{3}{8}\sin^2\theta\cos2\phi \right]
+	\]
+	where $\vb{n}\cdot\vb{n}_0=\cos\theta$ and the azimuthal angle $\phi$ is measured from the direction of the linear polarization.
+	\item[(c)] What is the ratio of scattered intensities at $\theta=\pi/2,\phi=0$ and $\theta=\pi/2,\phi=\pi/2$? Explain physically in terms of the induced multipoles and their radiation patterns.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Electromagnetic radiation with elliptic polarization, described (in the notation of Section 7.2) by the polarization vector,
+\[
+\bm{\epsilon} = \frac{1}{\sqrt{1 + r^2}}(\bm{\epsilon}_+ + re^{i\alpha}\bm{\epsilon}_-)
+\]
+is scattered by a perfectly conducting sphere of radius $a$. Generalize the amplitude in the scattering cross section (10.71), which applies for $r=0$ or $r=\infty$, and calculate the cross section for scattering in the long-wavelength limit. Show that
+\[
+\frac{d\sigma}{d\Omega} = k^4a^6\left[ \frac{5}{8}(1 + \cos^2\theta) - \cos\theta - \frac{3}{4}\left( \frac{r}{1 + r^2} \right)\sin^2\theta\cos(2\phi - \alpha) \right]
+\]
+Compare with Problem 10.1.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A solid uniform sphere of radius $R$ and conductivity $\sigma$ acts as a scatterer of a plane-wave beam of unpolarized radiation of frequency $\omega$, with $\omega R/c\ll1$. The conductivity is large enough that the skin depth $\delta$ is small compared to $R$.
+\begin{enumerate}
+	\item[(a)] Justify and use a magnetostatic scalar potential to determine the magnetic field around the sphere, assuming the conductivity is infinite. (Remember that $\omega\neq0$.)
+	\item[(b)] Use the technique of Section 8.1 to determine the absorption cross section of the sphere. Show that it varies as $(\omega)^{1/2}$ provided $\sigma$ is independent of the frequency.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An unpolarized wave of frequency $\omega=ck$ is scattered by a \textit{slightly} lossy uniform isotropic dielectric sphere of radius $R$ much smaller than a wavelength. The sphere is characterized by an ordinary real dielectric constant $\bm{\epsilon}_r$ and a real conductivity $\sigma$. The parameters are such that the skin depth $\delta$ is very \textit{large} compared to the radius $R$.
+\begin{enumerate}
+	\item[(a)] Calculate the differential and total \textit{scattering} cross sections.
+	\item[(b)] Show that the absorption cross section is
+	\[
+	\sigma_{\text{abs}}12\pi R^2\frac{(RZ_0\sigma)}{(\epsilon_r + 2)^2 + (Z_0\sigma/k)^2}
+	\]
+	\item[(c)] From part (a) write down the forward scattering amplitude and use the optical theorem to evaluate the total cross section. Compare your answer with the sum of the scattering and absorption cross sections from parts (a) and (b). Comment.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The scattering by the dielectric sphere of Problem 10.4 was treated as purely electric dipole scattering. This is adequate unless it happens that the real dielectric constant $\epsilon/\epsilon_0$ is very large. In these circumstances a magnetic dipole contribution, even though higher order in $kR$, may be important.
+\begin{enumerate}
+	\item[(a)] Show that the changing magnetic flux of the incident wave induces an azimuthal current flow in the sphere and produces a magnetic dipole moment,
+	\[
+	\vb{m} = \frac{i4\pi\sigma Z_0}{k\mu_0}(kR)^2\frac{R^3}{30}\vb{B}_{\text{inc}}
+	\]
+	\item[(b)] Show that application of the optical theorem to the coherent sum of the electric and magnetic dipole contributions leads to a total cross section,
+	\[
+	\sigma_t = 12\pi R^2(RZ_0\sigma)\left[ \frac{1}{(\epsilon_r + 2)^2 + (Z_0\sigma/k)^2} + \frac{1}{90}(kR)^2 \right]
+	\]
+	(Compare Landau and Lifshitz, \textit{Electrodynamics of Continuous Media}, p. 323).
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Show that for the scattered wave (10.57) the \textit{normalized} scattering amplitude (10.138) is
+	\[
+	\vb{f} = \frac{1}{ik}\sqrt{\frac{\pi}{2}}\sum_l \sqrt{2l+1}[\alpha_\pm(l)\vb{X}_{l,\pm1} \pm i\beta_\pm(l)\vb{n}\times\vb{X}_{l,\pm1}]
+	\]
+	where the polarization vector of the incident wave is $(\bm{\epsilon}_1\pm i\bm{\epsilon}_2)/\sqrt{2}$.
+	\item[(b)] Deduce an expression for the total cross section of $\sigma_t$ from the optical theorem (10.139) and the above expression for $\vb{f}$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Discuss the scattering of a plane wave of electromagnetic radiation by a nonpermeable, dielectric sphere of radius $a$ and dielectric constant $\epsilon_r$.
+\begin{enumerate}
+	\item[(a)] By finding the fields inside the sphere and matching to the incident plus scattered wave outside the sphere, determine without any restriction on $ka$ the multipole coefficients in the scattered wave. Define suitable phase shifts for the problem.
+	\item[(b)] Consider the long-wavelength limit $(ka\ll1)$ and determine explicitly the differential and total scattering cross sections. Compare your results with those of Section 10.1.B.
+	\item[(c)] In the limit $\epsilon_r\to\infty$ compare your results to those for the perfectly conducting sphere.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the scattering of a plane wave by a nonpermeable sphere of radius $a$ and very good, but not perfect, conductivity following the spherical multipole field approach of Section 10.4. Assume that $ka\ll1$ and that the skin depth $\delta<a$.
+\begin{enumerate}
+	\item[(a)] Show from the analysis of Section 8.1 that
+	\[
+	\frac{Z_s}{Z_0} = \frac{k\delta}{2}(1-i)
+	\]
+	\item[(b)] In the long-wavelength limit, show that for $l=1$ the coefficients $\alpha_\pm(l)$ and $\beta_\pm(l)$ in (10.65) are
+	\begin{align*}
+		\alpha_\pm(1) &\simeq -\frac{2i}{3}(ka)^3\left[ \frac{\displaystyle \left( 1 - \frac{\delta}{a} \right) - i\frac{\delta}{a}}{\displaystyle \left( 1 - \frac{\delta}{2a} \right) - i\frac{\delta}{2a}} \right] \\
+		\beta_\pm(1) &\simeq \frac{4i}{3}(ka)^3
+	\end{align*}
+	\item[(c)] Write out explicitly the differential scattering cross section, correct to \textit{first} order in $\delta/a$ and lowest order in $ka$.
+	\item[(d)] Using (10.61), evaluate the absorption  cross section. Show that to first order in $\delta$ it is $\sigma_{\text{abs}}\simeq3\pi(k\delta)a^2$. How different is the value if $\delta=a$?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+In the scattering of light by a gas very near the critical point the scattered light is observed to be "whiter" (i.e., its spectrum is less predominantly peaked toward the blue) than far from the critical point. Show that this can be understood by the fact that the volumes of the density fluctuations become large enough that Rayleigh's law fails to hold. In particular, consider the lowest order approximation to the scattering by a uniform dielectric sphere of radius $a$ whose dielectric constant $\epsilon_r$ differs only slightly from unity.
+\begin{enumerate}
+	\item[(a)] Show that for $ka\gg1$, the differential cross section is sharply peaked in the forward direction and the total scattering cross section is approximately
+	\[
+	\sigma \simeq \frac{\pi}{2}(ka)^2|\epsilon_r - 1|^2a^2
+	\]
+	with a $k^2$, rather than $k^4$, dependence on frequency.
+	\item[(b)] Show that for arbitrary $ka$ the total cross section to lowest order in $(\epsilon_r-1)$ is the expression given in part (a), multiplied by the function
+	\begin{align*}
+		F(z) &= 1 + 5z^{-2} - \frac{7}{2}z^{-4}(1-\cos2z) - z^{-3}\sin2z \\
+		&\quad  - 4(z^{-2} - z^{-4})\int_0^{2z} \frac{1-\cos t}{t} \, dt
+	\end{align*}
+	where $z=2ka$. [This result is due to Lord Rayleigh, 1914.]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The aperture or apertures in a perfectly conducting plane screen can be viewed as the location of effective sources that produce radiation (the diffracted fields). An aperture whose dimensions are small compared with a wavelength acts as a source of dipole radiation with the contributions of other multipoles being negligible.
+\begin{enumerate}
+	\item[(a)] Beginning with (10.101) show that the effective electric and magnetic dipole moments can be expressed in terms of integrals of the tangential electric field in the aperture as follows:
+	\begin{align*}
+		\vb{p} &= \epsilon\vb{n}\int (\vb{x}\cdot\vb{E}_\text{tan}) \, da \tag{9.72} \\
+		\vb{m} &= \frac{2}{i\omega\mu}\int (\vb{n}\times\vb{E}_\text{tan}) \, da
+	\end{align*}
+	where $\vb{E}_\text{tan}$ is the \textit{exact} tangential electric field in the aperture, $\vb{n}$ is the normal to the plane screen, directed into the region of interest, and the integration is over the area of the openings.
+	\item[(b)] Show that the expression for the magnetic moment can be transformed into
+	\[
+	\vb{m} = \frac{2}{\mu}\int \vb{x}(\vb{n}\cdot\vb{B}) \, da
+	\tag{9.74}
+	\]
+	Be careful about possible contributions from the edge of the aperture where some of the components of the fields are singular if the screen is infinitesimally thick.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A perfectly conducting flat screen occupies half of the $xy$-plane (i.e., $x<0$). A plane wave of intensity $I_0$ and wave number $k$ is incident along the $z$-axis from the region $z<0$. Discuss the values of the diffracted fields in the plane parallel to the $xy$-plane defined by $z=Z>0$. Let the coordinates of the observation point be $(X,0,Z)$.
+\begin{enumerate}
+	\item[(a)] Show that, for the usual scalar Kirchhoff approximation and in the limit $Z\gg X$ and $\sqrt{kZ}\gg1$, the diffracted field is
+	\[
+	\psi(X,0,Z,t) \simeq I_0^{1/2}e^{ikZ-i\omega t}\left( \frac{1 + i}{2i}\sqrt{\frac{2}{\pi}} \right)\int_{-\xi}^\infty e^{it^2} \, dt
+	\]
+	where $\xi=(k/2Z)^{1/2}X$.
+	\item[(b)] Show that the intensity can be written
+	\[
+	I = |\psi|^2 = \frac{I_0}{2}\left[\left(C(\xi)+\frac{1}{2}\right) + \left(S(\xi)+\frac{1}{2}\right)\right]
+	\]
+	where $C(\xi)$ and $S(\xi)$ are the so-called Fresnel integrals. Determine the asymptotic behavior of $I$ for large $\xi$ and positive (illuminated region) and $\xi$ large and negative (shadow region). What is the value of $I$ at $X=0$? Make a sketch of $I$ as a function of $X$ for fixed $Z$.
+	\item[(c)] Use the vector formula (10.101) to obtain a result equivalent to that of part (a). Compare the two expressions.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A linearly polarized plane wave of amplitude $E_0$ and wave number $k$ is incident on a circular opening of radius $a$ in an otherwise perfectly conducting flat screen. The incident wave vector makes an angle $\alpha$ with the normal to the screen. The polarization vector is perpendicular to the plane of incidence.
+\begin{enumerate}
+	\item[(a)] Calculate the diffracted fields and the power per unit solid angle transmitted through the opening, using the vector Smythe-Kirchhoff formula (10.101) with the assumption that the tangential electric field in the opening is the unperturbed incident field.
+	\item[(b)] Compare your result in part (a) with the standard scalar Kirchhoff approximation and with the result in Section 10.9 for the polarization vector in the plane of incidence.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Discuss the diffraction of a plane wave by a circular hole of radius $a$, following Section 10.9, but using a vector Kirchhoff approximation based on (10.90) instead of the Smythe formula (10.101).
+\begin{enumerate}
+	\item[(a)] Show that the diffracted electric field in this approximation differs from (10.112) in two ways, first, that $\cos\alpha$ is replace by $(\cos\theta+\cos\alpha)/2$, and second, by the addition of a term proportional to $(\vb{k}\times\bm{\epsilon}_3)$. Compare with the obliquity factors $\mathscr{O}$ of the scalar theory.
+	\item[(b)] Evaluate the ratio of the scattered power for this vector Kirchhoff approximation to that of (10.114) for the conditions as shown in Fig. 10.14. Sketch the two angular distributions.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A rectangular opening with sides of length $a$ and $b\geq a$ defined by $x=\pm(a/2),y=\pm(b/2)$ exists in a flat, perfectly conducting plane sheet filling the $xy$-plane. A plane wave is normally incident with its polarization vector making an angle $\beta$ with the long edges of the opening.
+\begin{enumerate}
+	\item[(a)] Calculate the diffracted fields and power per unit solid angle with the vector Smythe-Kirchhoff relation (10.109), assuming that the tangential electric field in the opening is the incident unperturbed field.
+	\item[(b)] Calculate the corresponding result of the scalar Kirchhoff approximation.
+	\item[(c)] For $b=a,\beta=45^\circ,ka=4\pi$, compute the vector and scalar approximations to the diffracted power per unit solid angle as a function of the angle $\theta$ for $\phi=0$. Plot a graph showing a comparison between the two results.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A cylindrical coaxial transmission line of inner radius $a$ and outer radius $b$ has its axis along the negative $z$-axis. Both inner and outer conductors and at $z=0$, and the outer one is connected to an infinite plane copper flange occupying the whole $xy$-plane (except for the annulus of inner radius $a$ and outer radius $b$ around the origin). The transmission line is excited at frequency $\omega$ in its dominant TEM mode, with the peak voltage between the cylinders being $V$. Use the vector Smythe-Kirchhoff approximation to discuss the radiated fields, the angular distribution of radiation, and the total power radiated.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Show from (10.125) that the integral of the shadow scattering differential cross section, summed over outgoing polarizations, can be written in the short-wavelength limit as
+	\[
+	\sigma_\text{sh} = \int \, d^2x_\perp \int \, d^2x'_\perp \cdot \frac{1}{4\pi^2}\int e^{i(\vb{x}_\perp-\vb{x}'_\perp)\cdot\vb{k}_\perp} \, d^2k_\perp
+	\]
+	and therefore is equal to the projected area of the scatterer, independent of its detailed shape.
+	\item[(b)] Apply the optical theorem to the "shadow" amplitude (10.125) to obtain the total cross section under the assumption that in the forward direction the contribution from the illuminated side of the scatterer is negligible in comparison.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Using the approximate amplitudes of Section 10.10, show that, for a linearly polarized plane wave of wave number $k$ incident on a perfectly conducting sphere of radius $a$ in the limit of large $ka$, the differential scattering cross section in the $E$ plane ($\bm{\epsilon}_0$, $\vb{k}_0$, and $\vb{k}$ coplanar) is
+	\[
+	\frac{d\sigma}{d\Omega}(E \, \text{plane}) = \frac{a^2}{4}\left[ 4\cot^2\theta J_1^2(ka\sin\theta) + 1 - 4\cot\theta J_1(ka\sin\theta)\sin\left( 2ka\sin\frac{\theta}{2} \right) \right]
+	\]
+	and in the $H$ plane ($\bm{\epsilon}_0$ perpendicular to $\vb{k}_0$ and $\vb{k}$) is
+	\[
+	\frac{d\sigma}{d\Omega}(H \, \text{plane}) = \frac{a^2}{4}\left[ 4\csc^2\theta J_1^2(ka\sin\theta) + 1 + 4\csc\theta J_1(ka\sine\theta)\sin\left( 2ka\sin\frac{\theta}{2} \right) \right]
+	\]
+	(The dashed curve in Fig. 10.16 is the average of these two expressions.)
+	\item[(b)] Look up the exact calculations in \textit{King and Wu} (Appendix) or \textit{Bowman, Senior, and Uslenghi} (pp. 402-405). Are the \textit{qualitative} aspects of the interference between the diffractive and reflective amplitudes exhibited in part (a) in agreement with the exact results? What about the quantitative agreement?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Discuss the diffraction due to a small, circular hole of radius $a$ in a flat, perfectly conducting sheet, assuming that $ka\ll1$.
+\begin{enumerate}
+	\item[(a)] If the fields near the screen on the incident side are normal $\vb{E}_0e^{-i\omega t}$ and tangential $\vb{B}_0e^{-i\omega t}$, show that the diffracted electric field in the Fraunhofer zone is
+	\[
+	\vb{E} = \frac{e^{ikr-i\omega t}}{3\pi r}k^2a^3\left[ 2c\frac{\vb{k}}{k}\times\vb{B}_0 + \frac{\vb{k}}{k}\times\left( \vb{E}_0\times\frac{\vb{k}}{k} \right) \right]
+	\]
+	where $\vb{k}$ is the wave vector in the direction of observation.
+	\item[(b)] Determine the angular distribution of the diffracted radiation and show that the total power transmitted through the hole is
+	\[
+	P = \frac{2}{27\pi Z_0}k^4a^6(4c^2B_0^2+E_0^2)
+	\]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Specialize the discussion of Problem 10.18 to the diffraction of a plane wave by the small, circular hole. Treat the general case of oblique incidence at an angle $\alpha$ to the normal, with polarization in and perpendicular to the plane of incidence.
+\begin{enumerate}
+	\item[(a)] Calculate the angular distributions of the diffracted radiation and compare them to vector Smythe-Kirchhoff approximation results of Section 10.9 and Problem 10.12 in the limit $ka\ll1$.
+	\item[(b)] For the conditions of Fig. 10.14 (but for $ka\ll1$) compute the diffraction intensity in the plane of incidence and compare the relative values with the solid curve in Fig. 10.14. (Use a protractor and ruler to read off the values from Fig. 10.14 at several angles.)
+	\item[(c)] Show that the transmission coefficient [defined above (10.116)] for the two states of polarization are
+	\begin{align*}
+		T_\parallel &= \frac{64}{27\pi^2}(ka)^4\left( \frac{4+\sin^2\alpha}{4\cos\alpha} \right) \\
+		T_\perp &= \frac{64}{27\pi^2}(ka)^4\cos\alpha
+	\end{align*}
+	Note that these transmission coefficients are a factor $(ka)^2$ smaller than those given by the vector Smythe-Kirchhoff approximation in the same limit.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A suspension of transparent fibers in a clear liquid is modeled as a collection of scatterers, each being a right circular cylinder of radius $a$ and length $L$ of uniform dielectric material whose electric susceptibility differs from the surrounding medium by a small fractional amount $\delta\epsilon/\epsilon$.
+\begin{enumerate}
+	\item[(a)] Show that to first order in $\delta\epsilon/\epsilon$ the scattering cross section per scatterer for unpolarized radiation of wave number $k$ is
+	\[
+	\frac{d\sigma}{d\Omega} = \left| \frac{\delta\epsilon}{\epsilon} \right|^2\frac{k^4a^4L^2}{32}(1+\cos^2\theta)\left| \frac{2J_1(q_\perp a)}{q_\perp a}\cdot\frac{\sin(q_\parallel L/2)}{q_\parallel L/2} \right|^2
+	\]
+	where $J_1(z)$ is the Bessel function of order unity and $q_\parallel (q_\perp)$ is the component of the wave number transfer parallel (perpendicular) to the cylinder axis.
+	\item[(b)] In the limit of very slender cylinders $(ka\ll1)$, show that the scattering cross section, averaged over the orientation of the cylinder (appropriate for an ensemble of randomly oriented fibers), is
+	\[
+	\left\langle \frac{d\sigma}{d\Omega} \right\rangle = \left| \frac{\delta\epsilon}{\epsilon} \right|^2\frac{k^4a^4L^2}{32}(1+\cos^2\theta)\left[ \frac{2}{qL}\text{Si}(qL) - \left( \frac{\sin(qL/2)}{qL/2} \right)^2 \right]
+	\]
+	where $\displaystyle \text{Si}(x)=\int_0^x [(\sin x)/x] \, dx$ is the sine integral (\textit{Abramowitz and Stegun}, p. 231) and $q^2=2k^2(1-\cos\theta)$.
+	\item[(c)] Plot the square-bracketed quantity in part (b) as a function of $q^2L^2$ on the range (0, 100). Verify that the cross section is the expected one when $kL\ll1$ and show that when $kL\gg1$ (but $ka\ll1$) the total scattering cross section is approximately
+	\[
+	\sigma_\text{scatt} \approx \frac{11\pi^2}{60}\left| \frac{\delta\epsilon}{\epsilon} \right|^2k^3a^4L\left\{ 1 + O\left[ \frac{1}{kL},\frac{\ln(kL)}{kL} \right] \right\}
+	\]
+	Comment on the frequency dependence.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\end{document}

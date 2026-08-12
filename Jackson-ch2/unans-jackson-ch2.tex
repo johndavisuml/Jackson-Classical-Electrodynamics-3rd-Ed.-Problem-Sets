@@ -1,0 +1,588 @@
+% ============================================================
+%  J. D. Jackson – Classical Electrodynamics (3rd Ed.)
+%  Chapter 1: Introduction to Electrostatics – Problem Set
+% ============================================================
+
+\documentclass[12pt]{article}
+
+% — Packages —
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{physics}
+\usepackage{mathtools}
+\usepackage{enumerate}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{mdframed}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{parskip}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage{bm}
+\pgfplotsset{compat=1.15}
+
+% — Page style —
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\rhead{Boundary-Value Problems in Electrostatics: I}
+\lhead{Jackson}
+\cfoot{\thepage}
+
+% — Colors —
+\definecolor{probcolor}{RGB}{0, 70, 127}
+
+% — Problem environment —
+\newcounter{problem}
+\newenvironment{problem}[1][]{%
+\refstepcounter{problem}%
+\begin{mdframed}[linecolor=probcolor, linewidth=0.8pt,
+innerleftmargin=8pt, innerrightmargin=8pt,
+innertopmargin=6pt, innerbottommargin=6pt]%
+\noindent\textbf{\color{probcolor}Problem \theproblem\ifx&#1&\else\ \ (#1)\fi}\quad
+}{%
+\end{mdframed}%
+\vspace{6pt}
+}
+
+% — Solution environment —
+\newenvironment{solution}{%
+\par\noindent\textbf{Solution.}\quad
+}{%
+\hfill$\blacksquare$\par\vspace{12pt}
+}
+
+% — Section formatting —
+\titleformat{\section}{\large\bfseries\color{probcolor}}{}{0em}{}[\titlerule]
+
+% ============================================================
+\begin{document}
+
+\begin{center}
+{\LARGE \textbf{Boundary-Value Problems in Electrostatics: I}}\par
+\vspace{6pt}
+{\large J. D. Jackson, \textit{Classical Electrodynamics} (3rd Ed.)}\par
+\vspace{4pt}
+{\normalsize Problem Set: Chapter 2}\par
+\vspace{2pt}
+{\small Started: \today}\par
+\end{center}
+
+\vspace{8pt}
+\hrule
+\vspace{16pt}
+
+% ============================================================
+
+\begin{problem}
+% Problem statement here
+A point charge $q$ is brought to a position a distance $d$ away from an infinite plane conductor held at zero potential. Using the method of images, find:
+\begin{enumerate}
+	\item[(a)] the surface charge density induced on the plane, and plot it;
+	\item[(b)] the force between the plane and the charge by using Coulomb's law for the force between the charge and its image;
+	\item[(c)] the total force acting on the plane by integrating $\sigma^2/2\epsilon_0$ over the whole plane;
+	\item[(d)] the work necessary to remove the charge $q$ from its position to infinity;
+	\item[(e)] the potential energy between the charge $q$ and its image [compare the answer to part (d) and discuss].
+	\item[(f)] Find the answer to part (d) in electron volts for an electron originally one angstrom from the surface.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Using the method of images, discuss the problem of a point charge $q$ \textit{inside} a hollow, grounded, conducting sphere of inner radius $a$. Find
+\begin{enumerate}
+	\item[(a)] the potential inside a sphere;
+	\item[(b)] the induced surface-charge density;
+	\item[(c)] the magnitude and direction of the force acting on $q$.
+	\item[(d)] Is there any change in the solution if the sphere is kept at a fixed potential $V$? If the sphere has a total charge $Q$ on its inner and out surfaces?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A straight-line charge with constant linear charge density $\lambda$ is located perpendicular to the $xy$-plane in the first quadrant at $(x_0,y_0)$. The intersecting planes $x=0, y\geq 0$, and $y=0, x\geq 0$ are conducting boundary surfaces held at zero potential. Consider the potential, fields, and surface charges in the first quadrant.
+\begin{enumerate}
+	\item[(a)] The well-known potential for an isolated line charge at $(x_0,y_0)$ is 
+	
+	$\Phi(x,y) = (\lambda/4\pi\epsilon_0)\ln(R^2/r^2)$, where $r^2 = (x-x_0)^2 + (y-y_0)^2$ and $R$ is constant. Determine the expression for the potential of the line charge in the presence of the intersecting planes. Verify explicitly that the potential and the tangential electric field vanish on the boundary surfaces.
+	\item[(b)] Determine the surface charge density $\sigma$ on the plane $y=0, x\geq 0$. Plot $\sigma/\lambda$ versus $x$ for $(x_0=2,y_0=1)$, $(x_0=1,y_0=1)$, $(x_0=1,y_0=2)$.
+	\item[(c)] Show that the total charge (per unit length in $z$) on the plane $y=0, x\geq 0$ is
+	\[
+	Q_x = -\frac{2}{\pi}\lambda\tan^{-1}\left( \frac{x_0}{y_0} \right)
+	\]
+	What is the total charge on the plane $x=0$?
+	\item[(d)] Show that far from the origin [$\rho\gg \rho_0$, where $\rho = \sqrt{x^2+y^2}$ and $\rho_0 = \sqrt{x_0^2+y_0^2}$] the leading term in the potential is
+	\[
+	\Phi \to \Phi_{\text{asym}} = \frac{4\lambda}{\pi\epsilon_0}\frac{(x_0y_0)(xy)}{\rho^4}
+	\]
+	Interpret.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A point charge is placed a distance $d>R$ from the center of an equally charged, isolated, conducting sphere of radius $R$.
+\begin{enumerate}
+	\item[(a)] Inside of what distance from the surface of the sphere is the point charge attracted rather than repelled by the charged sphere?
+	\item[(b)] What is the limiting value of the force of attraction when the point charge is located a distance $a(=d-R)$ from the surface of the sphere, if $a\ll R$?
+	\item[(c)] What are the results for parts (a) and (b) if the charge on the sphere is twice (half) as large as the point charge, but still the same sign?
+\end{enumerate}
+[\textbf{Answers:} (a) $d/R-1=0.6180$, (b) $F=-q^2/(16\pi\epsilon_0a^2)$, i.e., image force, (c) for $Q=2q$, $d/R-1 = 0.4276$; for $Q=q/2$, $d/R-1 = 0.8823$. The answer for part (b) is the same.]
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Show that the work done to remove the charge $q$ from a distance $r>a$ to infinity against the force, Eq. (2.6), of a grounded conducting sphere is
+	\[
+	W = \frac{q^2a}{8\pi\epsilon_0(r^2-a^2)}
+	\]
+	Relate this result to the electrostatic potential, Eq. (2.2), and the energy discussion of section 1.11.
+	\item[(b)] Repeat the calculation of the work done to remove the charge $q$ against the force, Eq. (2.9), of an isolated charged conducting sphere. Show that the work done is
+	\[
+	W = \frac{1}{4\pi\epsilon_0}\left[ \frac{q^2a}{2(r^2-a^2)} - \frac{q^2a}{2r^2} - \frac{qQ}{r} \right]
+	\]
+	Relate the work to the electrostatic potential, Eq. (2.8), and the energy discussion of section 1.11.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The electrostatic problem of a point charge $q$ outside an isolated, charged conducting sphere is equivalent to that of three charges, the original and two others, one located at the center of the sphere and another ("the image charge") inside the now imaginary sphere, on the line joining the center and the original charge.
+
+If the point charge and sphere are replaced by two conducting spheres of radii $r_a$ and $r_b$, carrying total charges $Q_a$ and $Q_b$, respectively, with centers separated by a distance $d>r_a+r_b$, there is an equivalence with an infinite set of charges within each sphere, one at the center and a set of images along the line joining the centers. The charges and their locations can be determined iteratively, starting with a charge $q_a(1)$ at the center of the first sphere and $q_b(1)$ correspondingly for the second sphere. The charge $q_b(1)$ has its image $q_a(2)$ within the first sphere and vice versa. Then the image charge within the first sphere induces another image within the second sphere, and so on. The sum of all the charges within each sphere must be scaled to be equal to $Q_a$ or $Q_b$.
+
+The electrostatic potential outside the spheres, the force between the spheres, etc. can be found by summing the contributions from all charges.
+\begin{enumerate}
+	\item[(a)] Show that the charges and their positions are determined iteratively by the relations,
+	\[
+	\begin{array}{lll}
+		q_a(j) = -r_aq_b(j-1)/d_b(j-1), &\quad x_a(j) = r_a^2/d_b(j-1), &\quad d_a(j) = d - x_a(j) \\ [0.5em]
+		q_b(j) = -r_bq_a(j-1)/d_a(j-1), &\quad x_b(j) = r_b^2/d_a(j-1), &\quad d_b(j) = d - x_b(j)
+	\end{array}
+	\]
+	for $j=2,3,4,\dots$, with $d_a(1) = d$, and $x_a(1) = x_b(1)=0$.
+	\item[(b)] Find the image charges and their locations as well as the potentials on the spheres and force between them by means of a suitable computer program. [In computing the potential on each sphere, evaluate it in different places: e.g., in the equatorial plane and at the pole opposite the other sphere. This permits a check on the equipotential of the conductor and on the accuracy of the computation.]
+	\item[(c)] As an example, show that for two equally charged spheres of the same radius $R$, the force between them when almost in contact is 0.6189 times the value that would be obtained if all the charge on each sphere were concentrated at its center. Show numerically and by explicit summation of the series that the capacitance of two identical conducting spheres in contact is $C/4\pi\epsilon_0R = 1.3864\dots[=\ln 4]$.
+	Reference: J. A. Soules, \textit{Am. J. Phys.} \textbf{58}, 1195 (1990).
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider a potential problem in the half space defined by $z\geq0$, with Dirichlet boundary conditions on the plane $z=0$ (and at infinity).
+\begin{enumerate}
+	\item[(a)] Write down the appropriate Green function $G(\vb{x},\vb{x}')$.
+	\item[(b)] If the potential on the plane $z=0$ is specified to be $\Phi=V$ inside a circle of radius $a$ centered at the origin, and $\Phi=0$ outside that circle, find an integral expression for the potential at the point $P$ specified in terms of cylindrical coordinates $(\rho,\phi,z)$.
+	\item[(c)] Show that, along the axis of the circle $(\rho = 0)$, the potential is given by
+	\[
+	\Phi = V\left( 1 - \frac{z}{\sqrt{a^2 + z^2}} \right)
+	\]
+	\item[(d)] Show that at large distances $(\rho^2 + z^2 \gg a^2)$ the potential can be expanded in a power series in $(\rho^2 + z^2)^{-1}$, and the leading terms are
+	\[
+	\Phi = \frac{Va^2}{2}\frac{z}{(\rho^2+z^2)^{3/2}}\left[ 1 - \frac{3a^2}{4(\rho^2 + z^2)} + \frac{5(\rho^2a^2 + a^4)}{8(\rho^2 + z^2)^2} + \cdots \right]
+	\]
+	Verify that the results of parts (c) and (d) are consistent with each other in their common range of validity.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A two-dimensional potential problem is defined by two straight parallel line charges separated by a distance $R$ with equal and opposite linear charge densities $\lambda$ and $-\lambda$.
+\begin{enumerate}
+	\item[(a)] Show by direct construction that the surface of constant potential $V$ is a circular cylinder (circle in the transverse dimensions) and find the coordinates of the axis of the cylinder and its radius in terms of $R$, $\lambda$, and $V$.
+	\item[(b)] Use the results of part (a) to show that the capacitance per unit length $C$ of two right-circular cylindrical conductors, with radii $a$ and $b$, separated by a distance $d>a+b$, is
+	\[
+	C = \frac{2\pi\epsilon_0}{\cosh^{-1}\left(\displaystyle \frac{d^2 - a^2 - b^2}{2ab} \right)}
+	\]
+	\item[(c)] Verify that the result for $C$ agrees with the answer in Problem 1.7 in the appropriate limit and determine the next nonvanishing order correction in powers of $a/d$ and $b/d$.
+	\item[(d)] Repeat the calculation of the capacitance per unit length for two cylinders inside each other $(d<|b-a|)$. Check the result for concentric cylinders $(d=0)$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+An insulated, spherical, conducting shell of radius $a$ is in a uniform electric field $E_0$. If the sphere is cut into two hemispheres by a plane perpendicular to the field, find the force required to prevent the hemispheres from separating
+\begin{enumerate}
+	\item[(a)] if the shell is uncharged;
+	\item[(b)] if the total charge on the shell is $Q$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A large parallel plate capacitor is made up of two plane conducting sheets with separation $D$, one of which has a small hemispherical boss of radius $a$ on its inner surface $(D>a)$. The conductor with the boss is kept at zero potential, and the other conductor is at a potential such that far from the boss the electric field between the plates is $E_0$.
+\begin{enumerate}
+	\item[(a)] Calculate the surface-charge densities at an arbitrary point on the plane and on the boss, and sketch their behavior as a function of distance (or angle).
+	\item[(b)] Show that the total charge on the boss has the magnitude $3\pi\epsilon_0E_0a^2$.
+	\item[(c)] If, instead of the other conducting sheet at a different potential, a point charge $q$ is placed directly above the hemispherical boss at a distance $d$ from its center, show that the charge induced on the boss is
+	\[
+	q' = -q\left[ 1 - \frac{d^2 - a^2}{d\sqrt{d^2 + a^2}} \right]
+	\]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A line charge with linear charge density $\tau$ is placed parallel to, and a distance $R$ away from, the axis of a conducting cylinder of radius $b$ held at fixed voltage such that the potential vanishes at infinity. Find
+\begin{enumerate}
+	\item[(a)] the magnitude and position of the image charge(s);
+	\item[(b)] the potential at any point (expressed in polar coordinates at the axis of the cylinder and the direction from the origin to the line charge as the $x$-axis), including the asymptotic form far from the cylinder;
+	\item[(c)] the induced surface-charge density, and plot it as a function of angle for $R/b = 2,4$ in units of $\tau/2\pi b$;
+	\item[(d)] the force per unit length on the line charge.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Starting with the series solution (2.71) for the two-dimensional potential problem with the potential specified on the surface of a cylinder of radius $b$, evaluate the coefficients formally, substitute them into the series, and sum it to obtain the potential \textit{inside} the cylinder in the form of Poisson's integral
+\[
+\Phi(\rho,\phi) = \frac{1}{2\pi}\int_0^{2\pi} \Phi(b,\phi')\frac{b^2 - \rho^2}{b^2 + \rho^2 - 2b\rho\cos(\phi'-\phi)} \, d\phi'
+\]
+What modification is necessary if the potential is desired in the region of space bounded by the cylinder and infinity?
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Two halves of a long hollow conducting cylinder of inner radius $b$ are separated by small lengthwise gaps on each side, and are kept at different potentials $V_1$ and $V_2$. Show that the potential inside is given by
+	\[
+	\Phi(\rho,\phi) = \frac{V_1 + V_2}{2} + \frac{V_1 - V_2}{\pi}\tan^{-1}\left( \frac{2b\rho}{b^2 - \rho^2} \cos \phi \right)
+	\]
+	\item[(b)] Calculate the surface-charge density on each half of the cylinder.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A variant of the preceding two-dimensional problem is a long hollow conducting cylinder of radius $b$ that is divided into equal quarters, alternate segments being held at potential $+V$ and $-V$.
+\begin{enumerate}
+	\item[(a)] Solve by means of the series solution (2.71) and show that the potential inside the cylinder is
+	\[
+	\Phi(\rho,\phi) = \frac{4V}{\pi}\sum_{n=0}^{\infty} \left( \frac{\rho}{b} \right)^{4n+2}\frac{\sin[(4n + 2)\phi]}{2n+1}
+	\]
+	\item[(b)] Sum the series and show that
+	\[
+	\Phi(\rho,\phi) = \frac{2V}{\pi}\tan^{-1}\left( \frac{2\rho^2b^2\sin 2\phi}{b^4 - \rho^4} \right)
+	\]
+	\item[(c)] Sketch the field lines and equipotentials.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Show that the Green function $G(x,y;x',y')$ appropriate for Dirichlet boundary conditions from a square two-dimensional region, $0\leq x \leq 1$, $0\leq y \leq 1$, has an expansion
+	\[
+	G(x,y;x',y') = 2\sum_{n=1}^{\infty} g_n(y,y')\sin(n\pi x)\sin(n\pi x')
+	\]
+	where $g_n(y,y')$ satisfies
+	\[
+	\left( \frac{\partial^2}{\partial y'^2} - n^2\pi^2 \right)g_n(y,y') = -4\pi\delta(y'-y) \quad \text{and} \quad g_n(y,0) = g_n(y,1) = 0
+	\]
+	\item[(b)] Taking for $g_n(y,y')$ appropriate linear combinations of $\sinh(n\pi y')$ and $\cosh(n\pi y')$ in the two regions, $y'<y$ and $y'>y$, in accord with the boundary conditions and the discontinuity in slope required by the source delta function, show that the explicit form of $G$ is
+	\[
+	G(x,y;x'y') = 8\sum_{n=1}^{\infty} \frac{1}{n\sinh(n\pi)}\sin(n\pi x)\sin(n\pi x')\sinh(n\pi y_<)\sinh[n\pi (1-y_<)]
+	\]
+	where $y_<(y_>)$ is the smaller (larger) of $y$ and $y'$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A two-dimensional potential exists on a unit square area $(0\leq x\leq 1, \, 0\leq y\leq 1)$ bounded by "surfaces" held at zero potential. Over the entire square there is a uniform charge density of unit strength (per unit length in $z$). Using the Green function of problem 2.15, show that the solution can be written as
+\[
+\Phi(x,y) = \frac{4}{\pi^3\epsilon_0}\sum_{m=0}^{\infty} \frac{\sin[(2m+1)\pi x]}{(2m+1)^3}\left\{ 1 - \frac{\cosh[(2m+1)\pi(y-\frac{1}{2})]}{\cosh[(2m+1)\pi/2]} \right\}
+\]
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] Construct the free-space Green function $G(x,y;x'y')$ for two-dimensional electrostatics by integrating $1/R$ with respect to $(z'-z)$ between the limits $\pm Z$, where $Z$ is taken to be very large. Show that apart from an inessential constant, the Green function can be written alternately as
+	\begin{align*}
+		G(x,y;x',y') &= -\ln[(x-x')^2 + (y-y')^2] \\
+		&= -\ln[\rho^2 + \rho'^2 - 2\rho\rho'\cos(\phi - \phi')]
+	\end{align*}
+	\item[(b)] Show explicitly by separation of variables in polar coordinates that the Green function can be expressed as a Fourier series in the azimuthal coordinate,
+	\[
+	G = \frac{1}{2\pi}\sum_{-\infty}^{\infty} e^{im(\phi-\phi')}g_m(\rho,\rho')
+	\]
+	where the radial Green function satisfies
+	\[
+	\frac{1}{\rho'}\frac{\partial}{\partial\rho'}\left( \rho'\frac{\partial g_m}{\partial\rho'} \right) - \frac{m^2}{\rho'^2}g_m = -4\pi\frac{\delta(\rho - \rho')}{\rho}
+	\]
+	Note that $g_m(\rho,\rho')$ for fixed $\rho$ is a different linear combination of the solutions of the homogeneous radial equation (2.68) for $\rho'<\rho$ and for $rho'>\rho$, with a discontinuity of slope at $\rho'=\rho$ determined by the source delta function.
+	\item[(c)] Complete the solution and show that the free-space Green function has the expansion
+	\[
+	G(\rho,\phi;\rho',\phi') = -\ln(\rho_>^2) + 2\sum_{m=1}^{\infty} \frac{1}{m}\left( \frac{\rho_<}{\rho_>} \right)^m \cdot \cos[m(\phi - \phi')]
+	\]
+	where $\rho_<(\rho_>)$ is the smaller (larger) of $\rho$ and $\rho'$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] By finding appropriate solutions of the radial equation on part (b) of problem 2.17, find the Green function for the interior Dirichlet problem of a cylinder of radius $b$ [$g_m(\rho,\rho'=b)=0$. See (1.40)]. First find the series expansion akin to the free-space Green function of problem 2.17. Then show that it can be written in closed form as
+	\[
+	G = \ln\left[ \frac{\rho^2\rho'^2 + b^4 - 2\rho\rho' b^2\cos(\phi - \phi')}{b^2(\rho^2 + \rho'^2 - 2\rho\rho'\cos(\phi - \phi'))} \right]
+	\]
+	or
+	\[
+	G = \ln\left[ \frac{(b^2-\rho^2)(b^2-\rho'^2) + b^2|\bm{\rho} - \bm{\rho}'|^2}{b^2|\bm{\rho} - \bm{\rho}'|^2} \right]
+	\]
+	\item[(b)] Show that the solution of the Laplace equation with the potential given as $\Phi(b,\phi)$ on the cylinder can be expressed as Poisson's integral of problem 2.12.
+	\item[(c)] What changes are necessary for the Green function for the \textit{exterior} problem $(b<\rho<\infty)$, for both the Fourier expansion and the closed form? [Note that the exterior Green function is not rigorously correct because it does not vanish for $\rho$ or $\rho'\to\infty$. For situations in which the potential falls off fast enough as $\rho\to\infty$, no mistake is made in its use.]
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Show that the two-dimensional Green function for Dirichlet boundary conditions for the annular region, $b\leq\rho\leq c$ (concentric cylinders) has the expansion
+\[
+G = \frac{\ln(\rho_<^2/b^2)\ln(c^2/\rho_>^2)}{\ln(c^2/b^2)} + 2\sum \frac{\cos[m(\phi-\phi')]}{m[1-(b/c)^{2m}]}(\rho_<^m - b^{2m}/\rho_<^m)(1/\rho_>^m - \rho_>^m/c^{2m})
+\]
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Two-dimensional electric quadrupole focusing fields for particle accelerators can be modeled by a set of four symmetrically placed line charges, with linear charge densities $\pm\lambda$, as shown in the left-hand figure (the right-hand figure shows the electric field lines).
+\begin{center}
+	\includegraphics[width=10cm,scale=1]{images/quadrupole.jpeg}
+\end{center}
+The charge density in two dimensions can be expressed as
+\[
+\sigma(\rho,\phi) = \frac{\lambda}{a}\sum_{n=0}^3 (-1)^n\delta(\rho - a)\delta(\phi - n\pi/2)
+\]
+\begin{enumerate}
+	\item[(a)] Using the Green function expansion from Problem 2.17c, show that the electrostatic potential is
+	\[
+	\Phi(\rho,\phi) = \frac{\lambda}{\pi\epsilon_0}\sum_{k=0}^{\infty} \frac{1}{2k+1}\left( \frac{\rho_<}{\rho_>} \right)^{4k+2}\cos[(4k+2)\phi]
+	\]
+	\item[(b)] Relate the solution of part (a) to the real part of the complex function
+	\[
+	w(z) = \frac{2\lambda}{4\pi\epsilon_0}\ln\left[ \frac{(z-ia)(z+ia)}{(z-a)(z+a)} \right]
+	\]
+	where $z=x+iy=\rho e^{i\phi}$. Comment on the connections to Problem 2.3.
+	\item[(c)] Find expressions for the Cartesian components of the electric field near the origin, expressed in terms of $x$ and $y$. Keep the $k=0$ and $k=1$ terms in the expansion. For $y=0$ what is the relative magnitude of the $k=1$ ($2^6$-pole) contribution to $E_x$ compared to the $k=0$ ($2^2$-pole or quadrupole) term?
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Use Cauchy's theorem to derive the Poisson integral solution. Cauchy's theorem states that if $F(z)$ is analytic in a region $R$ bounded by a closed curve $C$, then
+\[
+\frac{1}{2\pi i}\oint_C \frac{F(z') \, dz'}{z' - z} = \left\{
+\begin{array}{ll}
+	F(z) & z<R \\
+	0 & z>R
+\end{array}\right.
+\]
+\textit{Hint:} You may wish to add an integral that vanishes (associated with the image point) to the integral for the point inside the circle.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+\begin{enumerate}
+	\item[(a)] For the example of oppositely charged conducting hemispherical shells separated by a tiny gap, as shown in figure 2.8, show that the interior potential $(r<a)$ on the $z$-axis is
+	\[
+	\Phi_{\text{in}}(z) = V\frac{a}{z}\left[ 1 - \frac{(a^2 - z^2)}{a\sqrt{a^2 + z^2}} \right]
+	\]
+	Find the first few terms of the expansion in powers of $z$ and show that they agree with (2.27) with the appropriate substitutions.
+	\item[(b)] From the result of part (a) and (2.22), show that the radial electric field on the positive $z$-axis is
+	\[
+	E_r(z) = \frac{Va^2}{(z^2 + a^2)^{3/2}}\left( 3 + \frac{a^2}{z^2} \right)
+	\]
+	for $z>a$, and
+	\[
+	E_r(z) = -\frac{V}{a}\left[ \frac{3 + (a/z)^2}{(1 + (z/a)^2)^{3/2}} - \frac{a^2}{z^2} \right]
+	\]
+	for $|z|<a$. Show that the second form is well behaved at the origin, with the value $E_r(0) = -3V/2a$. Show that at $z=a$ (north pole inside) it has the value $-(\sqrt{2} - 1)V/a$. Show that the radial field at the north pole outside has the value $\sqrt{2} V/a$.
+	\item[(c)] Make a sketch of the electric field lines, both inside and outside the conducting hemispheres, with directions indicated. Make a \textit{plot} of the radial electric field along the $z$-axis from $z=-2a$ to $z=+2a$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A hollow cube has conducting walls defined by six planes $x=0,y=0,z=0,$ and $x-a,y=a,z=a$. The walls $z=0$ and $z=a$ are held at a constant potential $V$, the other four sides are at zero potential.
+\begin{enumerate}
+	\item[(a)] Find the potential $\Phi(x,y,z)$ at any point inside the cube.
+	\item[(b)] Evaluate the potential at the center of the cube numerically, accurate to three significant figures. How many terms in the series is it necessary to keep in order to attain this accuracy? Compare your numerical result with the average value of the potential on the walls. See Problem 2.28.
+	\item[(c)] Find the surface-charge density on the surface $z=a$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+In the two-dimensional region shown in Fig. 2.12, the angular functions appropriate for Dirichlet boundary conditions at $\phi=0$ and $\phi=\beta$ are $\Phi(\phi) = A_m\sin(m\pi\phi/\beta)$. 
+\begin{center}
+\includegraphics[width = 7cm, scale = 1]{images/jackson2.jpeg}
+\end{center}
+Show that the completeness relation for these functions is
+\[
+\delta(\phi - \phi') = \frac{2}{\beta}\sum_{m=1}^{\infty} \sin(m\pi\phi/\beta)\sin(m\pi\phi'/\beta) \quad \text{for} \ 0<\phi, \, \phi'<\beta
+\]
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Two conducting planes at zero potential meet along the $z$-axis, making an angle $\beta$ between them, as in Fig. 2.12. A unit line charge parallel to the $z$-axis is located between the planes at position $(\rho',\phi')$.
+\begin{enumerate}
+	\item[(a)] Show that $(4\pi\epsilon_0)$ times the potential in the space between the planes, that is, the Dirichlet Green function $G(\rho,\phi;\rho',\phi')$, is given by the infinite series
+	\[
+	G(\rho,\phi;\rho',\phi') = 4\sum_{m=1}^{\infty} \frac{1}{m}\rho_<^{m\pi/\beta}\rho_>^{-m\pi/\beta}\sin(m\pi\phi/\beta)\sin(m\pi\phi'/\beta)
+	\]
+	\item[(b)] By means of complex-variable techniques or other means, show that the series can be summed to give a closed form,
+	\[
+	G(\rho,\phi;\rho',\phi') = \ln\left\{ \frac{(\rho)^{2\pi/\beta} + (\rho')^{2\pi/\beta} - 2(\rho\rho')^{\pi/\beta}\cos[\pi(\phi+\phi')/\beta]}{(\rho)^{2\pi/\beta} + (\rho')^{2\pi/\beta} - 2(\rho\rho')^{\pi/\beta}\cos[\pi(\phi-\phi')/\beta]} \right\}
+	\]
+	\item[(c)] Verify that you obtain the familiar results when $\beta = \pi$ and $\beta = \pi/2$.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+The two-dimensional region, $\rho\geq a, \, 0\leq\phi\leq\beta$, is bounded by conducting surfaces at $\phi=0$, $\rho=a$, and $\phi=\beta$ held at zero potential, as indicated in the sketch. At large $\rho$ the potential is determined by some configuration of charges and/or conductors at fixed potentials.
+\begin{center}
+\includegraphics[width = 5cm, scale = 1]{images/jackson 2.jpeg}
+\end{center}
+\begin{enumerate}
+	\item[(a)] Write down a solution for the potential $\Phi(\rho,\phi)$ that satsfies the boundary conditions for finite $\rho$.
+	\item[(b)] Keeping only the lowest nonvanishing terms, calculate the electric field components $E_p$ and $E_\phi$ and also the surface-charge densities $\sigma(\rho,0)$, $\sigma(\rho,\beta)$, and $\sigma(a,\phi)$ on the three boundary surfaces.
+	\item[(c)] Consider $\beta = \pi$ (a plane conductor with a half-cylinder of radius $a$ on it). Show that far from the half-cylinder the lowest order terms of part (b) give a uniform electric field normal to the plane. Sketch the charge density on and in the neighborhood of the half-plane. For fixed electric field strength far from the plane, show that the total charge on the half-cylinder (actually charge per unit length in the $z$-direction) is twice as large as would reside on a strip of width $2a$ in its absence. Show that the extra portion is drawn from regions of the plane nearby, so that the total charge on a strip of width large compared to $a$ is the same whether the half-cylinder is there or not.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Consider the two-dimensional wedge-shaped region of problem 2.26, with $\beta=2\pi$. This corresponds to a semi-infinite thin sheet of conductor on the positive $x$-axis from $x=a$ to infinity with a conducting cylinder of radius $a$ fastened to its edge.
+\begin{enumerate}
+	\item[(a)] Sketch the surface-charge densities on the cylinder and on the top and bottom of the sheet, using the lowest order solution.
+	\item[(b)] Calculate the total charge on the cylinder and compare with the total deficiency of charge on the sheet near the cylinder, that is, the total difference in charge for $a$ finite compared with $a=0$, assuming that the charge density far from the cylinder is the same.
+\end{enumerate}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+A closed volume is bounded by conducting surfaces that are the $n$ sides of a regular polyhedron $(n=4,6,8,12,20)$. The $n$ surfaces are at different potentials $V_i$, $i=1,2,\dots,n$. Prove in the simplest way you can that the potential at the center of the polyhedron is the average of the potential on the $n$ sides. This problem bears on Problem 2.23b, and has an interesting similarity to the result of problem 1.10.
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+For the Galerkin method on a two-dimensional square lattice with lattice spacing $h$, verify the relations (2.81) for the localized "pyramid" basis functions, $\phi_{ij}(x,y) = (1-|x|/h)(1-|y|/h),|x|<h,|y|<h$, where $x$ and $y$ are measured from the site $(i,j)$. In particular,
+\begin{align*}
+	\int \, dx \int \, dy \, \phi_{i,j}(x,y) = h^2; && 
+	\int \, dx \int \, dy \, \nabla\phi_{i,j}\cdot\nabla\phi_{i,j} = \frac{8}{3}; \\
+	\int \, dx \int \, dy \, \nabla\phi_{i+1,j}\cdot\nabla\phi_{i,j} = -\frac{1}{3}; && \int \, dx \int \, dy \, \nabla\phi_{i,j+1}\cdot\nabla\phi_{i,j} = -\frac{1}{3}; \\
+	\int \, dx \int \, dy \, \nabla\phi_{i+1,j+1}\cdot\nabla\phi_{i,j} = -\frac{1}{3}
+\end{align*}
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\begin{problem}
+% Problem statement here
+Using the results of Problem 2.29, apply the Galerkin method to the integral equivalent of the Poisson equation with zero potential on the boundary,
+\[
+\int_V \, dx \, dy \, [\nabla\phi_{i,j}\cdot\nabla\psi - 4\pi\rho\phi_{i,j}] = 0 \ \text{with} \ \psi(x,y) = \sum_{i',j'=1}^N \psi_{i',j'}\phi_{i',j'}(x,y)
+\]
+for the lattice of Problem 1.24, with its three independent lattice sites. Show that you get three coupled equations for the $\psi_{i,j}$ values $(\psi_1,\psi_2,\psi_3)$ and solve to find the "Galerkin" approximations for the potential at these sites. Compare with the exact values and the results of the various iterations of Problem 1.24c. Comment.
+\[
+[\psi = 4\pi\epsilon_0\Phi].
+\]
+\end{problem}
+\begin{solution}
+% Solution here
+\end{solution}
+
+\end{document}
